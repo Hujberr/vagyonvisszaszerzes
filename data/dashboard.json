@@ -1,6 +1,6 @@
 {
  "schema_version": 1,
- "generated_at": "2026-11-28T16:03:34+00:00",
+ "generated_at": "2026-11-29T05:01:54+00:00",
  "summary": {
   "megtakaritas_verified_huf": 2947290700000,
   "visszaszerzes_verified_huf": 1634319300000,
@@ -3229,8 +3229,8 @@
    "subject": "Nagy Ervin kulturális államtitkár — 3 milliárd forintos kulturális támogatás tender nélküli szétosztása",
    "verification_notes": "ÚJ TÉTEL (2026-11-28-as futás, hirkereso.hu-n keresztül azonosítva). A feljelentést a cikkek szerint Tényi István (magánszemély) tette, állítólag 2026-11-27-én (péntek), hűtlen kezelés gyanújával; a fogadó hatóság neve a cikkekből nem derül ki pontosan. Az Economx (2026-11-28) szerint ezen túl a Fidesz-KDNP kulturális bizottsági elnöke, Szentkirályi Alexandra is feljelentést fontolt (hivatali visszaélés/hűtlen kezelés gyanúja, esetleg tiltott pártfinanszírozás), de az ő részéről a cikk megjelenéséig nem igazolt, hogy ténylegesen megtette-e — ezért ezt NEM vettem fel külön feljelentésként, csak a leírásban jelzem. A kiváltó ok: a Láthatáron Csoport (vezetője Feuer Yvette) kimaradt a támogatottak közül, és magánüzenetben kereste meg Nagy Ervint — a minisztérium ezt hibaként elismerte, de a teljes összeg újraelosztását nem ígérte. Nem szerepel a kormany.hu/atlathato/feljelentes hivatalos listáján (2026-11-28-i ellenőrzés szerint, az oldal a 2026-11-13-i, 64 ügyes/4007 Mrd Ft-os állapothoz képest változatlan), mivel ez nem kormányzati/minisztériumi, hanem magánszemély általi feljelentés. Tényleges, az államhoz visszakerült vagyon nincs; a minisztérium jelezte, hogy a kifizetés előtt újra átnézi a döntéseket.",
    "id": "reported-nagy-ervin-kulturalis-tamogatas-2026-11",
-   "updated_at": "2026-11-28T16:03:34+00:00",
-   "first_seen_at": "2026-11-28T16:03:34+00:00"
+   "first_seen_at": "2026-11-28T16:03:34+00:00",
+   "updated_at": "2026-11-28T16:03:34+00:00"
   },
   {
    "additional_sources": [
@@ -4357,7 +4357,7 @@
    "url": "https://magyarnemzet.hu/gazdasag/2026/09/allamadossag-novekedes"
   },
   "allamadossag_huf": 65716000000000,
-  "collected_at": "2026-11-28T17:01:00+01:00",
+  "collected_at": "2026-11-29T05:58:00+01:00",
   "elozo": {
    "allamadossag": {
     "period": null,
@@ -4397,9 +4397,9 @@
    {
     "key": "munkanelkulisegi_rata",
     "label_en": "Unemployment rate",
-    "label_hu": "Munkanélküliégi ráta",
+    "label_hu": "Munkanélküliségi ráta",
     "note_en": "KSH's October flash report had not yet been published at the time of this run.",
-    "note_hu": "A KSH októberi hónapra vonatkozó gyorstájékoztatója e futás idején (2026-11-28) még nem jelent meg.",
+    "note_hu": "A KSH októberi hónapra vonatkozó gyorstájékoztatója e futás idején (2026-11-29) még nem jelent meg.",
     "period": "2026-09",
     "prev_period": "2026-08",
     "prev_value": 4.7,
@@ -4462,8 +4462,8 @@
     "key": "eur_huf",
     "label_en": "Official EUR/HUF rate (MNB)",
     "label_hu": "Euró hivatalos árfolyama (MNB)",
-    "note_en": "The USD rate on the same day was 337.26 Ft/USD.",
-    "note_hu": "A dollár árfolyama ugyanezen a napon 337,26 Ft/USD volt.",
+    "note_en": "The USD rate on the same day was 337.26 Ft/USD. No reliably confirmed newer MNB fixing was found in this run.",
+    "note_hu": "A dollár árfolyama ugyanezen a napon 337,26 Ft/USD volt. E futásban nem volt megbízhatóan azonosítható újabb (2026-11-28/29-i) hivatalos MNB-fixing, ezért a legutóbbi ismert érték maradt érvényben.",
     "period": "2026-11-27",
     "prev_period": "2026-11-26",
     "prev_value": 372,
@@ -4570,47 +4570,55 @@
    "publish_date": "2026-09-22",
    "url": "https://www.portfolio.hu/gazdasag/20260922/itt-az-mnb-uj-elorejelzese-hiaba-a-nemzetkozi-kockazatok-mersekelt-marad-az-idei-inflacio-864484"
   },
-  "id": "2026-11-28T17-01"
+  "id": "2026-11-29T05-58"
  },
  "last_run": {
   "errors": [
-   "A legtöbb figyelt portálon (168.hu, demokrata.hu, direkt36.hu, es.hu, hirtv.hu, jelen.media, klubradio.hu, magyarhang.org, makronom.hu, mandiner.hu, media1.hu, mfor.hu, mérce.hu, mti.hu, népszava.hu, origo.hu, pénzcentrum.hu, privátbankár.hu, szabadeuropa.hu, trendfm.hu, újegyenlőség.hu, valászonline.hu, vg.hu, partizán.hu, okoshir.hu, szmo.hu) a célzott keresések nem hoztak még nem rögzített, új találatot ebben a szűk (kb. 1 napos, az előző — 2026-11-28 05:56-os — futás óta eltelt) időablakban.",
-   "hirnavigator.hu két cikke (Nagy Ervin-ügy részletei) HTTP 403-mal nem volt elérhető közvetlen WebFetch-csel; helyette a konfront.hu és az economx.hu cikkei alapján lett rögzítve a tétel.",
-   "ÁKK (akk.hu) hivatalos államadósság-adata ebben a futásban sem volt közvetlenül lekérhető; az érték változatlanul a 2026-07-31-i (Magyar Nemzet/ÁKK-hivatkozás) állapotot tükrözi.",
-   "KSH új (2026 Q3 részletes GDP, illetve 2026-10 utáni munkaerőpiaci/kereseti) adatai e futás idején még nem jelentek meg; a legutóbbi ismert értékek maradék talanul átvezetve.",
-   "A 'Nemzetgazdasági Minisztérium ellenjelentkezése' jellegű, 2027-es koltségvetési 1000+ Mrd Ft-os megtakarítási szám (ATV, 2026-11-28 említve a hirkereso.hu lapszemle összefoglalójában) a korábban (2026-10-20/31) már rögzített, a 2027-es költségvetési törvényjavaslatra vonatkozó megtakaritas-2027-koltsegvetes-kiadascsokkentes-2026-10 tétel ismételt említése volt, nem új esemény, ezért nem hozott létre új tételt vagy frissítést."
+   "A kormany.hu/atlathato/feljelentes oldal tartalma (64 ügy, 59 egyedi tétel, 4007 Mrd Ft, 74,0 Mrd Ft visszafizetve/megtakarítva) a WebFetch-es ellenőrzés szerint változatlan a 2026-11-13-i állapothoz képest — nem volt szükség frissítésre a reported-osszesito-2026-09 vagy egyéb tételeken.",
+   "Mintegy 18 tematikus WebSearch (feljelentés/megtakarítás/visszaszerzés/EU-forrás/elveszett uniós forrás/túlárazás kulcsszavakkal, 2026-11-26–29 ablakra fókuszálva) és a kiegészítő források (K-Monitor, mnvvh.hu, ügyészség.hu) ellenőrzése nem hozott az adattárban még nem szereplő, új, konkrét tényt vagy összeget — a legutóbbi (2026-11-28 17:01-es) futás óta eltelt kb. 13 órában nem jelent meg új, a szűrési szabályoknak megfelelő cikk.",
+   "Az mnvvh.hu/hirek és az ugyeszseg.hu oldalak legfrissebb bejegyzései (Matolcsy-ügy letartóztatás-meghosszabbítás, Seszták-ügy készpénztalálás) mind már rögzített tételek (reported-mnb-matolcsy-alapitvanyok-2026-09, reported-sesztak-miklos-korrupcio-2026-09) frissítéseit erősítik meg, érdemi új adatot nem tartalmaznak.",
+   "A KSH novemberi fogyasztói árindex gyorstájékoztatója (várható közzététel: 2026-12-09 körül) és a 2026 Q3 GDP részletes, komponensenkénti bontása (várható: 2026-12-01) e futás idején még nem jelent meg; a macro_snapshots dokumentum emiatt a 2026-11-28T17-01-es snapshot értékeit vette át változatlanul.",
+   "Az MNB EUR/HUF hivatalos fixingjének 2026-11-28/29-i értéke nem volt megbízhatóan azonosítható WebSearch-csel; a 2026-11-27-i (369,7 Ft/EUR) érték maradt érvényben."
   ],
   "eu_lost_items_new": 0,
-  "finished_at": "2026-11-28T17:30:00+01:00",
+  "finished_at": "2026-11-29T05:58:00+01:00",
   "items_duplicate": 0,
-  "items_found_total": 3,
+  "items_found_total": 0,
   "items_needs_review": 0,
   "items_new": 0,
-  "reported_cases_new": 1,
-  "reported_cases_updated": 2,
+  "reported_cases_new": 0,
+  "reported_cases_updated": 0,
   "sources_checked": [
-   "kormany.hu/atlathato/feljelentes (hivatalos, 2026-11-13-i állapot: 64 ügy, 4007 Mrd Ft, 74,0 Mrd Ft visszafizetve/megtakarítva — változatlan)",
-   "mnvvh.hu/hirek (legfrissebb: 2026-11-23, Matolcsy-ügy; nincs új, még nem rögzített konkrét ügy)",
-   "ugyeszseg.hu/category/hirek/kozponti-nyomozo-fougyeszseg (legfrissebb: 2026-11-25, nincs új konkrét közpénzügyi ügy)",
-   "k-monitor.hu (WebSearch, célzott keresések)",
-   "hirkereso.hu (gazdaság/friss rovat áttekintve)",
-   "kormany.hu",
+   "kormany.hu/atlathato/feljelentes",
+   "k-monitor.hu (WebSearch)",
+   "mnvvh.hu/hirek",
+   "ugyeszseg.hu/category/hirek/kozponti-nyomozo-fougyeszseg",
+   "hirkereso.hu (nem adott releváns, kategória-specifikus találatot)",
    "telex.hu",
    "444.hu",
+   "index.hu",
    "portfolio.hu",
    "economx.hu",
-   "index.hu",
+   "vg.hu",
    "hvg.hu",
-   "konfront.hu",
-   "hirnavigator.hu",
-   "eduline.hu",
-   "mnb.hu/arfolyamok",
-   "adozona.hu"
+   "infostart.hu",
+   "privatbankar.hu",
+   "adozona.hu",
+   "KSH (sajtón keresztül)",
+   "MNB (sajtón keresztül)"
   ],
-  "started_at": "2026-11-28T16:30:00+01:00",
-  "id": "2026-11-28T17-01"
+  "started_at": "2026-11-29T05:55:00+01:00",
+  "id": "2026-11-29T05-58"
  },
  "run_history": [
+  {
+   "finished_at": "2026-11-29T05:58:00+01:00",
+   "started_at": "2026-11-29T05:55:00+01:00",
+   "items_new": 0,
+   "reported_cases_new": 0,
+   "reported_cases_updated": 0,
+   "eu_lost_items_new": 0
+  },
   {
    "finished_at": "2026-11-28T17:30:00+01:00",
    "started_at": "2026-11-28T16:30:00+01:00",
@@ -5402,22 +5410,14 @@
    "reported_cases_new": 0,
    "reported_cases_updated": 0,
    "eu_lost_items_new": 0
-  },
-  {
-   "finished_at": "2026-10-26T17:05:00+01:00",
-   "started_at": "2026-10-26T16:56:00+01:00",
-   "items_new": 0,
-   "reported_cases_new": 0,
-   "reported_cases_updated": 0,
-   "eu_lost_items_new": 0
   }
  ],
  "run_summary": {
-  "run_id": "2026-11-28T16:03:34+00:00",
-  "new": 1,
+  "run_id": "2026-11-29T05:01:54+00:00",
+  "new": 0,
   "modified": 0,
-  "confirmed_only": 2,
-  "touched": 3,
+  "confirmed_only": 0,
+  "touched": 0,
   "pending_review": 4,
   "by_section": {
    "items": {
@@ -5426,36 +5426,16 @@
     "confirmed_only": 0
    },
    "reported_cases": {
-    "new": 1,
+    "new": 0,
     "modified": 0,
-    "confirmed_only": 2
+    "confirmed_only": 0
    }
   },
-  "new_ids": [
-   "r:reported-nagy-ervin-kulturalis-tamogatas-2026-11"
-  ],
+  "new_ids": [],
   "modified_ids": [],
-  "confirmed_ids": [
-   "r:reported-neumann-egyetem-optima-kotveny-2026-08",
-   "r:reported-szazadveg-kutatasok-2026-09"
-  ]
+  "confirmed_ids": []
  },
  "run_summary_history": [
-  {
-   "run_id": "2026-10-24T15:00:05+00:00",
-   "by_section": {
-    "items": {
-     "new": 0,
-     "modified": 0,
-     "confirmed_only": 0
-    },
-    "reported_cases": {
-     "new": 0,
-     "modified": 0,
-     "confirmed_only": 0
-    }
-   }
-  },
   {
    "run_id": "2026-10-25T05:01:02+00:00",
    "by_section": {
@@ -6938,6 +6918,21 @@
      "new": 1,
      "modified": 0,
      "confirmed_only": 2
+    }
+   }
+  },
+  {
+   "run_id": "2026-11-29T05:01:54+00:00",
+   "by_section": {
+    "items": {
+     "new": 0,
+     "modified": 0,
+     "confirmed_only": 0
+    },
+    "reported_cases": {
+     "new": 0,
+     "modified": 0,
+     "confirmed_only": 0
     }
    }
   }
