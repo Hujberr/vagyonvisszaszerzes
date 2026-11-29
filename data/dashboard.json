@@ -1,6 +1,6 @@
 {
  "schema_version": 1,
- "generated_at": "2026-11-29T05:01:54+00:00",
+ "generated_at": "2026-11-29T11:00:44+00:00",
  "summary": {
   "megtakaritas_verified_huf": 2947290700000,
   "visszaszerzes_verified_huf": 1634319300000,
@@ -4357,7 +4357,7 @@
    "url": "https://magyarnemzet.hu/gazdasag/2026/09/allamadossag-novekedes"
   },
   "allamadossag_huf": 65716000000000,
-  "collected_at": "2026-11-29T05:58:00+01:00",
+  "collected_at": "2026-11-29T11:59:00+01:00",
   "elozo": {
    "allamadossag": {
     "period": null,
@@ -4570,18 +4570,19 @@
    "publish_date": "2026-09-22",
    "url": "https://www.portfolio.hu/gazdasag/20260922/itt-az-mnb-uj-elorejelzese-hiaba-a-nemzetkozi-kockazatok-mersekelt-marad-az-idei-inflacio-864484"
   },
-  "id": "2026-11-29T05-58"
+  "id": "2026-11-29T11-59"
  },
  "last_run": {
   "errors": [
-   "A kormany.hu/atlathato/feljelentes oldal tartalma (64 ügy, 59 egyedi tétel, 4007 Mrd Ft, 74,0 Mrd Ft visszafizetve/megtakarítva) a WebFetch-es ellenőrzés szerint változatlan a 2026-11-13-i állapothoz képest — nem volt szükség frissítésre a reported-osszesito-2026-09 vagy egyéb tételeken.",
-   "Mintegy 18 tematikus WebSearch (feljelentés/megtakarítás/visszaszerzés/EU-forrás/elveszett uniós forrás/túlárazás kulcsszavakkal, 2026-11-26–29 ablakra fókuszálva) és a kiegészítő források (K-Monitor, mnvvh.hu, ügyészség.hu) ellenőrzése nem hozott az adattárban még nem szereplő, új, konkrét tényt vagy összeget — a legutóbbi (2026-11-28 17:01-es) futás óta eltelt kb. 13 órában nem jelent meg új, a szűrési szabályoknak megfelelő cikk.",
-   "Az mnvvh.hu/hirek és az ugyeszseg.hu oldalak legfrissebb bejegyzései (Matolcsy-ügy letartóztatás-meghosszabbítás, Seszták-ügy készpénztalálás) mind már rögzített tételek (reported-mnb-matolcsy-alapitvanyok-2026-09, reported-sesztak-miklos-korrupcio-2026-09) frissítéseit erősítik meg, érdemi új adatot nem tartalmaznak.",
-   "A KSH novemberi fogyasztói árindex gyorstájékoztatója (várható közzététel: 2026-12-09 körül) és a 2026 Q3 GDP részletes, komponensenkénti bontása (várható: 2026-12-01) e futás idején még nem jelent meg; a macro_snapshots dokumentum emiatt a 2026-11-28T17-01-es snapshot értékeit vette át változatlanul.",
-   "Az MNB EUR/HUF hivatalos fixingjének 2026-11-28/29-i értéke nem volt megbízhatóan azonosítható WebSearch-csel; a 2026-11-27-i (369,7 Ft/EUR) érték maradt érvényben."
+   "A kormany.hu/atlathato/feljelentes oldal tartalma (64 ügy, 4007 Mrd Ft, 74,0 Mrd Ft visszafizetve/megtakarítva, 2026-11-13-i állapot) ebben a futásban is változatlan volt a legutóbbi (2026-11-19-es) ellenőrzéshez képest — nem volt szükség frissítésre a reported-osszesito-2026-09 tételen.",
+   "hirkereso.hu/politika 404-es hibával nem volt elérhető; helyette a hirkereso.hu főoldala lett lekérve, amely nem tartalmazott önálló 'Politika' rovatot, csak 'Gazdaság' és vegyes rovatokat.",
+   "A k-monitor.hu site:-alapú WebSearch-lekérés ebben a futásban sem adott vissza közvetlen k-monitor.hu találatot (a keresőmotor nem vette figyelembe a site: szűrőt); a releváns témák (Seszták-ügy, Volánbusz, mentelmi jog) más portálokról (444.hu, Economx, Infostart) voltak azonosíthatók, ezek azonban mind már a meglévő items/reported_cases tételekben szerepelnek.",
+   "Ez a futás néhány órával a mai (2026-11-29 05:58-as) korábbi futás után indult; a kb. 10-12 tematikus kereséssel és a kötelező kiegészítő forrásokkal sem volt azonosítható olyan tény, esemény vagy összeg, amely a legutóbbi futások óta (2026-11-28-ig lefedett) még nem szerepelne az adattárban — minden talált cikk vagy a már rögzített tételeket erősítette meg (pl. Seszták-ügy készpénzlefoglalása, Matolcsy-ügy letartóztatás-meghosszabbítása, Nagy Ervin kulturális támogatási ügye), vagy nem felelt meg a felvételi szűrési szabályoknak (pl. fővárosi/önkormányzati létszámcsökkentés, nem állami/kormányzati megtakarítás).",
+   "A KSH 2026 Q3-as GDP részletes bontása és az októberi munkanélküliségi gyorstájékoztató e futás idején még nem jelent meg (december 1-i, illetve későbbi közzétételi dátum várható) — a macro_snapshots dokumentum ezért a 2026-11-29 05:58-as pillanatkép adatait vette át változatlanul, új hivatalos publikáció hiányában.",
+   "Újabb (2026-11-28/29-i) hivatalos MNB EUR/HUF fixing nem volt megbízhatóan azonosítható ebben a futásban sem; a 2026-11-27-i (369,7 Ft/EUR) érték maradt érvényben."
   ],
   "eu_lost_items_new": 0,
-  "finished_at": "2026-11-29T05:58:00+01:00",
+  "finished_at": "2026-11-29T13:10:00+01:00",
   "items_duplicate": 0,
   "items_found_total": 0,
   "items_needs_review": 0,
@@ -4590,27 +4591,35 @@
   "reported_cases_updated": 0,
   "sources_checked": [
    "kormany.hu/atlathato/feljelentes",
-   "k-monitor.hu (WebSearch)",
    "mnvvh.hu/hirek",
    "ugyeszseg.hu/category/hirek/kozponti-nyomozo-fougyeszseg",
-   "hirkereso.hu (nem adott releváns, kategória-specifikus találatot)",
+   "hirkereso.hu",
+   "k-monitor.hu (WebSearch)",
    "telex.hu",
    "444.hu",
    "index.hu",
+   "hvg.hu",
    "portfolio.hu",
    "economx.hu",
-   "vg.hu",
-   "hvg.hu",
    "infostart.hu",
+   "penzcentrum.hu",
    "privatbankar.hu",
-   "adozona.hu",
-   "KSH (sajtón keresztül)",
-   "MNB (sajtón keresztül)"
+   "vg.hu",
+   "euronews.hu (EU források)",
+   "euobserver.com"
   ],
-  "started_at": "2026-11-29T05:55:00+01:00",
-  "id": "2026-11-29T05-58"
+  "started_at": "2026-11-29T11:59:00+01:00",
+  "id": "2026-11-29T11-59"
  },
  "run_history": [
+  {
+   "finished_at": "2026-11-29T13:10:00+01:00",
+   "started_at": "2026-11-29T11:59:00+01:00",
+   "items_new": 0,
+   "reported_cases_new": 0,
+   "reported_cases_updated": 0,
+   "eu_lost_items_new": 0
+  },
   {
    "finished_at": "2026-11-29T05:58:00+01:00",
    "started_at": "2026-11-29T05:55:00+01:00",
@@ -5402,18 +5411,10 @@
    "reported_cases_new": 0,
    "reported_cases_updated": 0,
    "eu_lost_items_new": 0
-  },
-  {
-   "finished_at": "2026-10-27T06:35:00+02:00",
-   "started_at": "2026-10-27T06:00:00+02:00",
-   "items_new": 0,
-   "reported_cases_new": 0,
-   "reported_cases_updated": 0,
-   "eu_lost_items_new": 0
   }
  ],
  "run_summary": {
-  "run_id": "2026-11-29T05:01:54+00:00",
+  "run_id": "2026-11-29T11:00:44+00:00",
   "new": 0,
   "modified": 0,
   "confirmed_only": 0,
@@ -5436,21 +5437,6 @@
   "confirmed_ids": []
  },
  "run_summary_history": [
-  {
-   "run_id": "2026-10-25T05:01:02+00:00",
-   "by_section": {
-    "items": {
-     "new": 0,
-     "modified": 0,
-     "confirmed_only": 0
-    },
-    "reported_cases": {
-     "new": 0,
-     "modified": 0,
-     "confirmed_only": 0
-    }
-   }
-  },
   {
    "run_id": "2026-10-25T11:02:39+00:00",
    "by_section": {
@@ -6923,6 +6909,21 @@
   },
   {
    "run_id": "2026-11-29T05:01:54+00:00",
+   "by_section": {
+    "items": {
+     "new": 0,
+     "modified": 0,
+     "confirmed_only": 0
+    },
+    "reported_cases": {
+     "new": 0,
+     "modified": 0,
+     "confirmed_only": 0
+    }
+   }
+  },
+  {
+   "run_id": "2026-11-29T11:00:44+00:00",
    "by_section": {
     "items": {
      "new": 0,
