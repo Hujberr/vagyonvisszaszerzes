@@ -1,13 +1,13 @@
 {
  "schema_version": 1,
- "generated_at": "2026-11-29T16:00:22+00:00",
+ "generated_at": "2026-11-30T05:02:37+00:00",
  "summary": {
   "megtakaritas_verified_huf": 2947290700000,
   "visszaszerzes_verified_huf": 1634319300000,
   "eu_forras_verified_huf": 8251000000000,
   "eu_forras_lost_huf": 730000000000,
   "items_count": 43,
-  "reported_cases_count": 83
+  "reported_cases_count": 84
  },
  "items": [
   {
@@ -2502,6 +2502,48 @@
    "updated_at": "2026-11-06T11:37:02+00:00"
   },
   {
+   "additional_sources": [
+    {
+     "name": "444.hu",
+     "published_date": "2026-02-07",
+     "url": "https://444.hu/2026/02/07/mar-nyomoznak-a-gyori-lakaskassza-miatt-ahonnan-pinter-bence-szerint-17-milliard-forint-tunt-el"
+    },
+    {
+     "name": "Telex",
+     "published_date": "2026-02-03",
+     "url": "https://telex.hu/belfold/2026/02/03/gyor-gyor-szol-pinter-bence-fidesz-kdnp-feloszlas-feljelentes"
+    },
+    {
+     "name": "Telex (adatgyűjtés a Győr-Szolnál)",
+     "published_date": "2026-05-13",
+     "url": "https://telex.hu/belfold/2026/05/13/gyor-szol-adatgyujtes-feljelentes-lakaskassza-nyomozas-pinter-bence"
+    },
+    {
+     "name": "Portfolio.hu",
+     "published_date": "2026-05-13",
+     "url": "https://www.portfolio.hu/gazdasag/20260513/rendorok-szalltak-ki-a-gyor-szolhoz-dagad-a-gyori-lakasalap-botrany-836514"
+    }
+   ],
+   "alleged_amount_huf": 1700000000,
+   "alleged_amount_text": "legalább 1,7 milliárd forint (a városi lakáskasszából, 2025 januárja és szeptembere közötti időszakra vonatkozóan)",
+   "confirmed_recovered_huf": 0,
+   "description": "Pintér Bence győri polgármester feljelentést tett ismeretlen tettes ellen, mert szerinte a Győr-Szol Zrt. által kezelt városi lakáskasszából legalább 1,7 milliárd forint hiányzik. A Veszprém Vármegyei Rendőr-főkapitányság a feljelentés nyomán büntetőeljárást indított különösen jelentős vagyoni hátrányra elkövetett hűtlen kezelés gyanúja miatt. A Győr-Szol vezetése vitatja az állítást, szerintük egy forint sem hiányzik, a bankszámlán látszó összeg nagyobb része folyószámla-hitel volt.",
+   "ministry": "Veszprém Vármegyei Rendőr-főkapitányság (rendőrségi nyomozás, Pintér Bence győri polgármester feljelentésére; nem kormányzati/minisztériumi feljelentés) — érintett szervezet: Győr-Szol Zrt. (győri városüzemeltető cég)",
+   "recovered_item_id": null,
+   "report_date": "2026-02-07",
+   "report_source": {
+    "name": "HVG",
+    "published_date": "2026-02-08",
+    "url": "https://hvg.hu/itthon/20260208_buntetoeljaras-indult-a-gyorben-eltunt-1-7-milliardos-lakaskassza-penz-miatt"
+   },
+   "status": "under_investigation",
+   "subject": "Győr-Szol Zrt. — városi lakáskassza eltűnt 1,7 milliárd forintja",
+   "verification_notes": "ÚJ TÉTEL (2026-11-30 05:56-os futás, hirkereso.hu/WebSearch-en keresztül azonosított, régebbi — 2026 februári — ügy, amely a korábbi futások adattárában még nem szerepelt). Önkormányzati szintű (győri) ügy, nem kormányzati/minisztériumi feljelentés, ezért nem szerepel a kormany.hu/atlathato/feljelentes hivatalos listáján. A legfrissebb fellelt fejlemény 2026 május 13-i: a rendőrség adatokat gyűjtött be a Győr-Szolnál, és ugyanazon a héten lemondott a cég elnök-vezérigazgatója, Sárkány Péter. Vádemelésről vagy gyanúsítotti kihallgatásról konkrét névvel nincs megerősített hír; tényleges, az önkormányzathoz visszakerült vagyon nincs, a confirmed_recovered_huf ezért 0. Megkülönböztetendő a 2026-02-04-i, győri hulladékgazdálkodási (GYHG) 758 millió forintos túlárazási ügytől (telex.hu, vádirat benyújtva) — az egy másik győri városi cég és más ügy, nem rögzítve ebben a futásban terjedelmi okokból, egy következő futásban megfontolható önálló tételként.",
+   "id": "reported-gyor-szol-lakaskassza-2026-02",
+   "updated_at": "2026-11-30T05:02:37+00:00",
+   "first_seen_at": "2026-11-30T05:02:37+00:00"
+  },
+  {
    "alleged_amount_huf": null,
    "alleged_amount_text": "Az alapítvány 2026-os állami támogatása 580 millió forint, az évek során összesen kb. 3,8 milliárd forint; konkrétan vitatott tételek: kb. 3,5 millió forint utazási költségtérítés egy személynél két év alatt, összesen kb. 10 millió forint utazási jellegű kiadás, valamint havi 700 ezer forintos kuratóriumi elnöki tiszteletdíj",
    "confirmed_recovered_huf": 0,
@@ -4357,7 +4399,7 @@
    "url": "https://magyarnemzet.hu/gazdasag/2026/09/allamadossag-novekedes"
   },
   "allamadossag_huf": 65716000000000,
-  "collected_at": "2026-11-29T11:59:00+01:00",
+  "collected_at": "2026-11-30T05:56:00+01:00",
   "elozo": {
    "allamadossag": {
     "period": null,
@@ -4397,9 +4439,9 @@
    {
     "key": "munkanelkulisegi_rata",
     "label_en": "Unemployment rate",
-    "label_hu": "Munkanélküliségi ráta",
+    "label_hu": "Munkanélküliégi ráta",
     "note_en": "KSH's October flash report had not yet been published at the time of this run.",
-    "note_hu": "A KSH októberi hónapra vonatkozó gyorstájékoztatója e futás idején (2026-11-29) még nem jelent meg.",
+    "note_hu": "A KSH októberi hónapra vonatkozó gyorstájékoztatója e futás idején (2026-11-30) még nem jelent meg.",
     "period": "2026-09",
     "prev_period": "2026-08",
     "prev_value": 4.7,
@@ -4462,8 +4504,8 @@
     "key": "eur_huf",
     "label_en": "Official EUR/HUF rate (MNB)",
     "label_hu": "Euró hivatalos árfolyama (MNB)",
-    "note_en": "The USD rate on the same day was 337.26 Ft/USD. No reliably confirmed newer MNB fixing was found in this run.",
-    "note_hu": "A dollár árfolyama ugyanezen a napon 337,26 Ft/USD volt. E futásban nem volt megbízhatóan azonosítható újabb (2026-11-28/29-i) hivatalos MNB-fixing, ezért a legutóbbi ismert érték maradt érvényben.",
+    "note_en": "The USD rate on the same day was 337.26 Ft/USD. No reliably confirmed newer MNB fixing was found in this run either.",
+    "note_hu": "A dollár árfolyama ugyanezen a napon 337,26 Ft/USD volt. E futásban sem volt megbízhatóan azonosítható újabb (2026-11-28/29/30-i) hivatalos MNB-fixing, ezért a legutóbbi ismert érték maradt érvényben.",
     "period": "2026-11-27",
     "prev_period": "2026-11-26",
     "prev_value": 372,
@@ -4540,7 +4582,7 @@
    {
     "key": "allamadossag_gdp_arany",
     "label_en": "Government debt to GDP",
-    "label_hu": "Államadósság a GDP arányában",
+    "label_hu": "Államadosság a GDP arányában",
     "note_hu": "A 2026 Q3-i MNB pénzügyi számla adat e futás idején még nem jelent meg.",
     "period": "2026-06-30",
     "prev_period": "2026-03-31",
@@ -4570,53 +4612,50 @@
    "publish_date": "2026-09-22",
    "url": "https://www.portfolio.hu/gazdasag/20260922/itt-az-mnb-uj-elorejelzese-hiaba-a-nemzetkozi-kockazatok-mersekelt-marad-az-idei-inflacio-864484"
   },
-  "id": "2026-11-29T11-59"
+  "id": "2026-11-30T05-56"
  },
  "last_run": {
   "errors": [
-   "Ez a futás ugyanazon a napon (2026-11-29) a harmadik, a 05:58-as és 11:59-es futások után; a kormany.hu/atlathato/feljelentes oldal tartalma (64 ügy, 4007 Mrd Ft, 74,0 Mrd Ft visszafizetve/megtakarítva, 2026-11-13-i állapot) ismételt WebFetch-es ellenőrzéssel is változatlan volt.",
-   "hirkereso.hu-n nincs önálló 'Politika' rovat ezen a futáson sem; a 'Gazdaság' és vegyes rovatok áttekintve, az ott talált tételek (Alteo-Eltex magánjogi vita, Tiborcz-köri magánszemélyi vagyonvisszaszerzési kísérlet) nem minősülnek állami megtakarítás/visszaszerzés/feljelentés eseménynek, ezért nem kerültek be.",
-   "A site:k-monitor.hu szűrő ezen a futáson sem működött a WebSearch-ben (a kereső nem vette figyelembe); az általános kereséssel talált témák mind már rögzített tételek.",
-   "Külön ellenőrzés történt az Európai Bizottság 2026-11-20-i, Magyarország 10 milliárd eurós RRF-kifizetési kérelmét részlegesen jóváhagyó döntéséről (hirlevel.egov.hu, Index, HVG, Helló Magyar, 10perc.hu, Napiújság) — ez a tény már a 2026-11-20 17:00-ás és 2026-11-26-os futásokban rögzítve lett az eu-forras-megallapodas-2026-05 tétel verification_notes-ában; a received_huf mező továbbra is 0, mert a tényleges kifizetés a Gazdasági és Pénzügyi Bizottság (EFC) négyhetes véleményezése után, 2026 végéig várható, új, a korábbitól eltérő tény nem merült fel.",
-   "A Seszták-ügy (NVVH, kiásott készpénz, Fabó György-kapcsolat) és a Matolcsy-ügy (letartóztatás meghosszabbítása) ezen a futáson is csak a már rögzített tényeket erősítette meg (mnvvh.hu/hirek, ugyeszseg.hu), érdemi új adat nem merült fel.",
-   "Mintegy 10-12 tematikus WebSearch (megtakarítás, visszaszerzés, feljelentés, túlárazás, EU-forrás megérkezett/elveszett kulcsszavakkal) nem hozott az adattárban még nem szereplő, a felvételi szabályoknak megfelelő új tényt."
+   "hirkereso.hu/rovat/politika közvetlen lekérése 404-et adott; a főoldal (hirkereso.hu) lekérése működött, a Politika rovat tartalma csak részlegesen (vegyesen a Gazdaság rovattal) volt azonosítható a lapról.",
+   "A kormany.hu/atlathato/feljelentes oldal tartalma e futásban változatlan volt a legutóbbi (2026-11-29 17:00-s) futáshoz képest (64 ügy, 4007 Mrd Ft, 74,0 Mrd Ft visszafizetve/megtakarítva) — nem hiba, csak nem volt új hivatalos adat."
   ],
   "eu_lost_items_new": 0,
-  "finished_at": "2026-11-29T16:59:00+01:00",
+  "finished_at": "2026-11-30T06:40:00+01:00",
   "items_duplicate": 0,
   "items_found_total": 0,
   "items_needs_review": 0,
   "items_new": 0,
-  "reported_cases_new": 0,
+  "reported_cases_new": 1,
   "reported_cases_updated": 0,
   "sources_checked": [
    "kormany.hu/atlathato/feljelentes",
+   "K-Monitor (WebSearch, site:k-monitor.hu)",
    "mnvvh.hu/hirek",
-   "ugyeszseg.hu/category/hirek/kozponti-nyomozo-fougyeszseg",
+   "ugyeszseg.hu (Központi Nyomozó Főügyészség rovat)",
    "hirkereso.hu",
-   "k-monitor.hu (WebSearch)",
-   "telex.hu",
    "444.hu",
-   "index.hu",
-   "hvg.hu",
-   "portfolio.hu",
-   "economx.hu",
-   "infostart.hu",
-   "penzcentrum.hu",
-   "privatbankar.hu",
-   "vg.hu",
-   "euronews.hu/hu.euronews.com",
-   "hirlevel.egov.hu",
-   "dailynewshungary.com",
-   "hellomagyar.hu",
-   "10perc.hu",
-   "napiujsag.hu",
-   "piacesprofit.hu"
+   "Telex",
+   "Index",
+   "HVG",
+   "Portfolio.hu",
+   "Economx",
+   "Infostart",
+   "Privátbankár",
+   "Pénzcentrum",
+   "Napiújság/egyéb lapszemlei források (WebSearch útján)"
   ],
-  "started_at": "2026-11-29T16:30:00+01:00",
-  "id": "2026-11-29T16-59"
+  "started_at": "2026-11-30T05:56:00+01:00",
+  "id": "2026-11-30T05-56"
  },
  "run_history": [
+  {
+   "finished_at": "2026-11-30T06:40:00+01:00",
+   "started_at": "2026-11-30T05:56:00+01:00",
+   "items_new": 0,
+   "reported_cases_new": 1,
+   "reported_cases_updated": 0,
+   "eu_lost_items_new": 0
+  },
   {
    "finished_at": "2026-11-29T16:59:00+01:00",
    "started_at": "2026-11-29T16:30:00+01:00",
@@ -5408,22 +5447,14 @@
    "reported_cases_new": 1,
    "reported_cases_updated": 0,
    "eu_lost_items_new": 0
-  },
-  {
-   "finished_at": "2026-10-27T17:05:00+01:00",
-   "started_at": "2026-10-27T16:30:00+01:00",
-   "items_new": 0,
-   "reported_cases_new": 0,
-   "reported_cases_updated": 0,
-   "eu_lost_items_new": 0
   }
  ],
  "run_summary": {
-  "run_id": "2026-11-29T16:00:22+00:00",
-  "new": 0,
+  "run_id": "2026-11-30T05:02:37+00:00",
+  "new": 1,
   "modified": 0,
   "confirmed_only": 0,
-  "touched": 0,
+  "touched": 1,
   "pending_review": 4,
   "by_section": {
    "items": {
@@ -5432,31 +5463,18 @@
     "confirmed_only": 0
    },
    "reported_cases": {
-    "new": 0,
+    "new": 1,
     "modified": 0,
     "confirmed_only": 0
    }
   },
-  "new_ids": [],
+  "new_ids": [
+   "r:reported-gyor-szol-lakaskassza-2026-02"
+  ],
   "modified_ids": [],
   "confirmed_ids": []
  },
  "run_summary_history": [
-  {
-   "run_id": "2026-10-26T05:04:37+00:00",
-   "by_section": {
-    "items": {
-     "new": 0,
-     "modified": 0,
-     "confirmed_only": 0
-    },
-    "reported_cases": {
-     "new": 0,
-     "modified": 0,
-     "confirmed_only": 0
-    }
-   }
-  },
   {
    "run_id": "2026-10-26T11:04:33+00:00",
    "by_section": {
@@ -6937,6 +6955,21 @@
     },
     "reported_cases": {
      "new": 0,
+     "modified": 0,
+     "confirmed_only": 0
+    }
+   }
+  },
+  {
+   "run_id": "2026-11-30T05:02:37+00:00",
+   "by_section": {
+    "items": {
+     "new": 0,
+     "modified": 0,
+     "confirmed_only": 0
+    },
+    "reported_cases": {
+     "new": 1,
      "modified": 0,
      "confirmed_only": 0
     }
