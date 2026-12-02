@@ -1,13 +1,13 @@
 {
  "schema_version": 1,
- "generated_at": "2026-12-01T11:02:41+00:00",
+ "generated_at": "2026-12-02T11:00:30+00:00",
  "summary": {
   "megtakaritas_verified_huf": 2947290700000,
   "visszaszerzes_verified_huf": 1634319300000,
-  "eu_forras_verified_huf": 8251000000000,
+  "eu_forras_verified_huf": 8253210000000,
   "eu_forras_lost_huf": 730000000000,
-  "items_count": 43,
-  "reported_cases_count": 86
+  "items_count": 44,
+  "reported_cases_count": 87
  },
  "items": [
   {
@@ -301,6 +301,50 @@
    "id": "eu-forras-safe-vedelmi-hitel-2026-10",
    "first_seen_at": "2026-11-09T16:02:51+00:00",
    "updated_at": "2026-11-10T16:04:15+00:00"
+  },
+  {
+   "additional_sources": [
+    {
+     "name": "Index",
+     "published_date": "2026-12-01",
+     "url": "https://index.hu/gazdasag/2026/12/01/magyarorszag-europai-bizottsag-europai-unio-szolidaritasi-alap-aszaly-tamogatas/"
+    }
+   ],
+   "agreed_huf": 2210000000,
+   "agreed_original_huf": 2210000000,
+   "agreed_text": "6 millió euró előleg (a végleges, teljes támogatási összegről 2027-ben dönthetnek az uniós jogalkotók)",
+   "amount_huf": 2210000000,
+   "amount_text": "6 millió euró (mintegy 2,21 milliárd forint)",
+   "category": "eu_forras",
+   "collected_at": "2026-12-01T12:00:00+01:00",
+   "currency_note": "6 millió euró, kb. 368 Ft/EUR árfolyamon forintra átszámítva",
+   "dedup_key": "eu_forras|szolidaritasi alap aszalykar elolegfolyositas europai bizottsag|2210000000",
+   "description": "Az Európai Bizottság 2026. december 1-jén jóváhagyta egy 6 millió eurós (mintegy 2,21 milliárd forintos) előleg folyósítását Magyarország számára az Európai Unió Szolidaritási Alapjából, a 2026 nyári aszálykárok enyhítésére. A végleges, teljes támogatási összegről a Bizottság szerint 2027-ben dönthetnek az uniós jogalkotók.",
+   "disbursement_as_of": "2026-12-01",
+   "disbursement_source": {
+    "name": "Telex",
+    "published_date": "2026-12-01",
+    "url": "https://telex.hu/gazdasag/2026/12/01/magyarorszag-hatmillio-euro-2-2-milliard-forint-aszalykarok-enyhitese-europai-unio-szolidaritasi-alap"
+   },
+   "duplicate_of": null,
+   "event_date": "2026-12-01",
+   "framework_label": "EU Szolidaritási Alap (aszálykár-enyhítés)",
+   "framework_type": "kiegeszito",
+   "from_whom": null,
+   "lost_huf": 0,
+   "lost_items": [],
+   "lost_text": null,
+   "received_huf": 0,
+   "received_text": "A Bizottság 2026. december 1-jén hagyta jóvá a 6 millió eurós előleg folyósítását; a tényleges, kincstárba történő megérkezés dátuma a sajtóhírekből nem derül ki.",
+   "source_name": "Telex",
+   "source_published_date": "2026-12-01",
+   "source_url": "https://telex.hu/gazdasag/2026/12/01/magyarorszag-hatmillio-euro-2-2-milliard-forint-aszalykarok-enyhitese-europai-unio-szolidaritasi-alap",
+   "status": "verified",
+   "subject": "EU Szolidaritási Alap — aszálykár-enyhítési előleg",
+   "verification_notes": "ÚJ TÉTEL és ÚJ, ÖNÁLLÓ KERET (2026-12-01-es, második napi futás). Az EU-keretek szabálya szerint ez önálló keret, mert egy teljesen más uniós eszközről (az EU Szolidaritási Alapja, természeti katasztrófákhoz kapcsolódó támogatási mechanizmus) van szó, nem az RRF/kohéziós 16,4 Mrd EUR-os csomag, a Modernizációs Alap, a SAFE védelmi hitel vagy a Norvég Alap része. Két független sajtóforrás (Telex, Index) egyezően, az Európai Bizottság közlésére hivatkozva számol be a 2026-12-01-i jóváhagyásról, ezért hivatalos forrásnak megfelelő, verified státusz. Az agreed_huf a jelenleg jóváhagyott, 6 millió eurós előleget tükrözi; a cikkek szerint a végleges, teljes összegről csak 2027-ben dönthetnek az uniós jogalkotók, ezért a teljes keret nagysága még nem ismert. A received_huf 0, mert a cikkek a folyósítás JÓVÁHAGYÁSÁRÓL írnak, a tényleges, kincstárba történő megérkezésről nincs megerősített információ.",
+   "id": "eu-forras-szolidaritasi-alap-aszalykar-2026-12",
+   "updated_at": "2026-12-02T11:00:30+00:00",
+   "first_seen_at": "2026-12-02T11:00:30+00:00"
   },
   {
    "additional_sources": [],
@@ -3284,10 +3328,52 @@
    },
    "status": "reported",
    "subject": "Nagy Ervin kulturális államtitkár — 3 milliárd forintos kulturális támogatás tender nélküli szétosztása",
-   "verification_notes": "FRISSÍTVE 2026-11-30 11:56-os futás: a minisztérium (Tarr Zoltán) 2026-11-30-án leállította a vitatott, kb. 3 milliárd forintos támogatási eljárást, és közölte, hogy a döntések alapján EGYETLEN FORINTOT SEM FIZETTEK KI eddig (tehát tényleges közpénz-kiáramlás nem történt); 2027-ben új, átlátható, nyilvános elbírálású pályázatot ígérnek. Nagy Ervin államtitkár elismerte a hibát és felajánlotta lemondását, ennek elfogadásáról a futás idején még nem volt döntés. Legalább öt független sajtóforrás (Economx, Index, Fidelio, Portfolio, Origo, Piac és Profit, Újpesti Hírmondó) egyezően számol be 2026-11-30-i dátummal. Az alleged_amount_huf (3 Mrd Ft) és a confirmed_recovered_huf (0) nem változott, mert ez nem egy ténylegesen kifizetett/visszatérített összeg, hanem egy ki NEM fizetett, leállított tervezett kifizetés — ha a lemondást elfogadják vagy formális hatósági vizsgálat indul, azt egy következő futásban kell rögzíteni. Nem szerepel a kormany.hu/atlathato/feljelentes hivatalos listáján, mivel ez magánszemély feljelentésére induló ügy, és a minisztérium saját, belső döntése a leállításról, nem kormányzati gyűjtőlistás tétel. (Korábbi megjegyzés megőrizve:) ÚJ TÉTEL (2026-11-28-as futás, hirkereso.hu-n keresztül azonosítva). A feljelentést a cikkek szerint Tényi István (magánszemély) tette, állítólag 2026-11-27-én (péntek), hűtlen kezelés gyanújával; a fogadó hatóság neve a cikkekből nem derül ki pontosan. Az Economx (2026-11-28) szerint ezen túl a Fidesz-KDNP kulturális bizottsági elnöke, Szentkirályi Alexandra is feljelentést fontolt (hivatali visszaélés/hűtlen kezelés gyanúja, esetleg tiltott pártfinanszírozás), de az ő részéről a cikk megjelenéséig nem igazolt, hogy ténylegesen megtette-e — ezért ezt NEM vettem fel külön feljelentésként, csak a leírásban jelzem. A kiváltó ok: a Láthatáron Csoport (vezetője Feuer Yvette) kimaradt a támogatottak közül, és magánüzenetben kereste meg Nagy Ervint — a minisztérium ezt hibaként elismerte.",
+   "verification_notes": "FRISSÍTVE 2026-12-02 05:56-os futás: Magyar Péter miniszterelnök 2026. november 30-án az Országgyűlésben bejelentette, hogy NEM fogadja el Nagy Ervin kultúráért felelős államtitkár november 30-i lemondási felajánlását, az államtitkár a helyén marad. December 1-jén a miniszterelnök a parlamentben ismét megvédte Nagy Ervint, elmondása szerint az államtitkár vállalta a politikai felelősséget a hibáért, és megerősítette, hogy a vitatott, kb. 3 milliárd forintos keretből egyetlen forintot sem fizettek ki. Az alleged_amount_huf (3 Mrd Ft) és a confirmed_recovered_huf (0) nem változott, a status (reported) sem, mert ez politikai döntés (a lemondás visszautasítása), nem hatósági/vizsgálati fejlemény. (Korábbi megjegyzések megőrizve, l. előző verzió.)\n\nFRISSÍTVE 2026-11-30 11:56-os futás: a minisztérium (Tarr Zoltán) 2026-11-30-án leállította a vitatott, kb. 3 milliárd forintos támogatási eljárást, és közölte, hogy a döntések alapján EGYETLEN FORINTOT SEM FIZETTEK KI eddig (tehát tényleges közpénz-kiáramlás nem történt); 2027-ben új, átlátható, nyilvános elbírálású pályázatot ígérnek. Nagy Ervin államtitkár elismerte a hibát és felajánlotta lemondását. Legalább öt független sajtóforrás (Economx, Index, Fidelio, Portfolio, Origo, Piac és Profit, Újpesti Hírmondó) egyezően számol be 2026-11-30-i dátummal. Nem szerepel a kormany.hu/atlathato/feljelentes hivatalos listáján, mivel ez magánszemély feljelentésére induló ügy, és a minisztérium saját, belső döntése a leállításról, nem kormányzati gyűjtőlistás tétel. (Korábbi megjegyzés megőrizve:) ÚJ TÉTEL (2026-11-28-as futás, hirkereso.hu-n keresztül azonosítva). A feljelentést a cikkek szerint Tényi István (magánszemély) tette, állítólag 2026-11-27-én (péntek), hűtlen kezelés gyanújával; a fogadó hatóság neve a cikkekből nem derül ki pontosan. Az Economx (2026-11-28) szerint ezen túl a Fidesz-KDNP kulturális bizottsági elnöke, Szentkirályi Alexandra is feljelentést fontolt (hivatali visszaélés/hűtlen kezelés gyanúja, esetleg tiltott pártfinanszírozás), de az ő részéről a cikk megjelenéséig nem igazolt, hogy ténylegesen megtette-e — ezért ezt NEM vettem fel külön feljelentésként, csak a leírásban jelzem. A kiváltó ok: a Láthatáron Csoport (vezetője Feuer Yvette) kimaradt a támogatottak közül, és magánüzenetben kereste meg Nagy Ervint — a minisztérium ezt hibaként elismerte.",
    "id": "reported-nagy-ervin-kulturalis-tamogatas-2026-11",
    "first_seen_at": "2026-11-28T16:03:34+00:00",
-   "updated_at": "2026-12-01T11:02:41+00:00"
+   "updated_at": "2026-12-02T11:00:30+00:00"
+  },
+  {
+   "additional_sources": [
+    {
+     "name": "Magyar Hírlap",
+     "published_date": "2026-12-01",
+     "url": "https://magyarhirlap.hu/belfold/20261201-miniszteriumi-penzbol-fizette-sajat-kampanystabjat-a-volt-agrarminiszter"
+    },
+    {
+     "name": "Telex",
+     "published_date": "2026-12-01",
+     "url": "https://telex.hu/belfold/2026/12/01/hutlen-kezeles-gyanuja-miatt-tett-feljelentest-az-agrarminiszterium-nagy-istvan-volt-miniszter-fidesz-kampanystab-koltesek"
+    },
+    {
+     "name": "Portfolio.hu",
+     "published_date": "2026-12-01",
+     "url": "https://www.portfolio.hu/gazdasag/20261201/kozpenzbol-fizethettek-nagy-istvan-volt-agrarminiszter-kampanystabjat-40-millios-kar-erhette-a-tarcat-880436"
+    },
+    {
+     "name": "Globalhír.hu",
+     "published_date": "2026-12-01",
+     "url": "https://www.globalhir.hu/2026/12/01/hutlen-kezeles-gyanuja-miatt-tettek-feljelentest-nagy-istvan-volt-agrarminiszter-ugyeben/"
+    }
+   ],
+   "alleged_amount_huf": 40000000,
+   "alleged_amount_text": "mintegy 40 millió forint (a minisztérium becslése szerint, teljesítésigazolások alapján arányosítva; egy megbízott havi 730 ezer, összesen 23,2 millió forintot kapott)",
+   "confirmed_recovered_huf": 0,
+   "description": "Az Agrár- és Élelmiszergazdaságért Felelős Minisztérium 2026. december 1-jén feljelentést tett ismeretlen tettes ellen hűtlen kezelés gyanújával. A 2020 és 2026 közötti szerződések átvilágítása során négy olyan megbízást találtak, amelyek a minisztérium szerint túlléptek a miniszteri feladatokon, és Nagy István korábbi agrárminiszter politikai tevékenységét, választókerületi munkáját és kampánystábját szolgálták ki minisztériumi pénzből. A megbízottak jellemzően videókat forgattak, szerkesztettek és feliratoztak, egyes esetekben beszédírásban is segítettek.",
+   "ministry": "Agrár- és Élelmiszergazdaságért Felelős Minisztérium",
+   "recovered_item_id": null,
+   "report_date": "2026-12-01",
+   "report_source": {
+    "name": "Index",
+    "published_date": "2026-12-01",
+    "url": "https://index.hu/belfold/2026/12/01/agrarminiszterium-nagy-istvan-feljelentes/"
+   },
+   "status": "reported",
+   "subject": "Nagy István volt agrárminiszter — minisztériumi pénzből fizetett kampánystáb",
+   "verification_notes": "ÚJ TÉTEL (2026-12-02 05:56-os futás). Legalább hat független sajtóforrás (Magyar Hírlap, Index, Telex, Portfolio, Globalhír, Debreceni Nap) egyezően számol be a 2026-12-01-i feljelentésről. A minisztérium saját becslése szerint kb. 40 millió forint kár érhette a tárcát, a teljesítésigazolások alapján arányosítva; a cikkek egy konkrét komponenst részleteznek (havi 730 ezer Ft, összesen 23,2 millió Ft egy megbízottnak). Nem szerepel a kormany.hu/atlathato/feljelentes hivatalos listáján (2026-12-02-i ellenőrzés szerint, az oldal tartalma a 2026-11-13-i, 64 ügyes/4007 Mrd Ft-os állapothoz képest változatlan). Tényleges, az államhoz visszakerült vagyon nincs.",
+   "id": "reported-nagy-istvan-kampanystab-agrarminiszterium-2026-12",
+   "updated_at": "2026-12-02T11:00:30+00:00",
+   "first_seen_at": "2026-12-02T11:00:30+00:00"
   },
   {
    "additional_sources": [
@@ -4099,8 +4185,8 @@
    "subject": "Szalay-Bobrovniczky Kristóf (volt honvédelmi miniszter) és Szentkirályi Alexandra — bejelentett feljelentés közpénz-felhasználás gyanújával",
    "verification_notes": "ÚJ TÉTEL (2026-12-01-es, második napi futás; hirkereso.hu lapszemléjén keresztül azonosított, 2026-11-30-i parlamenti bejelentés). Legalább hat sajtóforrás (ATV, Vajma.info, Contextus.hu, ACNEWS, GlobalHír.hu, FrissHír24) egyezően számol be a bejelentésről, de EGYIK forrás sem erősíti meg, hogy a feljelentés a futás idejéig tényleges, formális benyújtásra került volna — a miniszterelnök csak azt közölte, hogy 'feljelentést teszünk'. Konkrét összeg, kár vagy pontos ügyszám nincs megadva, csak a két állítólagos érintett terület (külföldi utak, magáncélú szolgálati gépkocsi-használat) megnevezve. A státusz 'reported', mert ez egy hivatalos (kormányfői) bejelentés, de a tényleges feljelentés benyújtása és egy esetleges hatósági eljárás elrendelése még megerősítésre vár egy következő futásban. Megkülönböztetendő a korábban rögzített, más korábbi minisztereket (Nagy Márton, Szijjártó Péter) érintő utazási/repülőgép-használati tételektől (reported-nagy-marton-luxusutazas-2026-10, reported-szijjarto-maganrepulo-2026-09) — ez egy önálló, Szalay-Bobrovniczky Kristófot érintő ügy. Nem szerepel a kormany.hu/atlathato/feljelentes hivatalos listáján (2026-12-01-i ellenőrzés szerint).",
    "id": "reported-szalay-bobrovniczky-szentkiralyi-kozpenz-2026-11",
-   "updated_at": "2026-12-01T11:02:41+00:00",
-   "first_seen_at": "2026-12-01T11:02:41+00:00"
+   "first_seen_at": "2026-12-01T11:02:41+00:00",
+   "updated_at": "2026-12-01T11:02:41+00:00"
   },
   {
    "alleged_amount_huf": 64610000000,
@@ -4448,8 +4534,8 @@
    "subject": "Zugló városközpont irodakomplexum (ZVK Development / Bayer Construct) — az állam visszakéri a kifizetett vételárat",
    "verification_notes": "ÚJ TÉTEL (2026-12-01-es, második napi futás; hirkereso.hu lapszemléjén keresztül azonosított ügy a 2026-11-30/12-01-i hitelezői egyezségi tárgyalás kapcsán, amely a korábbi futások adattárában még nem szerepelt). Legalább hét forrás (444.hu, HVG, Telex, Economx, Origo, Portfolio.hu, Forbes.hu, Pénzcentrum, Népszava) foglalkozott az üggyel 2026 augusztusa óta. Ez NEM szerepel a kormany.hu/atlathato/feljelentes hivatalos listáján (2026-12-01-i ellenőrzés szerint, a lista változatlanul a 2026-11-13-i, 64 ügyes/4007 Mrd Ft-os állapotot mutatja) — ez egy polgári jogi/csődeljárási vagyonvisszaszerzési kísérlet (szerződéstől való elállás + hitelezői igénybejelentés), nem formális büntetőjogi feljelentés, ezért a kormányzati gyűjtőlistán sem jelenik meg névre szólóan. Az összegek forrásonként eltérnek (254,8 Mrd Ft nettó szerződéses ár / 323,6 Mrd Ft bruttó eladási ár / 300+ Mrd Ft Magyar Péter szerinti visszakövetelt összeg / 502 Mrd Ft összes hitelezői követelés, bankokkal együtt) — az alleged_amount_huf a kormány által konkrétan visszakövetelt, 300+ Mrd Ft-os összeget tükrözi. A Magyar Fejlesztési Bank (MFB) közvetett/közvetlen kitettsége a Bayer-csoport felé kb. 207 Mrd Ft (külön, nem összeadandó tétel). A tényleges, államhoz visszakerült összeg jelenleg nulla; a fejlesztő csak 38 Mrd Ft-os, készpénz nélküli egyezséget kínált a hitelezőknek 2026 novemberében, ennek elfogadásáról még nincs döntés. Figyelendő a következő futásokban a hitelezői szavazás/egyezség kimenete.",
    "id": "reported-zvk-development-bayer-zuglo-2026-09",
-   "updated_at": "2026-12-01T11:02:41+00:00",
-   "first_seen_at": "2026-12-01T11:02:41+00:00"
+   "first_seen_at": "2026-12-01T11:02:41+00:00",
+   "updated_at": "2026-12-01T11:02:41+00:00"
   }
  ],
  "macro": {
@@ -4459,7 +4545,7 @@
    "url": "https://magyarnemzet.hu/gazdasag/2026/09/allamadossag-novekedes"
   },
   "allamadossag_huf": 65716000000000,
-  "collected_at": "2026-12-01T05:59:00+01:00",
+  "collected_at": "2026-12-02T11:56:00+01:00",
   "elozo": {
    "allamadossag": {
     "period": null,
@@ -4483,8 +4569,8 @@
     "key": "gdp_novekedes_eves",
     "label_en": "GDP growth (year-on-year)",
     "label_hu": "GDP-növekedés (éves)",
-    "note_en": "KSH's flash estimate put Q3 growth at 1.5% year-on-year. The detailed breakdown was due on 1 December 2026; not yet reliably confirmed at the time of this run (early morning of that day).",
-    "note_hu": "A KSH gyorsbecslése szerint a magyar gazdaság a harmadik negyedévben az előző év azonos időszakához képest 1,5%-kal nőtt. A részletes, komponensenkénti bontást a KSH 2026. december 1-jén tette volna közzé — e futás idején (2026-12-01 kora reggel) még nem jelent meg megbízhatóan azonosítható formában.",
+    "note_en": "KSH's flash estimate put Q3 growth at 1.5% year-on-year. The detailed breakdown due 1 December 2026 could still not be reliably confirmed as of this run.",
+    "note_hu": "A KSH gyorsbecslése szerint a magyar gazdaság a harmadik negyedévben az előző év azonos időszakához képest 1,5%-kal nőtt. A 2026. december 1-jén esedékes részletes, komponensenkénti bontást e futás idején (2026-12-02) sem sikerült megbízhatóan azonosítani; a következő futásban érdemes ismét keresni.",
     "period": "2026 Q3",
     "prev_period": "2026 Q2",
     "prev_value": 1.7,
@@ -4499,9 +4585,9 @@
    {
     "key": "munkanelkulisegi_rata",
     "label_en": "Unemployment rate",
-    "label_hu": "Munkanélküliégi ráta",
-    "note_en": "KSH's October flash report had not yet been reliably confirmed at the time of this run.",
-    "note_hu": "A KSH októberi hónapra vonatkozó gyorstájékoztatója e futás idején (2026-12-01) sem jelent meg még megbízhatóan azonosítható formában.",
+    "label_hu": "Munkanélküliségi ráta",
+    "note_en": "KSH's October flash report could not be reliably confirmed in this run.",
+    "note_hu": "A KSH októberi hónapra vonatkozó gyorstájékoztatója e futás idején sem jelent meg megbízhatóan azonosítható formában.",
     "period": "2026-09",
     "prev_period": "2026-08",
     "prev_value": 4.7,
@@ -4547,8 +4633,8 @@
     "key": "jegybanki_alapkamat",
     "label_en": "Central bank base rate",
     "label_hu": "Jegybanki alapkamat",
-    "note_en": "The Monetary Council kept the base rate unchanged at 5.50% at its 17 November 2026 meeting, in a non-unanimous vote.",
-    "note_hu": "Az MNB Monetáris Tanácsa legutóbb 2026. november 17-i ülésén, nem egyhangú döntéssel 5,50 százalékon tartotta a jegybanki alapkamatot; a következő kamatdöntő ülés e futás idején még nem volt esedékes.",
+    "note_en": "The Monetary Council kept the base rate unchanged at 5.50% at its 17 November 2026 meeting; a possible December meeting outcome could not be confirmed this run.",
+    "note_hu": "Az MNB Monetáris Tanácsa legutóbb 2026. november 17-i ülésén 5,50 százalékon tartotta a jegybanki alapkamatot. E futásban nem sikerült megbízhatóan megerősíteni, hogy egy decemberi ülés hozott-e új döntést.",
     "period": "2026-11-17",
     "prev_period": "2026-10-20",
     "prev_value": 5.5,
@@ -4564,24 +4650,24 @@
     "key": "eur_huf",
     "label_en": "Official EUR/HUF rate (MNB)",
     "label_hu": "Euró hivatalos árfolyama (MNB)",
-    "note_en": "The USD rate on the same day was 337.26 Ft/USD. No reliably confirmed newer MNB fixing was found in this run either.",
-    "note_hu": "A dollár árfolyama ugyanezen a napon 337,26 Ft/USD volt. E futásban sem volt megbízhatóan azonosítható újabb (2026-11-28/29/30 vagy 12-01-i) hivatalos MNB-fixing, ezért a legutóbbi ismert érték maradt érvényben.",
-    "period": "2026-11-27",
-    "prev_period": "2026-11-26",
-    "prev_value": 372,
+    "note_en": "The official USD/HUF rate on 2026-12-02 was 339.58.",
+    "note_hu": "A dollár hivatalos MNB-árfolyama 2026-12-02-én 339,58 Ft/USD.",
+    "period": "2026-12-02",
+    "prev_period": "2026-11-27",
+    "prev_value": 369.7,
     "source": {
      "name": "MNB hivatalos árfolyamok",
-     "publish_date": "2026-11-27",
+     "publish_date": "2026-12-02",
      "url": "https://www.mnb.hu/arfolyamok"
     },
     "unit": "Ft/EUR",
-    "value": 369.7
+    "value": 368.82
    },
    {
     "key": "brutto_atlagkereset",
     "label_en": "Average gross wage",
     "label_hu": "Bruttó átlagkereset",
-    "note_hu": "A szeptemberi adat e futás idején még nem jelent meg megbízhatóan azonosítható formában.",
+    "note_hu": "A szeptemberi adat e futás idején sem jelent meg megbízhatóan azonosítható formában.",
     "period": "2026-08",
     "prev_period": "2026-07",
     "prev_value": 745500,
@@ -4627,7 +4713,7 @@
     "key": "kozponti_alrendszer_hiany",
     "label_en": "Central government deficit (year to date)",
     "label_hu": "Központi alrendszer hiánya (év eleje óta)",
-    "note_hu": "A novemberi adat e futás idején még nem jelent meg megbízhatóan azonosítható formában.",
+    "note_hu": "A novemberi adat e futás idején sem jelent meg megbízhatóan azonosítható formában.",
     "period": "2026 január–október",
     "prev_period": "2026 január–szeptember",
     "prev_value": 5261.9,
@@ -4643,7 +4729,7 @@
     "key": "allamadossag_gdp_arany",
     "label_en": "Government debt to GDP",
     "label_hu": "Államadosság a GDP arányában",
-    "note_hu": "A 2026 Q3-i MNB pénzügyi számla adat e futás idején még nem jelent meg megbízhatóan azonosítható formában.",
+    "note_hu": "A 2026 Q3-i MNB pénzügyi számla adat e futás idején sem jelent meg megbízhatóan azonosítható formában.",
     "period": "2026-06-30",
     "prev_period": "2026-03-31",
     "prev_value": 77.9,
@@ -4672,27 +4758,31 @@
    "publish_date": "2026-09-22",
    "url": "https://www.portfolio.hu/gazdasag/20260922/itt-az-mnb-uj-elorejelzese-hiaba-a-nemzetkozi-kockazatok-mersekelt-marad-az-idei-inflacio-864484"
   },
-  "id": "2026-12-01T05-59"
+  "id": "2026-12-02T11-56"
  },
  "last_run": {
   "errors": [
-   "Ez a futas a mai (2026-12-01 05:30-06:10-es) korabbi futas utan kb. 6 orával indult; a kormany.hu/atlathato/feljelentes oldal tartalma (64 ugy, 4007 Mrd Ft, 74,0 Mrd Ft visszafizetve/megtakaritva, 2026-11-13-i allapot) valtozatlan volt, nem volt szukseg frissitesre.",
-   "mnb.hu/arfolyamok HTTP 503 hibat adott, uj EUR/HUF fixing nem volt ellenorizheto; a legutobbi (2026-11-27, 369,7 Ft/EUR) ertek maradt ervenyben.",
-   "KSH 2026 Q3 reszletes GDP-bontasa (varhatoan ma, dec. 1-jen jelenik meg) es az oktoberi munkanelkulisegi gyorstajekoztato e futas idejen meg nem volt megbizhatoan azonosithato a keresesben; uj macro_snapshot ezert nem keszult, a mai (2026-12-01T05-59) korabbi pillanatkep valtozatlanul ervenyben marad.",
-   "Ket uj, korabban nem rogzitett ugyet talaltam a hirkereso.hu lapszemlejen keresztul: (1) ZVK Development/Bayer Construct - Zuglo varoskozpont irodakomplexum vetelarra visszakovetelese (kb. 300+ Mrd Ft, 2026 augusztusa ota folyamatban, hitelezoi egyezsegi targyalas 2026-11-30/12-01-en), es (2) Magyar Peter 2026-11-30-i parlamenti bejelentese feljelentesrol Szentkiralyi Alexandra es Szalay-Bobrovniczky Kristof ellen kozpenz-felhasznalas gyanujaval (osszeg nelkul) - mindketto onallo reported_cases tetelkent rogzitve.",
-   "A hirkereso.hu-n talalt harmadik teaser (Habony Arpad es Tombor Andras allitolagos 30 millio euros kifizetese a Veolia-ugylet reven) tobbszori celzott keresessel sem volt megerositheto onallo, megbizhato forrasbol; nem kerult fel az adattarba, kovetkezo futasban erdemes ujra ellenorizni.",
-   "A ZVK Development/Bayer Construct ugy nem szerepel a kormany.hu hivatalos feljelentesi listajan (polgari jogi/csodeljarasi vagyonvisszaszerzesi kiserlet, nem formalis buntetojogi feljelentes), ezert kizarolag sajtoforrasokbol rogzitve."
+   "Ez a futás a mai (2026-12-02 05:56-os) korábbi futáshoz képest kb. 6 órával később indult; legalább 12 tematikus WebSearch (megtakarítás, visszaszerzés, feljelentés, EU-forrás megérkezés/elvesztés, túlrárazás, pazarlás-kontextus, adatózók pénze) után nem találtam olyan, az adattárban még nem szereplő, a felvételi kritériumoknak megfelelő új tényt vagy eseményt, amely a mai reggeli futás (Zugló/ZVK, Nagy István agrárminisztérium, Nagy Ervin frissítés, Brexit frissítés) óta történt volna.",
+   "A 444.hu 2026-11-18-i cikke ('Negyedmilliárd forintnál is több adatózói pénzbe kerültek Orbán külföldi meccsnézései', kb. 280 M Ft) tisztán oknyomozó újépságírás, feljelentés vagy hatósági vizsgálat megindítása nélkül; a felhasználói szűrési szabály szerint (csak feljelentéssel/vizsgálattal párosulva kerül a reported_cases-be) nem került fel; követendő, hogy indít-e formális eljárást.",
+   "A mnvvh.hu/hirek (legfrissebb érdemi tétel 2026-11-19/23, Matolcsy/Seszták ügyek) és az ugyeszseg.hu (legfrissebb 2026-11-19) oldalakon nem jelent meg új, a figyelési abl akba eső közpénzügyi ügy vagy összeg.",
+   "Az ÁKK hivatalos statisztikai oldala (akk.hu) ebben a futásban sem volt közvetlenül lekérhető; az államadósság értéke változatlanul a 2026-07-31-i (Magyar Nemzet/ÁKK-adatra hivatkozó) állapotot tükrözi.",
+   "KSH: a 2026 Q3 GDP részletes (komponensenkénti) bontása, amelynek 2026-12-01-re kellett volna megjelennie, e futás idején (2026-12-02) sem volt megbízhatóan azonosítható; a gyorsbecslés (1,5%) marad érvényben.",
+   "Frissítve csak az MNB EUR/HUF (368,82 Ft, 2026-12-02) és USD/HUF (339,58 Ft) hivatalos fixing; minden többi makromutató változatlan az előző (2026-12-02T06-00) pillanatképhez képest."
   ],
   "eu_lost_items_new": 0,
-  "finished_at": "2026-12-01T12:05:00+01:00",
+  "finished_at": "2026-12-02T12:40:00+01:00",
   "items_duplicate": 0,
-  "items_found_total": 2,
+  "items_found_total": 0,
   "items_needs_review": 0,
   "items_new": 0,
-  "reported_cases_new": 2,
+  "reported_cases_new": 0,
   "reported_cases_updated": 0,
   "sources_checked": [
-   "kormany.hu/atlathato/feljelentes",
+   "kormany.hu/atlathato/feljelentes (hivatalos, teljes lista ellenőrizve WebFetch-csel: 64 ügy / 13 tárca / 4007 Mrd Ft / 74,0 Mrd Ft visszafizetve-megtakarítva — változatlan a 2026-11-13-i állapothoz képest, nem volt szükség frissítésre)",
+   "mnvvh.hu/hirek",
+   "ugyeszseg.hu/category/hirek/kozponti-nyomozo-fougyeszseg",
+   "k-monitor.hu (WebSearch)",
+   "hirkereso.hu",
    "24.hu",
    "444.hu",
    "168.hu",
@@ -4732,17 +4822,36 @@
    "partizan.hu",
    "okoshir.hu",
    "szmo.hu",
-   "K-Monitor (WebSearch)",
-   "hirkereso.hu/gazdasag/friss",
-   "mnvvh.hu/hirek",
-   "ugyeszseg.hu/category/hirek/kozponti-nyomozo-fougyeszseg",
-   "MNB (mnb.hu/arfolyamok, HTTP 503)",
-   "KSH (GDP Q3 reszletes, oktoberi munkanelkulisegi gyorstajekoztato)"
+   "mnb.hu/arfolyamok"
   ],
-  "started_at": "2026-12-01T11:55:00+01:00",
-  "id": "2026-12-01T12-01"
+  "started_at": "2026-12-02T11:56:00+01:00",
+  "id": "2026-12-02T11-56"
  },
  "run_history": [
+  {
+   "finished_at": "2026-12-02T12:40:00+01:00",
+   "started_at": "2026-12-02T11:56:00+01:00",
+   "items_new": 0,
+   "reported_cases_new": 0,
+   "reported_cases_updated": 0,
+   "eu_lost_items_new": 0
+  },
+  {
+   "finished_at": "2026-12-02T06:10:00+01:00",
+   "started_at": "2026-12-02T05:56:00+01:00",
+   "items_new": 0,
+   "reported_cases_new": 1,
+   "reported_cases_updated": 1,
+   "eu_lost_items_new": 0
+  },
+  {
+   "finished_at": "2026-12-01T12:30:00+01:00",
+   "started_at": "2026-12-01T11:40:00+01:00",
+   "items_new": 1,
+   "reported_cases_new": 0,
+   "reported_cases_updated": 0,
+   "eu_lost_items_new": 0
+  },
   {
    "finished_at": "2026-12-01T12:05:00+01:00",
    "started_at": "2026-12-01T11:55:00+01:00",
@@ -5518,77 +5627,37 @@
    "reported_cases_new": 1,
    "reported_cases_updated": 1,
    "eu_lost_items_new": 0
-  },
-  {
-   "finished_at": "2026-10-30T06:40:00+01:00",
-   "started_at": "2026-10-30T05:59:00+01:00",
-   "items_new": 0,
-   "reported_cases_new": 0,
-   "reported_cases_updated": 0,
-   "eu_lost_items_new": 0
-  },
-  {
-   "finished_at": "2026-10-29T17:45:00+01:00",
-   "started_at": "2026-10-29T17:12:00+01:00",
-   "items_new": 0,
-   "reported_cases_new": 0,
-   "reported_cases_updated": 2,
-   "eu_lost_items_new": 0
-  },
-  {
-   "finished_at": "2026-10-29T12:30:00+01:00",
-   "started_at": "2026-10-29T11:55:00+01:00",
-   "items_new": 0,
-   "reported_cases_new": 0,
-   "reported_cases_updated": 0,
-   "eu_lost_items_new": 0
   }
  ],
  "run_summary": {
-  "run_id": "2026-12-01T11:02:41+00:00",
+  "run_id": "2026-12-02T11:00:30+00:00",
   "new": 2,
   "modified": 0,
-  "confirmed_only": 2,
-  "touched": 4,
+  "confirmed_only": 1,
+  "touched": 3,
   "pending_review": 4,
   "by_section": {
    "items": {
-    "new": 0,
+    "new": 1,
     "modified": 0,
     "confirmed_only": 0
    },
    "reported_cases": {
-    "new": 2,
+    "new": 1,
     "modified": 0,
-    "confirmed_only": 2
+    "confirmed_only": 1
    }
   },
   "new_ids": [
-   "r:reported-szalay-bobrovniczky-szentkiralyi-kozpenz-2026-11",
-   "r:reported-zvk-development-bayer-zuglo-2026-09"
+   "i:eu-forras-szolidaritasi-alap-aszalykar-2026-12",
+   "r:reported-nagy-istvan-kampanystab-agrarminiszterium-2026-12"
   ],
   "modified_ids": [],
   "confirmed_ids": [
-   "r:reported-nagy-ervin-kulturalis-tamogatas-2026-11",
-   "r:reported-sesztak-miklos-korrupcio-2026-09"
+   "r:reported-nagy-ervin-kulturalis-tamogatas-2026-11"
   ]
  },
  "run_summary_history": [
-  {
-   "run_id": "2026-10-26T16:01:43+00:00",
-   "by_section": {
-    "items": {
-     "new": 0,
-     "modified": 0,
-     "confirmed_only": 0
-    },
-    "reported_cases": {
-     "new": 0,
-     "modified": 0,
-     "confirmed_only": 0
-    }
-   }
-  },
   {
    "run_id": "2026-10-27T05:01:43+00:00",
    "by_section": {
@@ -7071,6 +7140,21 @@
      "new": 2,
      "modified": 0,
      "confirmed_only": 2
+    }
+   }
+  },
+  {
+   "run_id": "2026-12-02T11:00:30+00:00",
+   "by_section": {
+    "items": {
+     "new": 1,
+     "modified": 0,
+     "confirmed_only": 0
+    },
+    "reported_cases": {
+     "new": 1,
+     "modified": 0,
+     "confirmed_only": 1
     }
    }
   }
