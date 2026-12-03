@@ -1,6 +1,6 @@
 {
  "schema_version": 1,
- "generated_at": "2026-12-03T11:01:59+00:00",
+ "generated_at": "2026-12-03T15:58:54+00:00",
  "summary": {
   "megtakaritas_verified_huf": 2947290700000,
   "visszaszerzes_verified_huf": 1634319300000,
@@ -343,8 +343,8 @@
    "subject": "EU Szolidaritási Alap — aszálykár-enyhítési előleg",
    "verification_notes": "ÚJ TÉTEL és ÚJ, ÖNÁLLÓ KERET (2026-12-01-es, második napi futás). Az EU-keretek szabálya szerint ez önálló keret, mert egy teljesen más uniós eszközről (az EU Szolidaritási Alapja, természeti katasztrófákhoz kapcsolódó támogatási mechanizmus) van szó, nem az RRF/kohéziós 16,4 Mrd EUR-os csomag, a Modernizációs Alap, a SAFE védelmi hitel vagy a Norvég Alap része. Két független sajtóforrás (Telex, Index) egyezően, az Európai Bizottság közlésére hivatkozva számol be a 2026-12-01-i jóváhagyásról, ezért hivatalos forrásnak megfelelő, verified státusz. Az agreed_huf a jelenleg jóváhagyott, 6 millió eurós előleget tükrözi; a cikkek szerint a végleges, teljes összegről csak 2027-ben dönthetnek az uniós jogalkotók, ezért a teljes keret nagysága még nem ismert. A received_huf 0, mert a cikkek a folyósítás JÓVÁHAGYÁSÁRÓL írnak, a tényleges, kincstárba történő megérkezésről nincs megerősített információ.",
    "id": "eu-forras-szolidaritasi-alap-aszalykar-2026-12",
-   "updated_at": "2026-12-03T11:01:59+00:00",
-   "first_seen_at": "2026-12-03T11:01:59+00:00"
+   "first_seen_at": "2026-12-03T11:01:59+00:00",
+   "updated_at": "2026-12-03T11:01:59+00:00"
   },
   {
    "additional_sources": [],
@@ -2109,8 +2109,8 @@
    "subject": "Dunaújvárosi Egyetem főépületének felújítása — NAV-vizsgálat",
    "verification_notes": "ÚJ TÉTEL (2026-12-02-es, harmadik napi futás, hirkereso.hu lapszemléjén keresztül azonosítva). Két független sajtóforrás (Telex, Kontroll.hu) és egy harmadik (24.hu) egyezően számol be a 2026-12-01-i NAV-lefoglalásról. Az összeg forrásonként eltér: a fenntartó alapítvány korábbi, hivatalos beszámolója szerint nettó 4,7 Mrd Ft volt a beruházás (285 M Ft-os szerződésmódosítással), míg a Kontroll.hu cikke (és URL-je) 6,6 Mrd Ft-ot említ az új vezetés átvilágítása alapján — ez utóbbi lehet a teljes, felülvizsgált projektérték. Az alleged_amount_huf ezért a dokumentáltabb, 4,7 Mrd Ft-os nettó beruházási összeget tükrözi, a magasabb becslés az alleged_amount_text-ben szerepel. Barna Zsolt (korábban Magyar Bankholding, később MBH Bank vezetője) a tender idején az alapítvány kuratóriumának tagja volt; az MBH Bank állítása szerint összeférhetetlenség miatt nem vett részt a hitelről szóló döntésben. Nem szerepel a kormany.hu/atlathato/feljelentes hivatalos listáján (2026-12-02-i ellenőrzés szerint). Tényleges, az államhoz/alapítványhoz visszakerült vagyon nincs; a nyomozás kezdeti szakaszban van.",
    "id": "reported-dunaujvarosi-egyetem-zaev-felujitas-2026-12",
-   "updated_at": "2026-12-03T11:01:59+00:00",
-   "first_seen_at": "2026-12-03T11:01:59+00:00"
+   "first_seen_at": "2026-12-03T11:01:59+00:00",
+   "updated_at": "2026-12-03T11:01:59+00:00"
   },
   {
    "additional_sources": [
@@ -2287,8 +2287,8 @@
    "subject": "Elios Innovatív Zrt. közvilágítás-korszerűsítési közbeszerzései — a nyomozás újraindítása",
    "verification_notes": "ÚJ TÉTEL (2026-12-03-as futás, hirkereso.hu lapszemléjén keresztül azonosítva). A Legfőbb Ügyészség (Fejes Péter legfőbb ügyész és helyettese, Costopulos Orestis) rendkívüli sajtótájékoztatón jelentette be, hogy két korábban megszüntetett ügyben (Elios és a Híd a munka világába program, l. reported-hid-a-munka-vilagaba-oro-2026-12) folytatják a nyomozást. A cég (az 2014-ben kilépett tulajdonos Tiborcz István, Orbán Viktor akkori miniszterelnök veje) ügye a magyar korrupciós ügyek egyik legismertebbike; a 2018-as megszüntetést korábban az OLAF 2022-ben nyilvánosságra hozott jelentése is bírálta. Legalább három sajtóforrás (Index, Okoshír.hu, Szegedi Nap/Debreceni Nap-hálózat) egyezően számol be 2026-12-03-i dátummal, az MTI hírére hivatkozva. A 13 milliárd forintos összeg a KEOP (2007-2013-as Környezet és Energia Operatív Program) keretéből lemondott, helyette a költségvetésből fedezett finanszírozást jelenti, nem közvetlen állami kárösszeg; tényleges, az államhoz visszakerült vagyon nincs. Nem szerepel a kormany.hu/atlathato/feljelentes hivatalos listáján (2026-12-03-i ellenőrzés szerint, a lista 2026-11-26 óta változatlan, 68 ügy/4069 Mrd Ft), mivel ez ügyészségi, nem kormányzati/minisztériumi eljárás.",
    "id": "reported-elios-tiborcz-nyomozas-ujrainditas-2026-12",
-   "updated_at": "2026-12-03T11:01:59+00:00",
-   "first_seen_at": "2026-12-03T11:01:59+00:00"
+   "first_seen_at": "2026-12-03T11:01:59+00:00",
+   "updated_at": "2026-12-03T11:01:59+00:00"
   },
   {
    "additional_sources": [
@@ -2715,8 +2715,8 @@
    "subject": "Határtalanul a Magyar Fiatalokért Egyesület állami támogatása",
    "verification_notes": "ÚJ TÉTEL (2026-12-02-es futás). Kizárólag hivatalos forrásból (kormany.hu/atlathato/feljelentes) ismert; a WebSearch nem talált önálló, ezt az 550 millió forintos összeget megerősítő sajtócikket (a találatok között más, hasonló nevű, de más jogi személyiségű szervezetek — pl. 'Magyar Tehetségekért Határtalanul Alapítvány', 2021-es ügy — szerepeltek, azokat NEM kevertem össze ezzel a tétellel; a reported-civil-szervezetek-kiraly-nora-2026-11 gyűjtőtételben felsorolt hét szervezet között sem szerepel ez az egyesület). A pontos ügy részletei a hivatalos oldalon nem szerepelnek bővebben.",
    "id": "reported-hatartalanul-egyesulet-2026-11",
-   "updated_at": "2026-12-03T11:01:59+00:00",
-   "first_seen_at": "2026-12-03T11:01:59+00:00"
+   "first_seen_at": "2026-12-03T11:01:59+00:00",
+   "updated_at": "2026-12-03T11:01:59+00:00"
   },
   {
    "additional_sources": [
@@ -2769,8 +2769,8 @@
    "subject": "\"Híd a munka világába\" program (Országos Roma Önkormányzat) — a nyomozás újraindítása",
    "verification_notes": "ÚJ TÉTEL (2026-12-03-as futás, az Elios-üggyel egy napon bejelentett, különálló ügy, l. reported-elios-tiborcz-nyomozas-ujrainditas-2026-12). A NAV 2015-ben Hadházy Ákos feljelentésére indított nyomozást, amelyet 2022-ben, kb. hét év után szüntettek meg; az ügyészség szerint új bizonyíték merült fel, ezért folytatják. A confirmed_recovered_huf mezőt szándékosan 0-ra állítottuk: a leírásban szereplő kb. 300 millió forintos ORÖ-visszafizetés 2016-ban, a mostani, 2026-os újraindítástól teljesen függetlenül történt, nem ennek a futásnak az eredménye, ezért nem számítjuk bele a jelenlegi elszámoltatási nyomkövetésbe (elkerülve, hogy egy 10 évvel korábbi, más kontextusú visszafizetés tévesen a jelenlegi kormány vagyonvisszaszerzési eredményeként jelenjen meg). Nem szerepel a kormany.hu/atlathato/feljelentes hivatalos listáján, mivel ez ügyészségi/NAV eljárás, nem kormányzati/minisztériumi feljelentés.",
    "id": "reported-hid-a-munka-vilagaba-oro-2026-12",
-   "updated_at": "2026-12-03T11:01:59+00:00",
-   "first_seen_at": "2026-12-03T11:01:59+00:00"
+   "first_seen_at": "2026-12-03T11:01:59+00:00",
+   "updated_at": "2026-12-03T11:01:59+00:00"
   },
   {
    "alleged_amount_huf": 1392000000,
@@ -3496,8 +3496,8 @@
    "subject": "Nagy István volt agrárminiszter — minisztériumi pénzből fizetett kampánystáb",
    "verification_notes": "FRISSÍTVE 2026-12-02-es futás: a kormany.hu/atlathato/feljelentes hivatalos oldal 2026-12-02-i ellenőrzése szerint ez az ügy ('Agrárminisztérium médiamegbízásai', AM, 39,8 millió Ft, feljelentés dátuma 2026.11.19) azonosítható ezzel a 2026-12-01-i sajtóhírekben (Magyar Hírlap, Index, Telex, Portfolio, Globalhír) ismertetett, Nagy István volt agrárminiszter kampánystábjának minisztériumi pénzből történő fizetéséről szóló üggyel: azonos tárca (AM), hasonló jellegű kifizetések (médiatartalom-készítés politikai/kampány célra), és közel azonos összeg (hivatalos 39,8 M Ft vs. sajtóbecslés kb. 40 M Ft). A forrás-hitelességi szabály szerint a hivatalos (kormany.hu) feljelentési dátum (2026.11.19) és a pontos összeg (39,8 M Ft) az irányadó a sajtó kerekített becslésével és a sajtóban szereplő, későbbi (12.01-i) nyilvánossá válási dátummal szemben; a report_source ezért a kormany.hu oldalra frissítve, a korábbi sajtóforrások additional_sources-ba kerültek. (Korábbi megjegyzés megőrizve, l. előző verzió.)",
    "id": "reported-nagy-istvan-kampanystab-agrarminiszterium-2026-12",
-   "updated_at": "2026-12-03T11:01:59+00:00",
-   "first_seen_at": "2026-12-03T11:01:59+00:00"
+   "first_seen_at": "2026-12-03T11:01:59+00:00",
+   "updated_at": "2026-12-03T11:01:59+00:00"
   },
   {
    "additional_sources": [
@@ -4198,8 +4198,8 @@
    "subject": "Rogán Antal amerikai szankciós listáról való levétele — ügyvédi díj közpénzből",
    "verification_notes": "ÚJ TÉTEL (2026-12-03-as futás, hirkereso.hu lapszemléjén keresztül azonosítva). Legalább hat független sajtóforrás (Index, Portfolio.hu, HVG, Helló Magyar, Contextus, Globalhír.hu) egyezően, 2026-12-02-i dátummal számol be az ügyről. A tényt Velkey György László külügyi államtitkár egy parlamenti bizottsági meghallgatáson ismertette, a Szijjártó Péter vezette akkori Külügyminisztérium 2025 februárjában kötött szerződésére hivatkozva. A Miniszterelnökség korábbi szóvivője (Havasi Bertalan) a kormányzati oldal nevében azzal védte a kifizetést, hogy egy magas rangú tisztségviselő szankciós listáról való levétele nemzetbiztonsági érdek, így jogosan terhelhette a külügyi költségvetést. Velkey jelezte, hogy a tárca a pénz visszafizetését szorgalmazza és vizsgálja a büntetőjogi felelősség kérdését is, valamint hogy ez nem az egyetlen hasonló, felülvizsgálat alatt álló ügy. Formális büntetőfeljelentésről vagy nyomozás elrendeléséről e futás idején nincs megerősített hír, ezért a status 'reported'. Nem szerepel a kormany.hu/atlathato/feljelentes hivatalos listáján (2026-12-03-i ellenőrzés szerint, az oldal 2026-11-26 óta változatlan, 68 ügy/4069 Mrd Ft).",
    "id": "reported-rogan-szankcio-levetel-kulugy-2026-12",
-   "updated_at": "2026-12-03T11:01:59+00:00",
-   "first_seen_at": "2026-12-03T11:01:59+00:00"
+   "first_seen_at": "2026-12-03T11:01:59+00:00",
+   "updated_at": "2026-12-03T11:01:59+00:00"
   },
   {
    "additional_sources": [],
@@ -4545,8 +4545,8 @@
    "subject": "Tortillagyár-beruházás — soha nem üzemelt, uniós és hazai támogatásból épült gyár",
    "verification_notes": "ÚJ TÉTEL (2026-12-03-as futás, hirkereso.hu lapszemléjén keresztül azonosítva). Egyetlen közvetlen sajtóforrásból (Index) ismert eddig; a gyár pontos neve, helyszíne és a gyanúsítottak személye a cikkben nem szerepel, második, független forrás ehhez a futáshoz nem található — a státusz emiatt és a NAV aktív, 30 helyszínes razziája miatt 'under_investigation'. A zárolt kb. 1 milliárd forintos vagyon ideiglenes biztosítási intézkedés, nem végleges, az államhoz visszakerült összeg, ezért a confirmed_recovered_huf 0. Nem szerepel a kormany.hu/atlathato/feljelentes hivatalos listáján (2026-12-03-i ellenőrzés szerint), mivel ez a NAV önálló adóhatósági/büntetőeljárása, nem kormányzati/minisztériumi feljelentés.",
    "id": "reported-tortilla-gyar-nav-koltsegvetesi-csalas-2026-12",
-   "updated_at": "2026-12-03T11:01:59+00:00",
-   "first_seen_at": "2026-12-03T11:01:59+00:00"
+   "first_seen_at": "2026-12-03T11:01:59+00:00",
+   "updated_at": "2026-12-03T11:01:59+00:00"
   },
   {
    "alleged_amount_huf": 20254000000,
@@ -4959,39 +4959,55 @@
  },
  "last_run": {
   "errors": [
-   "A kormany.hu/atlathato/feljelentes oldal tartalma (68 ügy, 4069 Mrd Ft, 74,0 Mrd Ft visszafizetve/megtakarítva) ebben a futásban változatlan volt a legutóbbi (2026-12-02/03-i) állapothoz képest — nem volt szükség frissítésre a reported-osszesito-2026-09 tételen.",
-   "Egy tortillagyár-beruházási NAV-ügyet (Index, 2026-12-03) csak egyetlen sajtóforrásból sikerült azonosítani; a gyár neve, pontos helyszíne és a gyanúsítottak személye nem derült ki, második független forrás nem található ebben a futásban.",
-   "24.hu közvetlen lekérése (Elios-ügy) nem volt elérhető WebFetch-csel; a tényeket az Index, az Okoshír.hu és a Szegedi Nap/Debreceni Nap-hálózat cikkei alapján rögzítettem.",
-   "Az 'Aranykonvoj' (ukrán állami bankhoz köthető, lefoglalt majd visszaadott készpénz) ügyet áttekintettem, de nem minősül magyar közpénzt érintő megtakarítási/visszaszerzési/feljelentési eseménynek, ezért nem került az adattárba.",
-   "Új macro_snapshots dokumentum nem készült ebben a futásban: a mai, korábbi (2026-12-03T06:01) pillanatkép minden mutatóját újra ellenőriztem, újabb hivatalos publikációt nem találtam."
+   "Ez a futás kb. 11 órával az aznapi, 2026-12-03 06:01-es futás után indult; a kormany.hu/atlathato/feljelentes hivatalos oldal tartalma (68 ügy, 4069 Mrd Ft, 74,0 Mrd Ft visszafizetve/megtakarítva) a mai, korábbi futás óta változatlan — nem volt szükség frissítésre.",
+   "A figyelt sajtóportálokon (Telex, 444, Index, HVG, Portfolio, Economx, Világgazdaság, Infostart, Pénzcentrum stb.) végzett kb. 10 tematikus keresés (feljelentés/közpénz-visszaszerzés, állami megtakarítás, uniós forrás/RRF-kifizetés, közbeszerzési túlárazás, alapítványi visszafizetés) nem talált olyan, a mai (2026-12-03) korábbi futás óta megjelent, még nem rögzített tényt vagy összeget, amely az items vagy reported_cases kollekciókba tartozna — a találatok mind korábbi (2026 január–november közötti) cikkekre vagy a ma reggel már rögzített ügyekre (Elios-nyomozás újraindítása, Híd a munka világába program, Rogán Antal szankciós listáról levétele, tortillagyár-ügy, Dunaújvárosi Egyetem NAV-vizsgálata) vonatkoztak.",
+   "A hirkereso.hu/politika oldal 404-es hibával nem volt elérhető közvetlen lekéréssel ebben a futásban.",
+   "A K-Monitor site-keresés (WebSearch site: operátorral) nem adott k-monitor.hu találatot; operátor nélküli kereséssel sem volt azonosítható új, még nem rögzített ügy.",
+   "Az mnvvh.hu és az ugyeszseg.hu oldalakat ebben a futásban nem sikerült külön lekérni a rendelkezésre álló keretben; a mai korábbi (06:01-es) futás ezeket már ellenőrizte.",
+   "Makró-pillanatkép nem készült ebben a futásban: a legutóbbi (2026-12-03 06:01-es) pillanatkép minden mutatóját (EUR/HUF, államadósság, infláció havi/éves/várható, GDP, munkanélküliség, keresetek, hiány, alapkamat, adósság/GDP) a mai korábbi futás már ellenőrizte, új publikáció a nap folyamán nem jelent meg."
   ],
   "eu_lost_items_new": 0,
-  "finished_at": "2026-12-03T12:01:00+01:00",
+  "finished_at": "2026-12-03T17:15:00+01:00",
   "items_duplicate": 0,
-  "items_found_total": 2,
+  "items_found_total": 0,
   "items_needs_review": 0,
   "items_new": 0,
-  "reported_cases_new": 3,
+  "reported_cases_new": 0,
   "reported_cases_updated": 0,
   "sources_checked": [
    "kormany.hu/atlathato/feljelentes",
-   "hirkereso.hu",
-   "mnvvh.hu/hirek",
-   "ugyeszseg.hu/category/hirek/kozponti-nyomozo-fougyeszseg",
    "k-monitor.hu (WebSearch)",
-   "Index",
+   "hirkereso.hu/politika",
    "Telex",
    "444.hu",
+   "Index",
+   "HVG",
    "Portfolio.hu",
    "Economx",
-   "Okoshír.hu",
-   "Szegedi Nap",
-   "Debreceni Nap"
+   "Világgazdaság",
+   "Infostart.hu",
+   "Pénzcentrum",
+   "Privátbankár.hu",
+   "mfor.hu",
+   "Origo",
+   "Népszava",
+   "Magyar Nemzet",
+   "Magyar Hírlap",
+   "24.hu",
+   "Adozona"
   ],
-  "started_at": "2026-12-03T11:45:00+01:00",
-  "id": "2026-12-03T12-01"
+  "started_at": "2026-12-03T16:30:00+01:00",
+  "id": "2026-12-03T16-30"
  },
  "run_history": [
+  {
+   "finished_at": "2026-12-03T17:15:00+01:00",
+   "started_at": "2026-12-03T16:30:00+01:00",
+   "items_new": 0,
+   "reported_cases_new": 0,
+   "reported_cases_updated": 0,
+   "eu_lost_items_new": 0
+  },
   {
    "finished_at": "2026-12-03T12:01:00+01:00",
    "started_at": "2026-12-03T11:45:00+01:00",
@@ -5783,69 +5799,32 @@
    "reported_cases_new": 1,
    "reported_cases_updated": 2,
    "eu_lost_items_new": 0
-  },
-  {
-   "finished_at": "2026-10-31T13:10:00+01:00",
-   "started_at": "2026-10-31T12:00:00+01:00",
-   "items_new": 0,
-   "reported_cases_new": 0,
-   "reported_cases_updated": 2,
-   "eu_lost_items_new": 0
   }
  ],
  "run_summary": {
-  "run_id": "2026-12-03T11:01:59+00:00",
-  "new": 8,
-  "modified": 1,
-  "confirmed_only": 2,
-  "touched": 11,
+  "run_id": "2026-12-03T15:58:54+00:00",
+  "new": 0,
+  "modified": 0,
+  "confirmed_only": 0,
+  "touched": 0,
   "pending_review": 4,
   "by_section": {
    "items": {
-    "new": 1,
+    "new": 0,
     "modified": 0,
     "confirmed_only": 0
    },
    "reported_cases": {
-    "new": 7,
-    "modified": 1,
-    "confirmed_only": 2
+    "new": 0,
+    "modified": 0,
+    "confirmed_only": 0
    }
   },
-  "new_ids": [
-   "i:eu-forras-szolidaritasi-alap-aszalykar-2026-12",
-   "r:reported-dunaujvarosi-egyetem-zaev-felujitas-2026-12",
-   "r:reported-elios-tiborcz-nyomozas-ujrainditas-2026-12",
-   "r:reported-hatartalanul-egyesulet-2026-11",
-   "r:reported-hid-a-munka-vilagaba-oro-2026-12",
-   "r:reported-nagy-istvan-kampanystab-agrarminiszterium-2026-12",
-   "r:reported-rogan-szankcio-levetel-kulugy-2026-12",
-   "r:reported-tortilla-gyar-nav-koltsegvetesi-csalas-2026-12"
-  ],
-  "modified_ids": [
-   "r:reported-hegedus-rrf-kozbeszerzes-2026-11"
-  ],
-  "confirmed_ids": [
-   "r:reported-magyar-posta-biztosito-kapitany-2026-11",
-   "r:reported-nagy-ervin-kulturalis-tamogatas-2026-11"
-  ]
+  "new_ids": [],
+  "modified_ids": [],
+  "confirmed_ids": []
  },
  "run_summary_history": [
-  {
-   "run_id": "2026-10-27T05:01:43+00:00",
-   "by_section": {
-    "items": {
-     "new": 0,
-     "modified": 0,
-     "confirmed_only": 0
-    },
-    "reported_cases": {
-     "new": 0,
-     "modified": 0,
-     "confirmed_only": 0
-    }
-   }
-  },
   {
    "run_id": "2026-10-27T11:01:33+00:00",
    "by_section": {
@@ -7328,6 +7307,21 @@
      "new": 7,
      "modified": 1,
      "confirmed_only": 2
+    }
+   }
+  },
+  {
+   "run_id": "2026-12-03T15:58:54+00:00",
+   "by_section": {
+    "items": {
+     "new": 0,
+     "modified": 0,
+     "confirmed_only": 0
+    },
+    "reported_cases": {
+     "new": 0,
+     "modified": 0,
+     "confirmed_only": 0
     }
    }
   }
