@@ -1,6 +1,6 @@
 {
  "schema_version": 1,
- "generated_at": "2026-12-03T15:58:54+00:00",
+ "generated_at": "2026-12-04T05:00:27+00:00",
  "summary": {
   "megtakaritas_verified_huf": 2947290700000,
   "visszaszerzes_verified_huf": 1634319300000,
@@ -4742,7 +4742,7 @@
    "url": "https://magyarnemzet.hu/gazdasag/2026/09/allamadossag-novekedes"
   },
   "allamadossag_huf": 65716000000000,
-  "collected_at": "2026-12-03T06:01:00+01:00",
+  "collected_at": "2026-12-04T05:58:00+01:00",
   "elozo": {
    "allamadossag": {
     "period": null,
@@ -4766,15 +4766,15 @@
     "key": "gdp_novekedes_eves",
     "label_en": "GDP growth (year-on-year)",
     "label_hu": "GDP-növekedés (éves)",
-    "note_en": "KSH's flash estimate put Q3 growth at 1.5% year-on-year. The detailed breakdown could still not be reliably confirmed as of this run.",
-    "note_hu": "A KSH gyorsbecslése szerint a magyar gazdaság a harmadik negyedévben az előző év azonos időszakához képest 1,5%-kal nőtt. A részletes, komponensenkénti bontást e futás idején (2026-12-03) sem sikerült megbízhatóan azonosítani.",
+    "note_en": "KSH's second estimate, published 1 December 2026, confirmed 1.5% year-on-year (raw) growth for Q3 (1.4% seasonally adjusted); quarter-on-quarter growth was 0.4%, 0.3 points above the first estimate. Agricultural data were revised down due to the summer drought.",
+    "note_hu": "A KSH 2026. december 1-jén közzétett második becslése megerősítette a harmadik negyedéves 1,5%-os éves (nyers) GDP-növekedést (szezonálisan igazítva 1,4%); negyedéves összevetésben 0,4%-kal nőtt a gazdaság, ami 0,3 százalékponttal magasabb az első becslésben közölt adatnál. A mezőgazdasági adatokat a nyári aszály miatt lefelé módosították.",
     "period": "2026 Q3",
     "prev_period": "2026 Q2",
     "prev_value": 1.7,
     "source": {
-     "name": "444.hu (KSH gyorsbecslés)",
-     "publish_date": "2026-10-30",
-     "url": "https://444.hu/2026/10/30/komoly-csalodast-okozott-elemzok-a-friss-gdp-adatrol"
+     "name": "Telex (KSH, második becslés)",
+     "publish_date": "2026-12-01",
+     "url": "https://telex.hu/gazdasag/2026/12/01/gdp-becsles-harmadik-negyedev-ksh-gazdasag"
     },
     "unit": "%",
     "value": 1.5
@@ -4783,8 +4783,8 @@
     "key": "munkanelkulisegi_rata",
     "label_en": "Unemployment rate",
     "label_hu": "Munkanélküliségi ráta",
-    "note_en": "KSH reported a 4.4% unemployment rate for October 2026 (214,000 unemployed); the average number of employed persons aged 15-74 was 4,682 thousand.",
-    "note_hu": "A KSH 2026 októberére 4,4 százalékos munkanélküliségi rátát közölt (214 ezer munkanélküli); a 15–74 évesek foglalkoztatottainak átlagos létszáma 4 millió 682 ezer fő volt. A Nemzeti Foglalkoztatási Szolgálat szerint a nyilvántartott álláskeresők száma október végén 221 ezer fő volt.",
+    "note_en": "KSH reported a 4.4% unemployment rate for October 2026 (214,000 unemployed); the November figure was not yet published at the time of this run.",
+    "note_hu": "A KSH 2026 októberére 4,4 százalékos munkanélküliségi rátát közölt (214 ezer munkanélküli); a novemberi adat e futás idején még nem jelent meg.",
     "period": "2026-10",
     "prev_period": "2026-09",
     "prev_value": 4.6,
@@ -4830,8 +4830,8 @@
     "key": "jegybanki_alapkamat",
     "label_en": "Central bank base rate",
     "label_hu": "Jegybanki alapkamat",
-    "note_en": "The Monetary Council kept the base rate unchanged at 5.50% at its 17 November 2026 meeting.",
-    "note_hu": "A Monetáris Tanács legutóbb 2026. november 17-i ülésén 5,50 százalékon tartotta a jegybanki alapkamatot; a decemberi ülés eredménye e futás idején nem volt megerősíthető.",
+    "note_en": "The Monetary Council kept the base rate unchanged at 5.50% at its 17 November 2026 meeting; the next rate-setting meeting is 15 December 2026, which had not yet taken place at the time of this run.",
+    "note_hu": "A Monetáris Tanács legutóbb 2026. november 17-i ülésén 5,50 százalékon tartotta a jegybanki alapkamatot; a következő kamatdöntő ülés 2026. december 15-én lesz, e futás idején még nem történt meg.",
     "period": "2026-11-17",
     "prev_period": "2026-10-20",
     "prev_value": 5.5,
@@ -4847,24 +4847,24 @@
     "key": "eur_huf",
     "label_en": "Official EUR/HUF rate (MNB)",
     "label_hu": "Euró hivatalos árfolyama (MNB)",
-    "note_en": "A more recent, December 3 official rate could not be reliably confirmed this run; the December 2 rate remains in effect.",
-    "note_hu": "E futás idején (2026-12-03) nem sikerült megbízhatóan megerősíteni egy frissebb, december 3-i hivatalos árfolyamot; a december 2-i marad érvényben.",
-    "period": "2026-12-02",
-    "prev_period": "2026-11-27",
-    "prev_value": 369.7,
+    "note_en": "The official MNB USD/HUF rate on 3 December 2026 was 340.82.",
+    "note_hu": "A dollár hivatalos MNB-árfolyama 2026. december 3-án 340,82 Ft/USD volt.",
+    "period": "2026-12-03",
+    "prev_period": "2026-12-02",
+    "prev_value": 368.82,
     "source": {
      "name": "MNB hivatalos árfolyamok",
-     "publish_date": "2026-12-02",
+     "publish_date": "2026-12-03",
      "url": "https://www.mnb.hu/arfolyamok"
     },
     "unit": "Ft/EUR",
-    "value": 368.82
+    "value": 369.21
    },
    {
     "key": "brutto_atlagkereset",
     "label_en": "Average gross wage",
     "label_hu": "Bruttó átlagkereset",
-    "note_hu": "A szeptemberi adat e futás idején sem jelent meg megbízhatóan azonosítható formában.",
+    "note_hu": "A szeptemberi és októberi adat e futás idején sem jelent meg megbízhatóan azonosítható formában.",
     "period": "2026-08",
     "prev_period": "2026-07",
     "prev_value": 745500,
@@ -4910,7 +4910,7 @@
     "key": "kozponti_alrendszer_hiany",
     "label_en": "Central government deficit (year to date)",
     "label_hu": "Központi alrendszer hiánya (év eleje óta)",
-    "note_hu": "A novemberi adat e futás idején sem jelent meg megbízhatóan azonosítható formában.",
+    "note_hu": "A novemberi gyorsjelentés e futás idején még nem jelent meg.",
     "period": "2026 január–október",
     "prev_period": "2026 január–szeptember",
     "prev_value": 5261.9,
@@ -4955,19 +4955,19 @@
    "publish_date": "2026-09-22",
    "url": "https://www.portfolio.hu/gazdasag/20260922/itt-az-mnb-uj-elorejelzese-hiaba-a-nemzetkozi-kockazatok-mersekelt-marad-az-idei-inflacio-864484"
   },
-  "id": "2026-12-03T06-01"
+  "id": "2026-12-04T05-58"
  },
  "last_run": {
   "errors": [
-   "Ez a futás kb. 11 órával az aznapi, 2026-12-03 06:01-es futás után indult; a kormany.hu/atlathato/feljelentes hivatalos oldal tartalma (68 ügy, 4069 Mrd Ft, 74,0 Mrd Ft visszafizetve/megtakarítva) a mai, korábbi futás óta változatlan — nem volt szükség frissítésre.",
-   "A figyelt sajtóportálokon (Telex, 444, Index, HVG, Portfolio, Economx, Világgazdaság, Infostart, Pénzcentrum stb.) végzett kb. 10 tematikus keresés (feljelentés/közpénz-visszaszerzés, állami megtakarítás, uniós forrás/RRF-kifizetés, közbeszerzési túlárazás, alapítványi visszafizetés) nem talált olyan, a mai (2026-12-03) korábbi futás óta megjelent, még nem rögzített tényt vagy összeget, amely az items vagy reported_cases kollekciókba tartozna — a találatok mind korábbi (2026 január–november közötti) cikkekre vagy a ma reggel már rögzített ügyekre (Elios-nyomozás újraindítása, Híd a munka világába program, Rogán Antal szankciós listáról levétele, tortillagyár-ügy, Dunaújvárosi Egyetem NAV-vizsgálata) vonatkoztak.",
-   "A hirkereso.hu/politika oldal 404-es hibával nem volt elérhető közvetlen lekéréssel ebben a futásban.",
-   "A K-Monitor site-keresés (WebSearch site: operátorral) nem adott k-monitor.hu találatot; operátor nélküli kereséssel sem volt azonosítható új, még nem rögzített ügy.",
-   "Az mnvvh.hu és az ugyeszseg.hu oldalakat ebben a futásban nem sikerült külön lekérni a rendelkezésre álló keretben; a mai korábbi (06:01-es) futás ezeket már ellenőrizte.",
-   "Makró-pillanatkép nem készült ebben a futásban: a legutóbbi (2026-12-03 06:01-es) pillanatkép minden mutatóját (EUR/HUF, államadósság, infláció havi/éves/várható, GDP, munkanélküliség, keresetek, hiány, alapkamat, adósság/GDP) a mai korábbi futás már ellenőrizte, új publikáció a nap folyamán nem jelent meg."
+   "A kormany.hu/atlathato/feljelentes oldal tartalma 2026-12-02 óta változatlan (68 ügy, 4069 Mrd Ft) — nem talált új vagy eltérő tételt.",
+   "A hirkereso.hu lekérésben a Politika rovat külön listája nem jelent meg, csak a Gazdaság rovat; a Gazdaság rovat tartalma nem tartalmazott új, az adattárban még nem szereplő elszámoltatási/visszaszerzési ügyet.",
+   "A K-Monitor site:-alapú keresés nem adott vissza k-monitor.hu-eredményeket (a kereső valószínűleg nem indexeli külön domain-szűrővel); kulcsszavas keresések nem hoztak új, az adattárban még nem szereplő ügyet.",
+   "A mnvvh.hu/hirek legfrissebb tételei (2026-11-13 és korábbi, Seszták-ügy) már szerepelnek az adattárban; nem talált új hírt.",
+   "Az ügyészség.hu KNYF rovatában (legfrissebb: 2026-11-19) nem talált új, elegendően konkrét (cég/összeg nevesített) közpénzügyi ügyet; egy november 16-i, kormányhivatali vezető elleni vesztegetési ügy összeg és érintett szervezet nélkül, azonosítatlan maradt, ezért nem vettük fel önálló tételként.",
+   "KSH novemberi infláció, munkanélküliségi ráta, bér- és novemberi hiányadat, valamint az MNB decemberi (12-15-i) kamatdöntése e futás idején még nem jelent meg."
   ],
   "eu_lost_items_new": 0,
-  "finished_at": "2026-12-03T17:15:00+01:00",
+  "finished_at": "2026-12-04T06:10:00+01:00",
   "items_duplicate": 0,
   "items_found_total": 0,
   "items_needs_review": 0,
@@ -4975,31 +4975,48 @@
   "reported_cases_new": 0,
   "reported_cases_updated": 0,
   "sources_checked": [
-   "kormany.hu/atlathato/feljelentes",
-   "k-monitor.hu (WebSearch)",
-   "hirkereso.hu/politika",
-   "Telex",
-   "444.hu",
-   "Index",
-   "HVG",
-   "Portfolio.hu",
-   "Economx",
-   "Világgazdaság",
-   "Infostart.hu",
-   "Pénzcentrum",
-   "Privátbankár.hu",
-   "mfor.hu",
-   "Origo",
-   "Népszava",
-   "Magyar Nemzet",
-   "Magyar Hírlap",
+   "kormany.hu/atlathato/feljelentes (hivatalos)",
    "24.hu",
-   "Adozona"
+   "444.hu",
+   "168.hu",
+   "Átlátszó",
+   "Direkt36",
+   "Economx",
+   "G7",
+   "HVG",
+   "Index",
+   "Infostart",
+   "Mandiner",
+   "mfor.hu",
+   "MTI",
+   "Népszava",
+   "Origo",
+   "Pénzcentrum",
+   "Portfolio",
+   "Privátbankár",
+   "Telex",
+   "Világgazdaság",
+   "Válasz Online",
+   "K-Monitor (WebSearch)",
+   "Hírkereső (Gazdaság rovat)",
+   "MNVVH (hirek)",
+   "Ügyészség (KNYF hírek)",
+   "KSH (GDP, munkaerőpiac, bérek)",
+   "ÁKK",
+   "MNB (árfolyamok, Monetáris Tanács)"
   ],
-  "started_at": "2026-12-03T16:30:00+01:00",
-  "id": "2026-12-03T16-30"
+  "started_at": "2026-12-04T05:55:00+01:00",
+  "id": "2026-12-04T05-58"
  },
  "run_history": [
+  {
+   "finished_at": "2026-12-04T06:10:00+01:00",
+   "started_at": "2026-12-04T05:55:00+01:00",
+   "items_new": 0,
+   "reported_cases_new": 0,
+   "reported_cases_updated": 0,
+   "eu_lost_items_new": 0
+  },
   {
    "finished_at": "2026-12-03T17:15:00+01:00",
    "started_at": "2026-12-03T16:30:00+01:00",
@@ -5791,18 +5808,10 @@
    "reported_cases_new": 0,
    "reported_cases_updated": 0,
    "eu_lost_items_new": 0
-  },
-  {
-   "finished_at": "2026-10-31T17:35:00+01:00",
-   "started_at": "2026-10-31T16:56:00+01:00",
-   "items_new": 0,
-   "reported_cases_new": 1,
-   "reported_cases_updated": 2,
-   "eu_lost_items_new": 0
   }
  ],
  "run_summary": {
-  "run_id": "2026-12-03T15:58:54+00:00",
+  "run_id": "2026-12-04T05:00:27+00:00",
   "new": 0,
   "modified": 0,
   "confirmed_only": 0,
@@ -5825,21 +5834,6 @@
   "confirmed_ids": []
  },
  "run_summary_history": [
-  {
-   "run_id": "2026-10-27T11:01:33+00:00",
-   "by_section": {
-    "items": {
-     "new": 0,
-     "modified": 0,
-     "confirmed_only": 0
-    },
-    "reported_cases": {
-     "new": 0,
-     "modified": 0,
-     "confirmed_only": 0
-    }
-   }
-  },
   {
    "run_id": "2026-10-27T16:04:09+00:00",
    "by_section": {
@@ -7312,6 +7306,21 @@
   },
   {
    "run_id": "2026-12-03T15:58:54+00:00",
+   "by_section": {
+    "items": {
+     "new": 0,
+     "modified": 0,
+     "confirmed_only": 0
+    },
+    "reported_cases": {
+     "new": 0,
+     "modified": 0,
+     "confirmed_only": 0
+    }
+   }
+  },
+  {
+   "run_id": "2026-12-04T05:00:27+00:00",
    "by_section": {
     "items": {
      "new": 0,
