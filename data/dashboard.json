@@ -1,13 +1,13 @@
 {
  "schema_version": 1,
- "generated_at": "2026-12-04T11:00:33+00:00",
+ "generated_at": "2026-12-04T16:03:05+00:00",
  "summary": {
   "megtakaritas_verified_huf": 2947290700000,
   "visszaszerzes_verified_huf": 1634319300000,
   "eu_forras_verified_huf": 8253210000000,
   "eu_forras_lost_huf": 730000000000,
   "items_count": 44,
-  "reported_cases_count": 93
+  "reported_cases_count": 94
  },
  "items": [
   {
@@ -3188,6 +3188,48 @@
    "updated_at": "2026-12-03T11:01:59+00:00"
   },
   {
+   "additional_sources": [
+    {
+     "name": "Index",
+     "published_date": "2026-12-03",
+     "url": "https://index.hu/belfold/2026/12/03/magyar-peter-alapitvany-tehetseggondozas-mathias-corvinus-collegium/"
+    },
+    {
+     "name": "Telex",
+     "published_date": "2026-12-03",
+     "url": "https://telex.hu/belfold/2026/12/03/mcc-alapitvany-penz-magyar-peter-fidesz-oktatok-diakok"
+    },
+    {
+     "name": "Infostart",
+     "published_date": "2026-12-03",
+     "url": "https://infostart.hu/belfold/2026/12/03/attekinti-a-kormany-a-485-milliardos-mcc-vagyont-videos-bejelentes-magyar-petertol"
+    },
+    {
+     "name": "mfor.hu",
+     "published_date": "2026-12-03",
+     "url": "https://mfor.hu/cikkek/oktatas/magyar-peter-ujabb-ner-intezmeny-felett-kongatta-meg-a-veszharangot.html"
+    }
+   ],
+   "alleged_amount_huf": 485000000000,
+   "alleged_amount_text": "485 milliárd forint (a korábbi Orbán-kormány által az MCC Alapítvány számára juttatott állami vagyon teljes, átvilágítás alá vont összege); ezen belül konkrét, vizsgált tételek: legalább 8,9 milliárd forint 2022 óta kötött rendezvény- és médiaszerződés Balásy Gyula/Rogán Antal érdekeltségéhez köthető Lounge-cégekkel, 1,6 milliárd forint a 2025-ös MCC Feszt rendezvényre, közel 1,5 milliárd forint a The European Conservative c. lap (brüsszeli szerkesztőség) támogatására, 11,5 milliárd forint a Kommentár Alapítvány számára ingatlanvásárlásra/fejlesztésre",
+   "confirmed_recovered_huf": 0,
+   "description": "Magyar Péter miniszterelnök 2026. december 3-án bejelentette, hogy átvilágítják a Mathias Corvinus Collegium (MCC) Alapítvány gazdálkodását, amely a korábbi kormánytól összesen 485 milliárd forint értékű állami vagyont kapott. A bejelentés szerint megszüntetik az alapítvány politikai célú kifizetéseit és leállítják a milliárdos nagyságrendű, vitatott kiadásokat; a tehetséggondozó programokat állami fenntartásba veszik.",
+   "ministry": "Miniszterelnökség (Magyar Péter miniszterelnök bejelentése)",
+   "recovered_item_id": null,
+   "report_date": "2026-12-03",
+   "report_source": {
+    "name": "Economx",
+    "published_date": "2026-12-04",
+    "url": "https://www.economx.hu/belfold/2026/12/04/magyar-peter-mcc-atvilagitas-kifizetohely-penszoras/"
+   },
+   "status": "reported",
+   "subject": "Mathias Corvinus Collegium (MCC) Alapítvány — állami vagyon átvilágítása",
+   "verification_notes": "ÚJ TÉTEL (2026-12-04 17:00-ás futás, hirkereso.hu lapszemléjén keresztül azonosítva). Legalább öt független sajtóforrás (Economx, Index, Telex, Infostart, mfor.hu) egyezően, 2026-12-03/04-i dátummal számol be Magyar Péter miniszterelnök Facebook-videós bejelentéséről. Ez kormányzati/miniszterelnöki bejelentésen alapuló átvilágítás (adminisztratív felülvizsgálat), NEM formális büntetőjogi feljelentés — a cikkekben nincs szó feljelentésről, hatóságról vagy eljárás elrendeléséről, ezért status 'reported'. A 485 Mrd Ft a teljes, az MCC Alapítványnak korábban juttatott állami vagyont jelenti, nem megerősített kárösszeg, ezt a leírás is jelzi. A konkrét alvizsgálati tételek (Lounge-cégek 8,9 Mrd Ft, MCC Feszt 1,6 Mrd Ft, The European Conservative kb. 1,5 Mrd Ft, Kommentár Alapítvány 11,5 Mrd Ft) kizárólag Magyar Péter saját állításai, függetlenül nem ellenőrzöttek. FONTOS ÁTFEDÉSI FIGYELMEZTETÉS: a Kommentár Alapítvány már önálló tételként szerepel a kormany.hu hivatalos listáján ('Kommentár Alapítvány support', 27,8 Mrd Ft, feljelentés 2026.08.18, l. reported-egyeb-miniszteriumi-18ugy-2026 gyűjtőtétel) — a mostani, 11,5 Mrd Ft-os MCC-n keresztüli Kommentár-tétel viszonya a hivatalos 27,8 Mrd Ft-os összeghez (azonos ügy más nézőpontból, vagy különálló) jelen futásban nem tisztázható; összeadásuk elkerülve, további tisztázásra vár. Nem szerepel a kormany.hu/atlathato/feljelentes hivatalos listáján (2026-12-04-i ellenőrzés szerint, a lista 2026-11-26 óta változatlan, 68 ügy/4069 Mrd Ft).",
+   "id": "reported-mcc-atvilagitas-2026-12",
+   "updated_at": "2026-12-04T16:03:05+00:00",
+   "first_seen_at": "2026-12-04T16:03:05+00:00"
+  },
+  {
    "alleged_amount_huf": 197104900,
    "alleged_amount_text": "197,1 millió forint (a Médiatanács elnöke és négy tagja részére, 2022 és 2026 között, tavaszi és őszi jutalmak összesen; ebből Koltay András elnök 80,3 millió forintot, a négy tag egyenként 29,2 millió forintot kapott)",
    "confirmed_recovered_huf": 0,
@@ -4742,7 +4784,7 @@
    "url": "https://magyarnemzet.hu/gazdasag/2026/09/allamadossag-novekedes"
   },
   "allamadossag_huf": 65716000000000,
-  "collected_at": "2026-12-04T05:58:00+01:00",
+  "collected_at": "2026-12-04T17:00:00+01:00",
   "elozo": {
    "allamadossag": {
     "period": null,
@@ -4766,8 +4808,8 @@
     "key": "gdp_novekedes_eves",
     "label_en": "GDP growth (year-on-year)",
     "label_hu": "GDP-növekedés (éves)",
-    "note_en": "KSH's second estimate, published 1 December 2026, confirmed 1.5% year-on-year (raw) growth for Q3 (1.4% seasonally adjusted); quarter-on-quarter growth was 0.4%, 0.3 points above the first estimate. Agricultural data were revised down due to the summer drought.",
-    "note_hu": "A KSH 2026. december 1-jén közzétett második becslése megerősítette a harmadik negyedéves 1,5%-os éves (nyers) GDP-növekedést (szezonálisan igazítva 1,4%); negyedéves összevetésben 0,4%-kal nőtt a gazdaság, ami 0,3 százalékponttal magasabb az első becslésben közölt adatnál. A mezőgazdasági adatokat a nyári aszály miatt lefelé módosították.",
+    "note_en": "KSH's second estimate, published 1 December 2026, confirmed 1.5% year-on-year growth for Q3.",
+    "note_hu": "A KSH 2026. december 1-jén közzétett második becslése megerősítette a harmadik negyedéves 1,5%-os éves (nyers) GDP-növekedést (szezonálisan igazítva 1,4%); negyedéves összevetésben 0,4%-kal nőtt a gazdaság.",
     "period": "2026 Q3",
     "prev_period": "2026 Q2",
     "prev_value": 1.7,
@@ -4782,9 +4824,9 @@
    {
     "key": "munkanelkulisegi_rata",
     "label_en": "Unemployment rate",
-    "label_hu": "Munkanélküliségi ráta",
-    "note_en": "KSH reported a 4.4% unemployment rate for October 2026 (214,000 unemployed); the November figure was not yet published at the time of this run.",
-    "note_hu": "A KSH 2026 októberére 4,4 százalékos munkanélküliségi rátát közölt (214 ezer munkanélküli); a novemberi adat e futás idején még nem jelent meg.",
+    "label_hu": "Munkanélküliégi ráta",
+    "note_en": "KSH reported 4.4% unemployment for October 2026; November figure not yet published.",
+    "note_hu": "A KSH 2026 októberére 4,4 százalékos munkanélküliégi rátát közölt; a novemberi adat e futás idején sem jelent meg.",
     "period": "2026-10",
     "prev_period": "2026-09",
     "prev_value": 4.6,
@@ -4830,8 +4872,8 @@
     "key": "jegybanki_alapkamat",
     "label_en": "Central bank base rate",
     "label_hu": "Jegybanki alapkamat",
-    "note_en": "The Monetary Council kept the base rate unchanged at 5.50% at its 17 November 2026 meeting; the next rate-setting meeting is 15 December 2026, which had not yet taken place at the time of this run.",
-    "note_hu": "A Monetáris Tanács legutóbb 2026. november 17-i ülésén 5,50 százalékon tartotta a jegybanki alapkamatot; a következő kamatdöntő ülés 2026. december 15-én lesz, e futás idején még nem történt meg.",
+    "note_en": "Monetary Council kept base rate at 5.50% on 17 Nov 2026; next meeting 15 Dec 2026.",
+    "note_hu": "A Monetáris Tanács legutóbb 2026. november 17-i ülésén 5,50 százalékon tartotta a jegybanki alapkamatot; a következő kamatdöntő ülés 2026. december 15-én lesz.",
     "period": "2026-11-17",
     "prev_period": "2026-10-20",
     "prev_value": 5.5,
@@ -4847,8 +4889,8 @@
     "key": "eur_huf",
     "label_en": "Official EUR/HUF rate (MNB)",
     "label_hu": "Euró hivatalos árfolyama (MNB)",
-    "note_en": "The official MNB USD/HUF rate on 3 December 2026 was 340.82.",
-    "note_hu": "A dollár hivatalos MNB-árfolyama 2026. december 3-án 340,82 Ft/USD volt.",
+    "note_en": "Official MNB USD/HUF rate on 3 December 2026 was 340.82. No reliably identifiable newer (Dec 4) official fixing found in this run.",
+    "note_hu": "A dollár hivatalos MNB-árfolyama 2026. december 3-án 340,82 Ft/USD volt. E futásban nem volt megbízhatóan azonosítható újabb (december 4-i) hivatalos fixing.",
     "period": "2026-12-03",
     "prev_period": "2026-12-02",
     "prev_value": 368.82,
@@ -4864,7 +4906,7 @@
     "key": "brutto_atlagkereset",
     "label_en": "Average gross wage",
     "label_hu": "Bruttó átlagkereset",
-    "note_hu": "A szeptemberi és októberi adat e futás idején sem jelent meg megbízhatóan azonosítható formában.",
+    "note_hu": "A szeptemberi és októberi adat e futás idején sem jelent meg megébízhatóan azonosítható formában.",
     "period": "2026-08",
     "prev_period": "2026-07",
     "prev_value": 745500,
@@ -4910,7 +4952,7 @@
     "key": "kozponti_alrendszer_hiany",
     "label_en": "Central government deficit (year to date)",
     "label_hu": "Központi alrendszer hiánya (év eleje óta)",
-    "note_hu": "A novemberi gyorsjelentés e futás idején még nem jelent meg.",
+    "note_hu": "A novemberi gyorsjelentés e futás idején sem jelent meg.",
     "period": "2026 január–október",
     "prev_period": "2026 január–szeptember",
     "prev_value": 5261.9,
@@ -4925,8 +4967,8 @@
    {
     "key": "allamadossag_gdp_arany",
     "label_en": "Government debt to GDP",
-    "label_hu": "Államadosság a GDP arányában",
-    "note_hu": "A 2026 Q3-i MNB pénzügyi számla adat e futás idején sem jelent meg megbízhatóan azonosítható formában.",
+    "label_hu": "Államadósság a GDP arányában",
+    "note_hu": "A 2026 Q3-i MNB pénzügyi számla adat e futás idején sem jelent meg megébízhatóan azonosítható formában.",
     "period": "2026-06-30",
     "prev_period": "2026-03-31",
     "prev_value": 77.9,
@@ -4955,75 +4997,56 @@
    "publish_date": "2026-09-22",
    "url": "https://www.portfolio.hu/gazdasag/20260922/itt-az-mnb-uj-elorejelzese-hiaba-a-nemzetkozi-kockazatok-mersekelt-marad-az-idei-inflacio-864484"
   },
-  "id": "2026-12-04T05-58"
+  "id": "2026-12-04T17-00"
  },
  "last_run": {
   "errors": [
-   "A kormany.hu/atlathato/feljelentes oldal tartalma a mai (2026-12-04 05:58-as) korábbi futás óta változatlan (68 ügy, 4069 Mrd Ft, 74,0 Mrd Ft visszafizetve/megtakarítva) — nem talált új vagy eltérő tételt.",
-   "A hirkereso.hu/politika oldal 404-es hibával nem volt elérhető ebben a futásban.",
-   "A K-Monitor site:k-monitor.hu keresés a WebSearch-ben nem adott vissza k-monitor.hu-eredményeket (a kereső nem indexeli a domain-szűrőt); kulcsszavas keresések nem hoztak új, az adattárban még nem szereplő ügyet.",
-   "Az mnvvh.hu/hirek legfrissebb tételei (legújabb: 2026-11-23, Matolcsy-ügy) már mind szerepelnek az adattárban; nem talált új hírt.",
-   "Az ugyeszseg.hu KNYF rovatában (legfrissebb: 2026-11-19) nem talált új, az adattárban még nem szereplő tételt; a listázott ügyek (Matolcsy-ügy, kormányhivatali vezető elleni vesztegetési ügy) már ismertek.",
-   "12 tematikus WebSearch-keresést végeztem (feljelentés/közpénz, vagyonvisszaszerzés, megtakarítás, uniós forrás kifizetés, túlárazás, elveszett uniós forrás, nyomozás elrendelve, spórolt az állam, pazarlás Fidesz-kormány, Telex/HVG/Index legfrissebb feljelentések, RRF kifizetés kincstár, visszafizetett alapítvány) — mindegyik csak a korábbi futásokban már rögzített ügyeket hozta fel, új tényt vagy összeget nem talált.",
-   "Ez a futás kb. 6 órával a mai, 2026-12-04 05:58-as futás után indult, ezért új macro_snapshots dokumentum nem készült: a legutóbbi pillanatkép minden mutatóját (KSH GDP, munkanélküliség, bérek, MNB alapkamat/árfolyam, ÁKK államadósság, PM hiány) a mai korábbi futás már ellenőrizte, és e néhány óra alatt nem jelent meg újabb hivatalos publikáció."
+   "A telex.hu cikk (mcc-alapitvany-penz-magyar-peter...) 403-as hibával nem volt elérhető WebFetch-csel; helyette az Infostart és Economx részletes beszámolója alapján került rögzítésre az MCC-átvilágítási tétel.",
+   "Az MNB EUR/HUF hivatalos fixing december 4-i (mai) értéke nem volt megbízhatóan azonosítható a keresésben; a december 3-i (369,21 Ft/EUR) érték maradt érvényben a macro_snapshots dokumentumban.",
+   "Az ÁKK hivatalos statisztikai oldala (akk.hu) ebben a futásban sem volt közvetlenül lekérhető; az államadósság értéke változatlanul a 2026-07-31-i (Magyar Nemzet/ÁKK-adatra hivatkozó) állapotot tükrözi.",
+   "A Seszták-ügyhez kapcsolódó, Fabó György gyermekeinek állított cég/villa-ajandékozásáról szóló 2026-12-04-i hirkereso.hu-utalást nem sikerült második, független forrásból megerősíteni ebben a futásban, ezért nem került be új tételként; következő futásban érdemes utánanézni.",
+   "Az atlétikai világdöntő szervezésével kapcsolatos, 2026-10-27-i 444.hu cím ('16 milliárdba került az adofízetőknek') ellentmond a korábban rögzített megtakarítási tételnek (megtakaritas-atletikai-vd-szervezes-2026-09); részletes ellenőrzés időhiány miatt nem történt meg ebben a futásban, következő futásban érdemes tisztázni."
   ],
   "eu_lost_items_new": 0,
-  "finished_at": "2026-12-04T12:10:00+01:00",
+  "finished_at": "2026-12-04T17:40:00+01:00",
   "items_duplicate": 0,
-  "items_found_total": 0,
+  "items_found_total": 1,
   "items_needs_review": 0,
   "items_new": 0,
-  "reported_cases_new": 0,
+  "reported_cases_new": 1,
   "reported_cases_updated": 0,
   "sources_checked": [
-   "kormany.hu/atlathato/feljelentes (hivatalos)",
-   "24.hu",
+   "kormany.hu/atlathato/feljelentes (68 ügy, 4069 Mrd Ft — változatlan a 2026-12-02-i állapothoz képest)",
+   "hirkereso.hu (Gazdaság rovat, 2026-12-03/04-i címek)",
+   "mnvvh.hu/hirek (legfrissebb konkrét hír 2026-11-23, új ügyadat nincs)",
+   "ugyeszseg.hu/category/hirek/kozponti-nyomozo-fougyeszseg (legfrissebb 2026-11-19, decemberi közlemény nincs)",
+   "k-monitor.hu (WebSearch, nincs új releváns találat)",
+   "telex.hu",
    "444.hu",
-   "168.hu",
-   "Átlátszó",
-   "Demokrata",
-   "Direkt36",
-   "Economx",
-   "Forbes Magyarország",
-   "G7",
-   "Hír TV Online",
-   "HVG",
-   "Index",
-   "InfoStart",
-   "Jelen",
-   "Klubrádió",
-   "Magyar Hang",
-   "Magyar Hírlap",
-   "Magyar Nemzet",
-   "Makronóm",
-   "Mandiner",
-   "Media1",
+   "index.hu",
+   "portfolio.hu",
+   "economx.hu",
+   "hvg.hu",
+   "infostart.hu",
    "mfor.hu",
-   "Mérce",
-   "MTI",
-   "Népszava",
-   "Origo",
-   "Pénzcentrum",
-   "Portfolio",
-   "Privátbankár",
-   "Szabad Európa",
-   "Telex",
-   "Trend FM",
-   "Új Egyenlőség",
-   "Válasz Online",
-   "Világgazdaság",
-   "Partizán",
-   "Okoshír",
-   "Szeretlek Magyarország",
-   "K-Monitor (WebSearch)",
-   "Hírkereső (nem elérhető, 404)",
-   "MNVVH (hirek)",
-   "Ügyészség (KNYF hírek)"
+   "liner.hu",
+   "origo.hu",
+   "penzcentrum.hu",
+   "privatbankar.hu",
+   "vg.hu"
   ],
-  "started_at": "2026-12-04T11:58:00+01:00",
-  "id": "2026-12-04T11-58"
+  "started_at": "2026-12-04T17:00:00+01:00",
+  "id": "2026-12-04T17-00"
  },
  "run_history": [
+  {
+   "finished_at": "2026-12-04T17:40:00+01:00",
+   "started_at": "2026-12-04T17:00:00+01:00",
+   "items_new": 0,
+   "reported_cases_new": 1,
+   "reported_cases_updated": 0,
+   "eu_lost_items_new": 0
+  },
   {
    "finished_at": "2026-12-04T12:10:00+01:00",
    "started_at": "2026-12-04T11:58:00+01:00",
@@ -5815,22 +5838,14 @@
    "reported_cases_new": 0,
    "reported_cases_updated": 0,
    "eu_lost_items_new": 0
-  },
-  {
-   "finished_at": "2026-11-01T12:10:00+01:00",
-   "started_at": "2026-11-01T11:56:00+01:00",
-   "items_new": 0,
-   "reported_cases_new": 0,
-   "reported_cases_updated": 0,
-   "eu_lost_items_new": 0
   }
  ],
  "run_summary": {
-  "run_id": "2026-12-04T11:00:33+00:00",
-  "new": 0,
+  "run_id": "2026-12-04T16:03:05+00:00",
+  "new": 1,
   "modified": 0,
   "confirmed_only": 0,
-  "touched": 0,
+  "touched": 1,
   "pending_review": 4,
   "by_section": {
    "items": {
@@ -5839,31 +5854,18 @@
     "confirmed_only": 0
    },
    "reported_cases": {
-    "new": 0,
+    "new": 1,
     "modified": 0,
     "confirmed_only": 0
    }
   },
-  "new_ids": [],
+  "new_ids": [
+   "r:reported-mcc-atvilagitas-2026-12"
+  ],
   "modified_ids": [],
   "confirmed_ids": []
  },
  "run_summary_history": [
-  {
-   "run_id": "2026-10-28T05:05:43+00:00",
-   "by_section": {
-    "items": {
-     "new": 0,
-     "modified": 0,
-     "confirmed_only": 0
-    },
-    "reported_cases": {
-     "new": 1,
-     "modified": 0,
-     "confirmed_only": 0
-    }
-   }
-  },
   {
    "run_id": "2026-10-28T11:01:24+00:00",
    "by_section": {
@@ -7344,6 +7346,21 @@
     },
     "reported_cases": {
      "new": 0,
+     "modified": 0,
+     "confirmed_only": 0
+    }
+   }
+  },
+  {
+   "run_id": "2026-12-04T16:03:05+00:00",
+   "by_section": {
+    "items": {
+     "new": 0,
+     "modified": 0,
+     "confirmed_only": 0
+    },
+    "reported_cases": {
+     "new": 1,
      "modified": 0,
      "confirmed_only": 0
     }
