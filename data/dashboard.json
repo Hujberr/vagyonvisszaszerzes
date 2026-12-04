@@ -1,6 +1,6 @@
 {
  "schema_version": 1,
- "generated_at": "2026-12-04T05:00:27+00:00",
+ "generated_at": "2026-12-04T11:00:33+00:00",
  "summary": {
   "megtakaritas_verified_huf": 2947290700000,
   "visszaszerzes_verified_huf": 1634319300000,
@@ -4959,15 +4959,16 @@
  },
  "last_run": {
   "errors": [
-   "A kormany.hu/atlathato/feljelentes oldal tartalma 2026-12-02 óta változatlan (68 ügy, 4069 Mrd Ft) — nem talált új vagy eltérő tételt.",
-   "A hirkereso.hu lekérésben a Politika rovat külön listája nem jelent meg, csak a Gazdaság rovat; a Gazdaság rovat tartalma nem tartalmazott új, az adattárban még nem szereplő elszámoltatási/visszaszerzési ügyet.",
-   "A K-Monitor site:-alapú keresés nem adott vissza k-monitor.hu-eredményeket (a kereső valószínűleg nem indexeli külön domain-szűrővel); kulcsszavas keresések nem hoztak új, az adattárban még nem szereplő ügyet.",
-   "A mnvvh.hu/hirek legfrissebb tételei (2026-11-13 és korábbi, Seszták-ügy) már szerepelnek az adattárban; nem talált új hírt.",
-   "Az ügyészség.hu KNYF rovatában (legfrissebb: 2026-11-19) nem talált új, elegendően konkrét (cég/összeg nevesített) közpénzügyi ügyet; egy november 16-i, kormányhivatali vezető elleni vesztegetési ügy összeg és érintett szervezet nélkül, azonosítatlan maradt, ezért nem vettük fel önálló tételként.",
-   "KSH novemberi infláció, munkanélküliségi ráta, bér- és novemberi hiányadat, valamint az MNB decemberi (12-15-i) kamatdöntése e futás idején még nem jelent meg."
+   "A kormany.hu/atlathato/feljelentes oldal tartalma a mai (2026-12-04 05:58-as) korábbi futás óta változatlan (68 ügy, 4069 Mrd Ft, 74,0 Mrd Ft visszafizetve/megtakarítva) — nem talált új vagy eltérő tételt.",
+   "A hirkereso.hu/politika oldal 404-es hibával nem volt elérhető ebben a futásban.",
+   "A K-Monitor site:k-monitor.hu keresés a WebSearch-ben nem adott vissza k-monitor.hu-eredményeket (a kereső nem indexeli a domain-szűrőt); kulcsszavas keresések nem hoztak új, az adattárban még nem szereplő ügyet.",
+   "Az mnvvh.hu/hirek legfrissebb tételei (legújabb: 2026-11-23, Matolcsy-ügy) már mind szerepelnek az adattárban; nem talált új hírt.",
+   "Az ugyeszseg.hu KNYF rovatában (legfrissebb: 2026-11-19) nem talált új, az adattárban még nem szereplő tételt; a listázott ügyek (Matolcsy-ügy, kormányhivatali vezető elleni vesztegetési ügy) már ismertek.",
+   "12 tematikus WebSearch-keresést végeztem (feljelentés/közpénz, vagyonvisszaszerzés, megtakarítás, uniós forrás kifizetés, túlárazás, elveszett uniós forrás, nyomozás elrendelve, spórolt az állam, pazarlás Fidesz-kormány, Telex/HVG/Index legfrissebb feljelentések, RRF kifizetés kincstár, visszafizetett alapítvány) — mindegyik csak a korábbi futásokban már rögzített ügyeket hozta fel, új tényt vagy összeget nem talált.",
+   "Ez a futás kb. 6 órával a mai, 2026-12-04 05:58-as futás után indult, ezért új macro_snapshots dokumentum nem készült: a legutóbbi pillanatkép minden mutatóját (KSH GDP, munkanélküliség, bérek, MNB alapkamat/árfolyam, ÁKK államadósság, PM hiány) a mai korábbi futás már ellenőrizte, és e néhány óra alatt nem jelent meg újabb hivatalos publikáció."
   ],
   "eu_lost_items_new": 0,
-  "finished_at": "2026-12-04T06:10:00+01:00",
+  "finished_at": "2026-12-04T12:10:00+01:00",
   "items_duplicate": 0,
   "items_found_total": 0,
   "items_needs_review": 0,
@@ -4980,35 +4981,57 @@
    "444.hu",
    "168.hu",
    "Átlátszó",
+   "Demokrata",
    "Direkt36",
    "Economx",
+   "Forbes Magyarország",
    "G7",
+   "Hír TV Online",
    "HVG",
    "Index",
-   "Infostart",
+   "InfoStart",
+   "Jelen",
+   "Klubrádió",
+   "Magyar Hang",
+   "Magyar Hírlap",
+   "Magyar Nemzet",
+   "Makronóm",
    "Mandiner",
+   "Media1",
    "mfor.hu",
+   "Mérce",
    "MTI",
    "Népszava",
    "Origo",
    "Pénzcentrum",
    "Portfolio",
    "Privátbankár",
+   "Szabad Európa",
    "Telex",
-   "Világgazdaság",
+   "Trend FM",
+   "Új Egyenlőség",
    "Válasz Online",
+   "Világgazdaság",
+   "Partizán",
+   "Okoshír",
+   "Szeretlek Magyarország",
    "K-Monitor (WebSearch)",
-   "Hírkereső (Gazdaság rovat)",
+   "Hírkereső (nem elérhető, 404)",
    "MNVVH (hirek)",
-   "Ügyészség (KNYF hírek)",
-   "KSH (GDP, munkaerőpiac, bérek)",
-   "ÁKK",
-   "MNB (árfolyamok, Monetáris Tanács)"
+   "Ügyészség (KNYF hírek)"
   ],
-  "started_at": "2026-12-04T05:55:00+01:00",
-  "id": "2026-12-04T05-58"
+  "started_at": "2026-12-04T11:58:00+01:00",
+  "id": "2026-12-04T11-58"
  },
  "run_history": [
+  {
+   "finished_at": "2026-12-04T12:10:00+01:00",
+   "started_at": "2026-12-04T11:58:00+01:00",
+   "items_new": 0,
+   "reported_cases_new": 0,
+   "reported_cases_updated": 0,
+   "eu_lost_items_new": 0
+  },
   {
    "finished_at": "2026-12-04T06:10:00+01:00",
    "started_at": "2026-12-04T05:55:00+01:00",
@@ -5800,18 +5823,10 @@
    "reported_cases_new": 0,
    "reported_cases_updated": 0,
    "eu_lost_items_new": 0
-  },
-  {
-   "finished_at": "2026-11-01T06:10:00+01:00",
-   "started_at": "2026-11-01T05:56:00+01:00",
-   "items_new": 0,
-   "reported_cases_new": 0,
-   "reported_cases_updated": 0,
-   "eu_lost_items_new": 0
   }
  ],
  "run_summary": {
-  "run_id": "2026-12-04T05:00:27+00:00",
+  "run_id": "2026-12-04T11:00:33+00:00",
   "new": 0,
   "modified": 0,
   "confirmed_only": 0,
@@ -5834,21 +5849,6 @@
   "confirmed_ids": []
  },
  "run_summary_history": [
-  {
-   "run_id": "2026-10-27T16:04:09+00:00",
-   "by_section": {
-    "items": {
-     "new": 0,
-     "modified": 0,
-     "confirmed_only": 0
-    },
-    "reported_cases": {
-     "new": 0,
-     "modified": 0,
-     "confirmed_only": 0
-    }
-   }
-  },
   {
    "run_id": "2026-10-28T05:05:43+00:00",
    "by_section": {
@@ -7321,6 +7321,21 @@
   },
   {
    "run_id": "2026-12-04T05:00:27+00:00",
+   "by_section": {
+    "items": {
+     "new": 0,
+     "modified": 0,
+     "confirmed_only": 0
+    },
+    "reported_cases": {
+     "new": 0,
+     "modified": 0,
+     "confirmed_only": 0
+    }
+   }
+  },
+  {
+   "run_id": "2026-12-04T11:00:33+00:00",
    "by_section": {
     "items": {
      "new": 0,
