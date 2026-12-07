@@ -1,6 +1,6 @@
 {
  "schema_version": 1,
- "generated_at": "2026-12-07T05:01:05+00:00",
+ "generated_at": "2026-12-07T10:59:10+00:00",
  "summary": {
   "megtakaritas_verified_huf": 2947290700000,
   "visszaszerzes_verified_huf": 1634319300000,
@@ -2532,8 +2532,8 @@
    "subject": "Fudan Hungary Egyetemért Alapítvány (később Tudás-Tér Alapítvány) — gyanús kifizetések és pártfinanszírozási gyanú",
    "verification_notes": "ÚJ TÉTEL (2026-12-05 16:59-es futás, hirkereso.hu lapszemléjén keresztül azonosítva, eredeti forrás a Forbes.hu volt, amely 403-mal nem volt közvetlenül lekérhető, ezért a HVG önálló cikke és négy további független sajtóforrás — ATV, Magyar Hírlap, Globalhír.hu, Kontroll.hu — alapján rögzítve). A korábbi (2021-2024-es) Fudan Egyetem/Alapítvány körüli ügyektől (Vadai Ágnes feljelentései, NNI-nyomozás) ELKÜLÖNÜLŐ, új, a Vitézy Dávid vezette Közlekedési és Beruházási Minisztérium 2026-os átvilágítása alapján tett feljelentés és ÁSZ-bejelentés; a korábbi NNI-nyomozás pontos kimenete a minisztérium szerint sem ismert. Nincs egységes, összesített kárösszeg a cikkekben, csak egyedi tételek, ezért alleged_amount_huf null. Nem szerepel a kormany.hu/atlathato/feljelentes hivatalos listáján (2026-12-05-i ellenőrzés szerint, a lista 2026-12-02 óta változatlan, 68 ügy/4069 Mrd Ft).",
    "id": "reported-fudan-tudasert-alapitvany-kbm-2026-12",
-   "updated_at": "2026-12-07T05:01:05+00:00",
-   "first_seen_at": "2026-12-07T05:01:05+00:00"
+   "first_seen_at": "2026-12-07T05:01:05+00:00",
+   "updated_at": "2026-12-07T05:01:05+00:00"
   },
   {
    "additional_sources": [
@@ -5914,11 +5914,11 @@
   }
  ],
  "run_summary": {
-  "run_id": "2026-12-07T05:01:05+00:00",
-  "new": 1,
+  "run_id": "2026-12-07T10:59:10+00:00",
+  "new": 0,
   "modified": 0,
-  "confirmed_only": 1,
-  "touched": 2,
+  "confirmed_only": 0,
+  "touched": 0,
   "pending_review": 4,
   "by_section": {
    "items": {
@@ -5927,35 +5927,16 @@
     "confirmed_only": 0
    },
    "reported_cases": {
-    "new": 1,
+    "new": 0,
     "modified": 0,
-    "confirmed_only": 1
+    "confirmed_only": 0
    }
   },
-  "new_ids": [
-   "r:reported-fudan-tudasert-alapitvany-kbm-2026-12"
-  ],
+  "new_ids": [],
   "modified_ids": [],
-  "confirmed_ids": [
-   "r:reported-csadi-misszio-orban-gaspar-2026-04"
-  ]
+  "confirmed_ids": []
  },
  "run_summary_history": [
-  {
-   "run_id": "2026-10-28T16:05:21+00:00",
-   "by_section": {
-    "items": {
-     "new": 0,
-     "modified": 0,
-     "confirmed_only": 0
-    },
-    "reported_cases": {
-     "new": 0,
-     "modified": 0,
-     "confirmed_only": 1
-    }
-   }
-  },
   {
    "run_id": "2026-10-29T05:01:34+00:00",
    "by_section": {
@@ -7438,6 +7419,21 @@
      "new": 1,
      "modified": 0,
      "confirmed_only": 1
+    }
+   }
+  },
+  {
+   "run_id": "2026-12-07T10:59:10+00:00",
+   "by_section": {
+    "items": {
+     "new": 0,
+     "modified": 0,
+     "confirmed_only": 0
+    },
+    "reported_cases": {
+     "new": 0,
+     "modified": 0,
+     "confirmed_only": 0
     }
    }
   }
