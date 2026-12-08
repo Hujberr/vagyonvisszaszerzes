@@ -1,13 +1,13 @@
 {
  "schema_version": 1,
- "generated_at": "2026-12-07T05:01:05+00:00",
+ "generated_at": "2026-12-08T05:04:57+00:00",
  "summary": {
-  "megtakaritas_verified_huf": 2947290700000,
-  "visszaszerzes_verified_huf": 1634319300000,
+  "megtakaritas_verified_huf": 2996290700000,
+  "visszaszerzes_verified_huf": 1638219300000,
   "eu_forras_verified_huf": 8253210000000,
   "eu_forras_lost_huf": 730000000000,
-  "items_count": 44,
-  "reported_cases_count": 96
+  "items_count": 46,
+  "reported_cases_count": 97
  },
  "items": [
   {
@@ -1119,6 +1119,54 @@
   {
    "additional_sources": [
     {
+     "name": "Index",
+     "published_date": "2026-12-04",
+     "url": "https://index.hu/gazdasag/2026/12/04/allami-tamogatasok-bekes-megye-nagyberuhazasok-felulvizsgalat-gazdasagi-es-energetikai-miniszterium/"
+    },
+    {
+     "name": "Beol.hu",
+     "published_date": "2026-12-07",
+     "url": "https://www.beol.hu/helyi-gazdasag/2026/12/bekes-megyei-nagyberuhazasok-allami-tamogatas"
+    },
+    {
+     "name": "Webradio.hu",
+     "published_date": "2026-12-07",
+     "url": "https://webradio.hu/hirek/gazdasag/egyelore-nem-epit-onallo-gyartouzemet-a-vulcan-shield-global-bekescsaban"
+    },
+    {
+     "name": "Autopro.hu",
+     "published_date": "2026-12-07",
+     "url": "https://autopro.hu/beszallitok/egyelore-nem-epit-sajat-gyarat-bekescsaban-a-vulcan-shield/1728382"
+    },
+    {
+     "name": "Hírnavigátor (Forbes.hu nyomán)",
+     "published_date": "2026-12-07",
+     "url": "https://hirnavigator.hu/hir/11116014-lemond-49-milliard-forint-allami-tamogatasrol-a-magyarorszagra-keszulo-szingapuri-vallalat"
+    }
+   ],
+   "amount_huf": 49000000000,
+   "amount_text": "49 milliárd forint",
+   "category": "megtakaritas",
+   "collected_at": "2026-12-07T16:55:00+01:00",
+   "currency_note": null,
+   "dedup_key": "megtakaritas|vulcan shield allami tamogatas lemondas bekescsaba|49000000000",
+   "description": "A szingapúri székhelyű Vulcan Shield Global (VSG) 2025 szeptemberében 49 milliárd forintos állami támogatást kapott volna egy önálló békéscsabai gyártóüzem felépítéséhez, amely később összesen 2500 új munkahelyet ígért. A támogatási szerződést végül nem írták alá, a céghez a forrás nem került kifizetésre, és a vállalat 2026 decemberében megerősítette, hogy egyelőre nem épít önálló gyárat Békéscsabán, helyette a Linamar békéscsabai telephelyén, bérelt területen folytatja korlátozott termelését. A cég kutatás-fejlesztési bővítéséhez új állami támogatásról tárgyal a Gazdasági és Energetikai Minisztériummal.",
+   "duplicate_of": null,
+   "event_date": "2026-12-07",
+   "from_whom": null,
+   "source_name": "Telex (G7)",
+   "source_published_date": "2026-12-07",
+   "source_url": "https://telex.hu/g7/vallalat/2026/12/07/vulcan-global-shield-bekescsaba-gyartas-linamar-allami-tamogatas",
+   "status": "verified",
+   "subject": "Vulcan Shield Global önálló békéscsabai gyárának állami támogatása — a cég lemondott róla",
+   "verification_notes": "ÚJ TÉTEL (2026-12-07 16:55-ös futás, hirkereso.hu gazdaság-rovatán keresztül azonosítva). Legalább öt független sajtóforrás (Telex/G7, Beol.hu, Webradio.hu, Autopro.hu, Forbes.hu/Hírnavigátor) egyezően, az MTI-nek adott céges nyilatkozatra hivatkozva számol be arról, hogy a Vulcan Shield Global nem veszi igénybe a korábban ígért 49 milliárd forintos állami támogatást, mert egyelőre nem épít önálló gyárat Békéscsabán. A támogatási szerződést a cikkek szerint sosem írták alá, ezért az összeg ténylegesen meg nem valósult kiadásnak (megtakarításnak) számít. Kapcsolódik, de ELKÜLÖNÜL a 2026-12-04-i Index-cikktől, amely szerint a kormány/GEM tárca átfogóan felülvizsgálja a Békés megyének korábban ígért nagyberuházási támogatásokat — az jelenleg egy szélesebb, folyamatban lévő felülvizsgálat, nem egyedi, lezárt tétel, ezért abból önálló items-tételt egyelőre nem vettünk fel.",
+   "id": "megtakaritas-vulcan-shield-allami-tamogatas-lemondas-2026-12",
+   "updated_at": "2026-12-08T05:04:57+00:00",
+   "first_seen_at": "2026-12-08T05:04:57+00:00"
+  },
+  {
+   "additional_sources": [
+    {
      "name": "444.hu",
      "published_date": "2026-08-30",
      "url": "https://444.hu/2026/08/30/vitezy-miniszteriuma-100-milliard-forint-erteku-vagyont-vesz-vissza-a-felszamolt-kekvaktol"
@@ -1326,6 +1374,39 @@
    "id": "visszaszerzes-elvonal-alapitvany-krausz-2026-09",
    "first_seen_at": "2026-10-03T04:04:34+00:00",
    "updated_at": "2026-11-05T16:28:50+00:00"
+  },
+  {
+   "additional_sources": [
+    {
+     "name": "Esti Hírlap",
+     "published_date": "2026-12-07",
+     "url": "https://estihirlap.hu/galyateto-nagyszallo-39-milliard-allami-tamogatas-visszafizetes/"
+    },
+    {
+     "name": "HVG",
+     "published_date": "2026-06-15",
+     "url": "https://hvg.hu/kkv/20260615_galyateto-hotel-tiborcz-istvan-orban-rahel"
+    }
+   ],
+   "amount_huf": 3900000000,
+   "amount_text": "3,9 milliárd forint, a kapcsolódó ügyleti kamattal együtt",
+   "category": "visszaszerzes",
+   "collected_at": "2026-12-08T06:01:00+01:00",
+   "currency_note": null,
+   "dedup_key": "visszaszerzes|galyateto kisfaludy tamogatas visszafizetes luxusszallo|3900000000",
+   "description": "A Gazdasági és Energetikai Minisztérium a Kisfaludy Turisztikai Fejlesztési Program szerződéseinek átvilágítása során szabálytalanságot tárt fel a galyatetői szállodafejlesztés (Grandhotel Galya) 2022-ben nyújtott, 3,9 milliárd forintos támogatásánál. A felek közös megegyezéssel megszüntették a támogatási szerződést, a kedvezményezett pedig 2026 júliusában visszafizette a támogatást és a kapcsolódó kamatot. A korábban tervezett, ötcsillagos luxusszálloda helyett négycsillagos, családbarát szálláshely épül; a kivitelezés újrakezdése 2027 első félévére várható.",
+   "duplicate_of": null,
+   "event_date": "2026-07-01",
+   "from_whom": "Galya Top Property Kft. (a Central European Opportunity II magántőkealap tulajdonában, alapkezelő: Equilor Alapkezelő Zrt.)",
+   "source_name": "Telex",
+   "source_published_date": "2026-12-06",
+   "source_url": "https://telex.hu/gazdasag/2026/12/06/matra-galyateto-tamogatas-vizsgalat-luxusszallo",
+   "status": "verified",
+   "subject": "Galyatetői szállodafejlesztés — Kisfaludy-program támogatásának visszafizetése",
+   "verification_notes": "ÚJ TÉTEL (2026-12-08 06:01-es futás). A Gazdasági és Energetikai Minisztérium a Kisfaludy-program átvilágítása (l. reported_cases/reported-kisfaludy-program-2026-10, 475,3 Mrd Ft) során azonosította ezt a konkrét ügyet; a támogatási szerződést közös megegyezéssel megszüntették, a kedvezményezett visszafizette a 3,9 milliárd forintot és a kamatot. Legalább két független sajtóforrás (Telex, Esti Hírlap) egyezően számol be 2026-12-06/07-i dátummal. A projekt hátterében a HVG és az Átlátszó szerint Tiborcz István és Orbán Ráhel érdekeltsége (az Equilor Alapkezelő Zrt. által kezelt Central European Opportunity II alap) áll. A kapcsolódó reported-kisfaludy-program-2026-10 tétel confirmed_recovered_huf és recovered_item_id mezője ennek megfelelően frissítve.",
+   "id": "visszaszerzes-galyateto-kisfaludy-2026-12",
+   "updated_at": "2026-12-08T05:04:57+00:00",
+   "first_seen_at": "2026-12-08T05:04:57+00:00"
   },
   {
    "additional_sources": [],
@@ -2081,6 +2162,26 @@
    "updated_at": "2026-11-06T11:37:02+00:00"
   },
   {
+   "alleged_amount_huf": 4000000000,
+   "alleged_amount_text": "4 milliárd forint (a korábbi kormány által nyújtott támogatás); egy további, 2025 őszén bejelentett 2,96 milliárd forintos kormányzati beruházási keret nem érkezett meg",
+   "confirmed_recovered_huf": 0,
+   "description": "A csurgói sport- és turisztikai komplexum (szálloda és fürdő) építése több mint nyolc és fél éve áll félbehagyva, pedig a korábbi kormány 4 milliárd forint közpénzt adott a beruházásra. A Kisfaludy Turisztikai Fejlesztési Program vizsgálata során a projekt is a hatóságok látókörébe került: 2026 novemberében nyomozás indult, a település önkormányzata pedig jelezte az ügyet az Állami Számvevőszéknek és a Közbeszerzési Hatóságnak. A polgármester szerint a projekt befejezésének módja és finanszírozása továbbra sem tisztázott.",
+   "ministry": "Gazdasági és Energetikai Minisztérium (Kisfaludy-program átvilágítása) — nyomozás 2026 novemberében indult",
+   "recovered_item_id": null,
+   "report_date": "2026-11-01",
+   "report_source": {
+    "name": "Telex",
+    "published_date": "2026-12-02",
+    "url": "https://telex.hu/belfold/2026/12/02/csurgo-befejezetlen-sporthotel-eljaras-ilia-csaba"
+   },
+   "status": "under_investigation",
+   "subject": "Csurgói sport- és turisztikai komplexum (Kisfaludy-program) — befejezetlen beruházás",
+   "verification_notes": "ÚJ TÉTEL (2026-12-08 06:01-es futás, a Kisfaludy-program átvilágításának része). Egyetlen közvetlen sajtóforrásból (Telex, 2026-12-02) ismert eddig; második, független forrásra vár. Kapcsolódik a reported-kisfaludy-program-2026-10 gyűjtőügyhöz (475,3 Mrd Ft) és az items/visszaszerzes-galyateto-kisfaludy-2026-12 tételhez (ugyanazon program átvilágításának másik, már lezárt esete) — nem adandó hozzá azok összegéhez, külön, azonosítható egyedi ügy. Nem szerepel a kormany.hu/atlathato/feljelentes hivatalos listáján (2026-12-08-i ellenőrzés szerint, a lista 2026-12-02 óta változatlan, 68 ügy/4069 Mrd Ft).",
+   "id": "reported-csurgo-sporthotel-kisfaludy-2026-12",
+   "updated_at": "2026-12-08T05:04:57+00:00",
+   "first_seen_at": "2026-12-08T05:04:57+00:00"
+  },
+  {
    "additional_sources": [
     {
      "name": "Kontroll.hu",
@@ -2532,8 +2633,8 @@
    "subject": "Fudan Hungary Egyetemért Alapítvány (később Tudás-Tér Alapítvány) — gyanús kifizetések és pártfinanszírozási gyanú",
    "verification_notes": "ÚJ TÉTEL (2026-12-05 16:59-es futás, hirkereso.hu lapszemléjén keresztül azonosítva, eredeti forrás a Forbes.hu volt, amely 403-mal nem volt közvetlenül lekérhető, ezért a HVG önálló cikke és négy további független sajtóforrás — ATV, Magyar Hírlap, Globalhír.hu, Kontroll.hu — alapján rögzítve). A korábbi (2021-2024-es) Fudan Egyetem/Alapítvány körüli ügyektől (Vadai Ágnes feljelentései, NNI-nyomozás) ELKÜLÖNÜLŐ, új, a Vitézy Dávid vezette Közlekedési és Beruházási Minisztérium 2026-os átvilágítása alapján tett feljelentés és ÁSZ-bejelentés; a korábbi NNI-nyomozás pontos kimenete a minisztérium szerint sem ismert. Nincs egységes, összesített kárösszeg a cikkekben, csak egyedi tételek, ezért alleged_amount_huf null. Nem szerepel a kormany.hu/atlathato/feljelentes hivatalos listáján (2026-12-05-i ellenőrzés szerint, a lista 2026-12-02 óta változatlan, 68 ügy/4069 Mrd Ft).",
    "id": "reported-fudan-tudasert-alapitvany-kbm-2026-12",
-   "updated_at": "2026-12-07T05:01:05+00:00",
-   "first_seen_at": "2026-12-07T05:01:05+00:00"
+   "first_seen_at": "2026-12-07T05:01:05+00:00",
+   "updated_at": "2026-12-07T05:01:05+00:00"
   },
   {
    "additional_sources": [
@@ -2955,22 +3056,22 @@
    ],
    "alleged_amount_huf": 475300000000,
    "alleged_amount_text": "475,3 milliárd forint (2018–2026 között kiosztott támogatás, 22 609 szerződés alapján; ebből több mint a fele pályázat nélküli, egyedi döntéssel)",
-   "confirmed_recovered_huf": 0,
+   "confirmed_recovered_huf": 3900000000,
    "description": "A Gazdasági és Energetikai Minisztérium 2026. október 16-án feljelentést tett ismeretlen tettes ellen a Kisfaludy Turisztikai Fejlesztési Program szálláshely-felújítási támogatásainak ügyében. A minisztérium átvilágítása szerint 2018 és 2026 között összesen 475,3 milliárd forintot osztottak ki a programból, ennek több mint fele pályázati eljárás nélkül, egyedi döntéssel. A feljelentés szerint átláthatatlan elbírálási szempontok, a versenyt korlátozó, egyes pályázókra szabott kiírási feltételek, valamint a Magyar Turisztikai Ügynökség fizetett tanácsadóihoz köthető cégek részére juttatott támogatások merültek fel. Nevesített esetek: a Mészáros Lőrinc érdekeltségéhez köthető Hunguest Hotels kilenc fejlesztésre kapott közel 12 milliárd forintot; a hévízi Le Primore szálloda (amelyet a sajtó Tiborcz Istvánhoz köt, a BDPST Csoport ezt tagadja) mintegy 8 milliárd forint támogatást kapott; egy korábban 223 millió forintért értékesített lovasberényi állami ingatlanfejlesztés később 1,54 milliárd forint támogatásban részesült. 2026. november 3-án a minisztérium bejelentette, hogy a feljelentés nyomán elrendelték a nyomozást.",
    "ministry": "Gazdasági és Energetikai Minisztérium",
-   "recovered_item_id": null,
+   "recovered_item_id": "visszaszerzes-galyateto-kisfaludy-2026-12",
    "report_date": "2026-10-16",
    "report_source": {
     "name": "Kormany.hu – Feljelentett billiók",
     "published_date": "2026-10-16",
     "url": "https://kormany.hu/atlathato/feljelentes"
    },
-   "status": "under_investigation",
+   "status": "partially_recovered",
    "subject": "Kisfaludy Turisztikai Fejlesztési Program — szállásfejlesztési támogatások felülvizsgálata",
-   "verification_notes": "FRISSÍTVE 2026-11-04 05:56-os futás: Kapitány István gazdasági és energetikai miniszter 2026. november 3-án bejelentette, hogy a 2026.10.16-i feljelentés nyomán elrendelték a nyomozást (a hatóságok a vizsgálatot 'Tisztítótűz' fedőnéven folytatják). A minisztériumi átvilágítás szerinti pontosabb bontás: 22 609 szerződés, ebből 108 db 1 milliárd Ft feletti összesen 288,2 Mrd Ft (a teljes összeg 60,6%-a), 1040 egyedi (pályázat nélküli) döntés összesen 259,7 Mrd Ft értékben, és 72, a korábbi kormányhoz köthető kedvezményezett összesen 127,3 Mrd Ft támogatást kapott. A status ezért 'reported'-ről 'under_investigation'-re frissítve; az alleged_amount_huf (475,3 Mrd Ft) nem változott. Nem szerepel még frissített összeggel a kormany.hu/atlathato/feljelentes oldalon (2026-11-04-i ellenőrzéskor az oldal adatállapota változatlanul 2026-10-21, 61 ügy/4005 Mrd Ft). (Korábbi megjegyzések megőrizve, l. előző verzió.)",
+   "verification_notes": "FRISSÍTVE 2026-12-08 06:01-es futás: a Kisfaludy-program átvilágítása nyomán két konkrét eset vált ismertté. A galyatetői szállodafejlesztés (Grandhotel Galya) 3,9 milliárd forintos támogatását a kedvezményezett 2026 júliusában visszafizette a kamatokkal együtt (l. items/visszaszerzes-galyateto-kisfaludy-2026-12) — ennek nyomán a confirmed_recovered_huf és recovered_item_id mező frissítve, a status \"under_investigation\"-ről \"partially_recovered\"-re váltva. A csurgói sport- és turisztikai komplexum ügyében pedig 2026 novemberében nyomozás indult, miután a beruházás (4 Mrd Ft közpénz) több mint nyolc éve áll félbehagyva (l. reported-csurgo-sporthotel-kisfaludy-2026-12). Az alleged_amount_huf (475,3 Mrd Ft) nem változott.\n\nFRISSÍTVE 2026-11-04 05:56-os futás: Kapitány István gazdasági és energetikai miniszter 2026. november 3-án bejelentette, hogy a 2026.10.16-i feljelentés nyomán elrendelték a nyomozást (a hatóságok a vizsgálatot 'Tisztítótűz' fedőnéven folytatják). A minisztériumi átvilágítás szerinti pontosabb bontás: 22 609 szerződés, ebből 108 db 1 milliárd Ft feletti összesen 288,2 Mrd Ft (a teljes összeg 60,6%-a), 1040 egyedi (pályázat nélküli) döntés összesen 259,7 Mrd Ft értékben, és 72, a korábbi kormányhoz köthető kedvezményezett összesen 127,3 Mrd Ft támogatást kapott. A status ezért 'reported'-ről 'under_investigation'-re frissítve; az alleged_amount_huf (475,3 Mrd Ft) nem változott. Nem szerepel még frissített összeggel a kormany.hu/atlathato/feljelentes oldalon (2026-11-04-i ellenőrzéskor az oldal adatállapota változatlanul 2026-10-21, 61 ügy/4005 Mrd Ft). (Korábbi megjegyzések megőrizve, l. előző verzió.)",
    "id": "reported-kisfaludy-program-2026-10",
    "first_seen_at": "2026-10-16T15:03:06+00:00",
-   "updated_at": "2026-11-06T11:37:02+00:00"
+   "updated_at": "2026-12-08T05:04:57+00:00"
   },
   {
    "additional_sources": [
@@ -3213,7 +3314,7 @@
    "alleged_amount_huf": 34000000000,
    "alleged_amount_text": "34 milliárd forint (a feljelentés alapjául szolgáló, gyanús ügyletek összértéke); részletezve: a Magyar Posta Biztosító kétharmados részesedésének 27,8 milliárd forintos megvásárlása, majd 23 milliárd forintos eladása; az ecseri csomagelosztó közbeszerzésénél mintegy 2 milliárd forintos többletköltség gyanúja; egy céghálózat megrendelései 1,68 milliárd forint feletti értékben",
    "confirmed_recovered_huf": 0,
-   "description": "A Gazdasági és Energetikai Minisztérium 2026. november 26-án feljelentést tett hűtlen kezelés gyanúja miatt a Magyar Posta Zrt. egyes ügyletei kapcsán, egy nyolc területet érintő átvilágítás nyomán. A vizsgálat szerint az állam korábban 27,8 milliárd forintért vásárolta meg a Magyar Posta Biztosító kétharmados részesedését, amelyet később 23 milliárd forintért adtak el egy magánbefektetőnek. Az ecseri csomagelosztó központ közbeszerzésénél a feltételek egy ajánlattevőre lehettek szabva, mintegy 2 milliárd forintos többletköltséget okozva. Egy további céghálózat megrendelései 1,68 milliárd forint feletti értékben a túlárazás és a többszöri elszámolás gyanúját vetik fel.",
+   "description": "A Gazdasági és Energetikai Minisztérium 2026. november 26-án feljelentést tett hűtlen kezelés gyanúja miatt a Magyar Posta Zrt. egyes ügyletei kapcsán, egy nyolc területet érintő átvilágítás nyomán. A vizsgálat szerint az állam korábban 27,8 milliárd forintért vásárolta meg a Magyar Posta Biztosító kétharmados részesedését, amelyet később 23 milliárd forintért adtak el a Gránit Biztosítónak, amely Tiborcz István érdekeltségéhez köthető. Az ecseri csomagelosztó központ közbeszerzésénél a feltételek egy, a Tiborcz Istvánhoz köthető Waberer's-csoport egyik leányvállalatára lehettek szabva, mintegy 2 milliárd forintos többletköltséget okozva. Egy további céghálózat (Balásy Gyula érdekeltsége) megrendelései 1,68 milliárd forint feletti értékben a túlárazás és a többszöri elszámolás gyanúját vetik fel.",
    "ministry": "Gazdasági és Energetikai Minisztérium",
    "recovered_item_id": null,
    "report_date": "2026-11-26",
@@ -3224,10 +3325,10 @@
    },
    "status": "reported",
    "subject": "Magyar Posta — Posta Biztosító értékesítése és egyéb szerződések",
-   "verification_notes": "FRISSÍTVE 2026-12-02-es futás: a kormany.hu/atlathato/feljelentes hivatalos oldal 2026-12-02-i ellenőrzése szerint ez az ügy ('Magyar Posta átvilágítása (ügyletek)', GEM, 34+ Mrd Ft, feljelentés 2026.11.26) immár szerepel a hivatalos listán, az összeg (34+ Mrd Ft) megegyezik a korábban sajtóból (Economx) ismert, 34 milliárd forintos összesített gyanús ügyletértékkel. A report_source ezért a hivatalos kormany.hu oldalra frissítve, az Economx additional_sources-ba került. (Korábbi megjegyzés megőrizve, l. előző verzió.)",
+   "verification_notes": "FRISSÍTVE 2026-12-07 16:55-ös futás: legalább öt független sajtóforrás (HVG, 444.hu, ATV, Klubrádió, Magyar Hírlap) megerősíti, hogy a Posta Biztosító kétharmados részesedését megvásárló magánbefektető a Gránit Biztosító volt, amely Tiborcz István érdekeltségéhez köthető — ezt a nyilvános leírásba is beépítettük (korábban csak 'egy magánbefektetőnek' szerepelt). A Waberer's-csoport (szintén Tiborcz-érdekeltség) az ecseri logisztikai központ ügyében a sajtóban (Telex, 2026-11-26) reagálva jogszerű eljárást és jogellenes előny hiányát állítja. Az alleged_amount_huf (34+ Mrd Ft), a report_date és a status (reported) nem változott. (Korábbi megjegyzés megőrizve, l. előző verzió.)",
    "id": "reported-magyar-posta-biztosito-kapitany-2026-11",
    "first_seen_at": "2026-11-27T11:02:51+00:00",
-   "updated_at": "2026-12-03T11:01:59+00:00"
+   "updated_at": "2026-12-08T05:04:57+00:00"
   },
   {
    "alleged_amount_huf": 1070000000,
@@ -3556,10 +3657,10 @@
    },
    "status": "reported",
    "subject": "Nagy Ervin kulturális államtitkár — 3 milliárd forintos kulturális támogatás tender nélküli szétosztása",
-   "verification_notes": "FRISSÍTVE 2026-12-05 05:55-ös futás: Bóka János, a Fidesz frakcióvezetője 2026-12-04-én (péntek) Facebook-videóban bejelentett feljelentést tett Nagy Ervin ellen a közel 3 milliárd forintos támogatáselosztási ügyben, azt vizsgálva, hogy az államtitkár és minisztériuma betartotta-e a pályáztatási/döntéshozatali szabályokat; a cikk nem nevezi meg, melyik hatósághoz fordult. Ez az eddigi (magánszemély, Tényi István) feljelentés mellett egy második, politikai szereplőtől (ellenzéki, Fidesz) érkező feljelentés. Az alleged_amount_huf (3 Mrd Ft) és a confirmed_recovered_huf (0) nem változott; a status (reported) is marad.\n\nFRISSÍTVE 2026-12-02 05:56-os futás: Magyar Péter miniszterelnök 2026. november 30-án az Országgyűlésben bejelentette, hogy NEM fogadja el Nagy Ervin kultúráért felelős államtitkár november 30-i lemondási felajánlását, az államtitkár a helyén marad. December 1-jén a miniszterelnök a parlamentben ismét megvédte Nagy Ervint, elmondása szerint az államtitkár vállalta a politikai felelősséget a hibáért, és megerősítette, hogy a vitatott, kb. 3 milliárd forintos keretből egyetlen forintot sem fizettek ki. Az alleged_amount_huf (3 Mrd Ft) és a confirmed_recovered_huf (0) nem változott, a status (reported) sem, mert ez politikai döntés (a lemondás visszautasítása), nem hatósági/vizsgálati fejlemény. (Korábbi megjegyzések megőrizve, l. előző verzió.)\n\nFRISSÍTVE 2026-11-30 11:56-os futás: a minisztérium (Tarr Zoltán) 2026-11-30-án leállította a vitatott, kb. 3 milliárd forintos támogatási eljárást, és közölte, hogy a döntések alapján EGYETLEN FORINTOT SEM FIZETTEK KI eddig (tehát tényleges közpénz-kiáramlás nem történt); 2027-ben új, átlátható, nyilvános elbírálású pályázatot ígérnek. Nagy Ervin államtitkár elismerte a hibát és felajánlotta lemondását. Legalább öt független sajtóforrás (Economx, Index, Fidelio, Portfolio, Origo, Piac és Profit, Újpesti Hírmondó) egyezően számol be 2026-11-30-i dátummal. Nem szerepel a kormany.hu/atlathato/feljelentes hivatalos listáján, mivel ez magánszemély feljelentésére induló ügy, és a minisztérium saját, belső döntése a leállításról, nem kormányzati gyűjtőlistás tétel. (Korábbi megjegyzés megőrizve:) ÚJ TÉTEL (2026-11-28-as futás, hirkereso.hu-n keresztül azonosítva). A feljelentést a cikkek szerint Tényi István (magánszemély) tette, állítólag 2026-11-27-én (péntek), hűtlen kezelés gyanújával; a fogadó hatóság neve a cikkekből nem derül ki pontosan. Az Economx (2026-11-28) szerint ezen túl a Fidesz-KDNP kulturális bizottsági elnöke, Szentkirályi Alexandra is feljelentést fontolt (hivatali visszaélés/hűtlen kezelés gyanúja, esetleg tiltott pártfinanszírozás), de az ő részéről a cikk megjelenéséig nem igazolt, hogy ténylegesen megtette-e — ezért ezt NEM vettem fel külön feljelentésként, csak a leírásban jelzem. A kiváltó ok: a Láthatáron Csoport (vezetője Feuer Yvette) kimaradt a támogatottak közül, és magánüzenetben kereste meg Nagy Ervint — a minisztérium ezt hibaként elismerte.",
+   "verification_notes": "FRISSÍTVE 2026-12-08 06:01-es futás: a 444.hu 2026-12-02-i cikke szerint Nagy Ervin nem jelent meg az Országgyűlés kulturális bizottságának ülésén, ahol a 3 milliárd forintos támogatási botrány ügyében meghallgatták volna. Ez eljárási fejlemény, az alleged_amount_huf (3 Mrd Ft) és a confirmed_recovered_huf (0) nem változott; a status (reported) is marad, mert sem lemondás, sem hatósági eljárás nem történt.\n\nFRISSÍTVE 2026-12-05 05:55-ös futás: Bóka János, a Fidesz frakcióvezetője 2026-12-04-én (péntek) Facebook-videóban bejelentett feljelentést tett Nagy Ervin ellen a közel 3 milliárd forintos támogatáselosztási ügyben, azt vizsgálva, hogy az államtitkár és minisztériuma betartotta-e a pályáztatási/döntéshozatali szabályokat; a cikk nem nevezi meg, melyik hatósághoz fordult. Ez az eddigi (magánszemély, Tényi István) feljelentés mellett egy második, politikai szereplőtől (ellenzéki, Fidesz) érkező feljelentés. Az alleged_amount_huf (3 Mrd Ft) és a confirmed_recovered_huf (0) nem változott; a status (reported) is marad.\n\nFRISSÍTVE 2026-12-02 05:56-os futás: Magyar Péter miniszterelnök 2026. november 30-án az Országgyűlésben bejelentette, hogy NEM fogadja el Nagy Ervin kultúráért felelős államtitkár november 30-i lemondási felajánlását, az államtitkár a helyén marad. December 1-jén a miniszterelnök a parlamentben ismét megvédte Nagy Ervint, elmondása szerint az államtitkár vállalta a politikai felelősséget a hibáért, és megerősítette, hogy a vitatott, kb. 3 milliárd forintos keretből egyetlen forintot sem fizettek ki. Az alleged_amount_huf (3 Mrd Ft) és a confirmed_recovered_huf (0) nem változott, a status (reported) sem, mert ez politikai döntés (a lemondás visszautasítása), nem hatósági/vizsgálati fejlemény. (Korábbi megjegyzések megőrizve, l. előző verzió.)\n\nFRISSÍTVE 2026-11-30 11:56-os futás: a minisztérium (Tarr Zoltán) 2026-11-30-án leállította a vitatott, kb. 3 milliárd forintos támogatási eljárást, és közölte, hogy a döntések alapján EGYETLEN FORINTOT SEM FIZETTEK KI eddig (tehát tényleges közpénz-kiáramlás nem történt); 2027-ben új, átlátható, nyilvános elbírálású pályázatot ígérnek. Nagy Ervin államtitkár elismerte a hibát és felajánlotta lemondását. Legalább öt független sajtóforrás (Economx, Index, Fidelio, Portfolio, Origo, Piac és Profit, Újpesti Hírmondó) egyezően számol be 2026-11-30-i dátummal. Nem szerepel a kormany.hu/atlathato/feljelentes hivatalos listáján, mivel ez magánszemély feljelentésére induló ügy, és a minisztérium saját, belső döntése a leállításról, nem kormányzati gyűjtőlistás tétel. (Korábbi megjegyzés megőrizve:) ÚJ TÉTEL (2026-11-28-as futás, hirkereso.hu-n keresztül azonosítva). A feljelentést a cikkek szerint Tényi István (magánszemély) tette, állítólag 2026-11-27-én (péntek), hűtlen kezelés gyanújával; a fogadó hatóság neve a cikkekből nem derül ki pontosan. Az Economx (2026-11-28) szerint ezen túl a Fidesz-KDNP kulturális bizottsági elnöke, Szentkirályi Alexandra is feljelentést fontolt (hivatali visszaélés/hűtlen kezelés gyanúja, esetleg tiltott pártfinanszírozás), de az ő részéről a cikk megjelenéséig nem igazolt, hogy ténylegesen megtette-e — ezért ezt NEM vettem fel külön feljelentésként, csak a leírásban jelzem. A kiváltó ok: a Láthatáron Csoport (vezetője Feuer Yvette) kimaradt a támogatottak közül, és magánüzenetben kereste meg Nagy Ervint — a minisztérium ezt hibaként elismerte.",
    "id": "reported-nagy-ervin-kulturalis-tamogatas-2026-11",
    "first_seen_at": "2026-11-28T16:03:34+00:00",
-   "updated_at": "2026-12-05T11:01:34+00:00"
+   "updated_at": "2026-12-08T05:04:57+00:00"
   },
   {
    "additional_sources": [
@@ -4851,7 +4952,7 @@
    "url": "https://magyarnemzet.hu/gazdasag/2026/09/allamadossag-novekedes"
   },
   "allamadossag_huf": 65716000000000,
-  "collected_at": "2026-12-06T05:55:00+01:00",
+  "collected_at": "2026-12-08T06:01:00+01:00",
   "elozo": {
    "allamadossag": {
     "period": null,
@@ -4875,8 +4976,8 @@
     "key": "gdp_novekedes_eves",
     "label_en": "GDP growth (year-on-year)",
     "label_hu": "GDP-növekedés (éves)",
-    "note_en": "KSH's second estimate, published 1 December 2026, confirmed 1.5% year-on-year growth for Q3.",
-    "note_hu": "A KSH 2026. december 1-jén közzétett második becslése megerősítette a harmadik negyedéves 1,5%-os éves (nyers) GDP-növekedést (szezonálisan igazítva 1,4%); negyedéves összevetésben 0,4%-kal nőtt a gazdaság.",
+    "note_en": "KSH's second estimate, published 1 December 2026, confirmed 1.5% year-on-year growth for Q3. Unchanged this run.",
+    "note_hu": "A KSH 2026. december 1-jén közzétett második becslése megerősítette a harmadik negyedéves 1,5%-os éves (nyers) GDP-növekedést (szezonálisan igazítva 1,4%); negyedéves összevetésben 0,4%-kal nőtt a gazdaság. E futásban nem jelent meg újabb publikáció, az adat változatlan.",
     "period": "2026 Q3",
     "prev_period": "2026 Q2",
     "prev_value": 1.7,
@@ -4892,8 +4993,8 @@
     "key": "munkanelkulisegi_rata",
     "label_en": "Unemployment rate",
     "label_hu": "Munkanélküliégi ráta",
-    "note_en": "KSH reported 4.4% unemployment for October 2026; November figure not yet published.",
-    "note_hu": "A KSH 2026 októberére 4,4 százalékos munkanélküliégi rátát közölt; a novemberi adat e futás idején sem jelent meg.",
+    "note_en": "KSH reported 4.4% unemployment for October 2026; November figure still not published.",
+    "note_hu": "A KSH 2026 októberére 4,4 százalékos munkanélküliégi rátát közölt; a novemberi adat e futás idején sem jelent meg (a KSH jellemzően kb. 5 hetes csúszással publikál).",
     "period": "2026-10",
     "prev_period": "2026-09",
     "prev_value": 4.6,
@@ -4939,8 +5040,8 @@
     "key": "jegybanki_alapkamat",
     "label_en": "Central bank base rate",
     "label_hu": "Jegybanki alapkamat",
-    "note_en": "Monetary Council kept base rate at 5.50% on 17 Nov 2026; next meeting 15 Dec 2026.",
-    "note_hu": "A Monetáris Tanács legutóbb 2026. november 17-i ülésén 5,50 százalékon tartotta a jegybanki alapkamatot; a következő kamatdöntő ülés 2026. december 15-én lesz.",
+    "note_en": "Monetary Council kept base rate at 5.50% on 17 Nov 2026; next meeting 15 Dec 2026, not yet held.",
+    "note_hu": "A Monetáris Tanács legutóbb 2026. november 17-i ülésén 5,50 százalékon tartotta a jegybanki alapkamatot; a következő kamatdöntő ülés 2026. december 15-én lesz, e futás idején még nem történt meg.",
     "period": "2026-11-17",
     "prev_period": "2026-10-20",
     "prev_value": 5.5,
@@ -4956,25 +5057,24 @@
     "key": "eur_huf",
     "label_en": "Official EUR/HUF rate (MNB)",
     "label_hu": "Euró hivatalos árfolyama (MNB)",
-    "note_en": "Official MNB USD/HUF rate on 3 December 2026 was 340.82. No reliably identifiable newer official fixing found in this run.",
-    "note_hu": "A dollár hivatalos MNB-árfolyama 2026. december 3-án 340,82 Ft/USD volt. E futásban sem volt megbízhatóan azonosítható újabb (december 4–6-i) hivatalos fixing.",
-    "period": "2026-12-03",
-    "prev_period": "2026-12-02",
-    "prev_value": 368.82,
+    "note_en": "As of the 2026-12-08 check, the MNB page still showed 7 December as the latest rate; the official MNB USD/HUF rate on that day was 340.06.",
+    "note_hu": "A 2026-12-08-i ellenőrzéskor az MNB oldala még a december 7-i (hétfői) árfolyamot mutatta legfrissebbként; a dollár hivatalos MNB-árfolyama ugyanekkor 340,06 Ft/USD volt.",
+    "period": "2026-12-07",
+    "prev_period": "2026-12-03",
+    "prev_value": 369.21,
     "source": {
      "name": "MNB hivatalos árfolyamok",
-     "publish_date": "2026-12-03",
+     "publish_date": "2026-12-08",
      "url": "https://www.mnb.hu/arfolyamok"
     },
     "unit": "Ft/EUR",
-    "value": 369.21
+    "value": 368.97
    },
    {
     "key": "brutto_atlagkereset",
     "label_en": "Average gross wage",
     "label_hu": "Bruttó átlagkereset",
-    "note_en": "Full-time gross average earnings were HUF 737,400 in September 2026, up 7.3% year-on-year.",
-    "note_hu": "A teljes munkaidőben alkalmazásban állók bruttó átlagkeresete 2026 szeptemberében 737 400 forint volt, 7,3%-kal magasabb egy évvel korábbinál; augusztushoz képest nominálisan csökkent.",
+    "note_hu": "A teljes munkaidőben alkalmazásban állók bruttó átlagkeresete 2026 szeptemberében 737 400 forint volt; az októberi adat e futás idején még nem jelent meg.",
     "period": "2026-09",
     "prev_period": "2026-08",
     "prev_value": 740600,
@@ -4990,8 +5090,6 @@
     "key": "netto_atlagkereset",
     "label_en": "Average net wage",
     "label_hu": "Nettó átlagkereset",
-    "note_en": "Average net wage was HUF 517,700 in September 2026, up 9.0% year-on-year.",
-    "note_hu": "A nettó átlagkereset 2026 szeptemberében 517 700 forint volt, 9,0%-kal magasabb egy évvel korábbinál; a gyorsabb nettó növekedést a bővített családi kedvezmények magyarázzák.",
     "period": "2026-09",
     "prev_period": "2026-08",
     "prev_value": 519900,
@@ -5038,7 +5136,7 @@
     "key": "allamadossag_gdp_arany",
     "label_en": "Government debt to GDP",
     "label_hu": "Államadósság a GDP arányában",
-    "note_hu": "A 2026 Q3-i MNB pénzügyi számla adat e futás idején sem jelent meg megbízhatóan azonosítható formában.",
+    "note_hu": "A 2026 Q3-i adat e futás idején sem jelent meg megbízhatóan azonosítható formában.",
     "period": "2026-06-30",
     "prev_period": "2026-03-31",
     "prev_value": 77.9,
@@ -5067,51 +5165,67 @@
    "publish_date": "2026-09-22",
    "url": "https://www.portfolio.hu/gazdasag/20260922/itt-az-mnb-uj-elorejelzese-hiaba-a-nemzetkozi-kockazatok-mersekelt-marad-az-idei-inflacio-864484"
   },
-  "id": "2026-12-06T05-55"
+  "id": "2026-12-08T06-01"
  },
  "last_run": {
   "errors": [
-   "A kormany.hu/atlathato/feljelentes hivatalos oldal tartalma (68 ügy, 4069 Mrd Ft, 74,0 Mrd Ft visszafizetve/megtakarítva) ebben a futásban változatlan volt a 2026-12-02-i állapothoz képest — nem volt szükség frissítésre a reported-osszesito-2026-09 vagy egyéb tételeken.",
-   "Az Átlátszó/hirkereso.hu 2026-12-04-i 'Farkas Flórián roma felzárkóztatási program újraindul' című cikkét nem sikerült közvetlenül elérni (404); a cím és a kontextus alapján ez ugyanazon 2026-12-03-i legfőbb ügyészségi bejelentés (Híd a munka világába / ORÖ) második sajtóforrásból való feldolgozása, amely már rögzítve van a reported-hid-a-munka-vilagaba-oro-2026-12 tételben — pontos, ellenőrizhető URL hiányában nem került be külön additional_source-ként.",
-   "A Telex 2026-12-02-i, Petőfi Kulturális Ügynökség / Városi Civil Alap (Demeter Szilárd) cikke közpénzelosztási favoritizmust tár fel (6,9 Mrd Ft 5 év alatt, 278 szervezet, ebből 2,1 Mrd Ft hat kormányközeli alapítványnak), de nincs hozzá feljelentés vagy hatósági vizsgálat, ezért a felhasználói szabály szerint nem rögzíthető sem items-ként, sem reported_cases-ként ebben a futásban — figyelendő, hátha később feljelentés követi.",
-   "A hirkereso.hu listázásában szereplő 'Telex: 3 millió forintért helikopterezett az előző honvédelmi miniszter Szilvásváradon' című tételt nem sikerült önálló keresésekkel megtalálni/ellenőrizni (a Telex archívum keresése nem adott eredményt rá) — forrás-link és pontos tartalom hiányában nem került be az adattárba.",
-   "A KSH 2026 novemberi havi/éves inflációs gyorsjelentése e futás idején még nem jelent meg (a decemberi közzététel még nem történt meg); a 2026-10-06T05-55-ös macro_snapshot adatai továbbra is érvényesek, új snapshot ezért nem készült ebben a futásban.",
-   "Az MNB december eleji (12-03 – 12-07 közötti) hivatalos EUR/HUF fixingjét nem sikerült megbízhatóan azonosítani keresésből; a 2026-12-06-i snapshotban rögzített 2026-12-03-i érték (369,21 Ft/EUR) maradt érvényben."
+   "A kormany.hu/atlathato/feljelentes oldal 2026-12-02 óta változatlan (68 ügy, 4069 Mrd Ft) — nincs új/eltérő hivatalos adat ehhez a futáshoz.",
+   "Egy Portfolio.hu cikkre utaló találat ('Hamarosan további közel 1000 milliárd forintnyi EU-forrást szerezhet a Tisza-kormány', 2026-12-05) pontos tartalmát több kísérlettel sem sikerült elérni (a keresőmotor nem adta vissza a cikk URL-jét, a portfolio.hu uniós-források rovat közvetlen lekérése sem hozta fel) — érdemes következő futásban külön, pontosabb kereséssel visszatérni rá.",
+   "A KSH novemberi munkanélküliségi, bér- és a Pénzügyminisztérium novemberi költségvetési gyorsjelentése e futás idején még nem jelent meg (a szokásos publikációs csúszás miatt), ezért a macro_snapshots dokumentum ezekben a mutatókban változatlan, korábbi értéket vett át."
   ],
   "eu_lost_items_new": 0,
-  "finished_at": "2026-12-07T06:00:07+01:00",
+  "finished_at": "2026-12-08T06:10:00+01:00",
   "items_duplicate": 0,
-  "items_found_total": 0,
+  "items_found_total": 1,
   "items_needs_review": 0,
-  "items_new": 0,
-  "reported_cases_new": 0,
-  "reported_cases_updated": 0,
+  "items_new": 1,
+  "reported_cases_new": 1,
+  "reported_cases_updated": 2,
   "sources_checked": [
    "kormany.hu/atlathato/feljelentes",
-   "hirkereso.hu",
-   "mnvvh.hu/hirek",
-   "ugyeszseg.hu (Központi Nyomozó Főügyészség)",
-   "K-Monitor (WebSearch)",
-   "Telex",
+   "telex.hu",
    "444.hu",
-   "HVG",
-   "Index",
-   "Portfolio.hu",
-   "Economx",
-   "Világgazdaság",
-   "Privátbankár.hu",
-   "Infostart.hu",
-   "mfor.hu",
-   "Magyar Hírlap",
-   "Népszava",
-   "Origo",
-   "Átlátszó",
-   "Válasz Online"
+   "hvg.hu",
+   "index.hu",
+   "portfolio.hu",
+   "economx.hu",
+   "infostart.hu",
+   "estihirlap.hu",
+   "mnvvh.hu",
+   "ugyeszseg.hu/kozponti-nyomozo-fougyeszseg",
+   "k-monitor.hu (WebSearch-csel)",
+   "hirkereso.hu (WebSearch-csel, közvetlen site: szűrés nem működött)",
+   "mnb.hu/arfolyamok",
+   "KSH-hivatkozások (Adózóna, Telex)"
   ],
-  "started_at": "2026-12-07T05:55:00+01:00",
-  "id": "2026-12-07T06-00"
+  "started_at": "2026-12-08T05:55:00+01:00",
+  "id": "2026-12-08T06-01"
  },
  "run_history": [
+  {
+   "finished_at": "2026-12-08T06:10:00+01:00",
+   "started_at": "2026-12-08T05:55:00+01:00",
+   "items_new": 1,
+   "reported_cases_new": 1,
+   "reported_cases_updated": 2,
+   "eu_lost_items_new": 0
+  },
+  {
+   "finished_at": "2026-12-07T18:30:00+01:00",
+   "started_at": "2026-12-07T16:55:00+01:00",
+   "items_new": 1,
+   "reported_cases_new": 0,
+   "reported_cases_updated": 1,
+   "eu_lost_items_new": 0
+  },
+  {
+   "finished_at": "2026-12-07T12:05:00+01:00",
+   "started_at": "2026-12-07T11:55:00+01:00",
+   "items_new": 0,
+   "reported_cases_new": 0,
+   "reported_cases_updated": 0,
+   "eu_lost_items_new": 0
+  },
   {
    "finished_at": "2026-12-07T06:00:07+01:00",
    "started_at": "2026-12-07T05:55:00+01:00",
@@ -5887,75 +6001,41 @@
    "reported_cases_new": 0,
    "reported_cases_updated": 2,
    "eu_lost_items_new": 0
-  },
-  {
-   "finished_at": "2026-11-04T17:02:30+01:00",
-   "started_at": "2026-11-04T16:59:00+01:00",
-   "items_new": 0,
-   "reported_cases_new": 1,
-   "reported_cases_updated": 0,
-   "eu_lost_items_new": 0
-  },
-  {
-   "finished_at": "2026-11-04T11:58:00+01:00",
-   "started_at": "2026-11-04T10:55:00+00:00",
-   "items_new": 0,
-   "reported_cases_new": 0,
-   "reported_cases_updated": 0,
-   "eu_lost_items_new": 0
-  },
-  {
-   "finished_at": "2026-11-04T06:35:00+01:00",
-   "started_at": "2026-11-04T05:56:00+01:00",
-   "items_new": 0,
-   "reported_cases_new": 0,
-   "reported_cases_updated": 2,
-   "eu_lost_items_new": 0
   }
  ],
  "run_summary": {
-  "run_id": "2026-12-07T05:01:05+00:00",
-  "new": 1,
-  "modified": 0,
-  "confirmed_only": 1,
-  "touched": 2,
+  "run_id": "2026-12-08T05:04:57+00:00",
+  "new": 3,
+  "modified": 1,
+  "confirmed_only": 2,
+  "touched": 6,
   "pending_review": 4,
   "by_section": {
    "items": {
-    "new": 0,
+    "new": 2,
     "modified": 0,
     "confirmed_only": 0
    },
    "reported_cases": {
     "new": 1,
-    "modified": 0,
-    "confirmed_only": 1
+    "modified": 1,
+    "confirmed_only": 2
    }
   },
   "new_ids": [
-   "r:reported-fudan-tudasert-alapitvany-kbm-2026-12"
+   "i:megtakaritas-vulcan-shield-allami-tamogatas-lemondas-2026-12",
+   "i:visszaszerzes-galyateto-kisfaludy-2026-12",
+   "r:reported-csurgo-sporthotel-kisfaludy-2026-12"
   ],
-  "modified_ids": [],
+  "modified_ids": [
+   "r:reported-kisfaludy-program-2026-10"
+  ],
   "confirmed_ids": [
-   "r:reported-csadi-misszio-orban-gaspar-2026-04"
+   "r:reported-magyar-posta-biztosito-kapitany-2026-11",
+   "r:reported-nagy-ervin-kulturalis-tamogatas-2026-11"
   ]
  },
  "run_summary_history": [
-  {
-   "run_id": "2026-10-28T16:05:21+00:00",
-   "by_section": {
-    "items": {
-     "new": 0,
-     "modified": 0,
-     "confirmed_only": 0
-    },
-    "reported_cases": {
-     "new": 0,
-     "modified": 0,
-     "confirmed_only": 1
-    }
-   }
-  },
   {
    "run_id": "2026-10-29T05:01:34+00:00",
    "by_section": {
@@ -7438,6 +7518,21 @@
      "new": 1,
      "modified": 0,
      "confirmed_only": 1
+    }
+   }
+  },
+  {
+   "run_id": "2026-12-08T05:04:57+00:00",
+   "by_section": {
+    "items": {
+     "new": 2,
+     "modified": 0,
+     "confirmed_only": 0
+    },
+    "reported_cases": {
+     "new": 1,
+     "modified": 1,
+     "confirmed_only": 2
     }
    }
   }
