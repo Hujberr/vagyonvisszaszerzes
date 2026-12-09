@@ -1,13 +1,13 @@
 {
  "schema_version": 1,
- "generated_at": "2026-12-08T05:04:57+00:00",
+ "generated_at": "2026-12-09T16:01:53+00:00",
  "summary": {
   "megtakaritas_verified_huf": 2996290700000,
   "visszaszerzes_verified_huf": 1638219300000,
   "eu_forras_verified_huf": 8253210000000,
   "eu_forras_lost_huf": 730000000000,
   "items_count": 46,
-  "reported_cases_count": 97
+  "reported_cases_count": 99
  },
  "items": [
   {
@@ -130,10 +130,10 @@
    "source_url": "https://telex.hu/kulfold/2026/05/29/magyar-peter-ursula-von-der-leyen-unios-penzek-targyalas-helyreallitasi-alap-kohezios-penzek",
    "status": "verified",
    "subject": "Befagyasztott EU-s (RRF + kohéziós) források feloldásáról szóló megállapodás",
-   "verification_notes": "FRISSÍTVE 2026-12-05 05:55-ös futás (Portfolio.hu, 2026-12-05): a cikk szerint a 16,4 milliárd eurós megállapodásból még kb. 2,2 milliárd euró (kb. 814 milliárd forint) blokkolt az egyetemi autonómiával (a kuratóriumi egyetemirányítás feloldásával) összefüggő feltétel miatt — az Európai Bizottságnak még vizsgálnia kell, hogy az új szabályok biztosítják-e az akadémiai szabadságot; ennek nincs bejelentett határideje. Emellett a cikk egy, a 16,4 Mrd EUR-os csomagtól FÜGGETLEN, kb. 500 millió eurós (kb. 185 Mrd Ft) blokkolt tételt is azonosít, amely a gyermekvédelmi törvényhez (az Európai Unió Bírósága 2026 áprilisi ítélete, illetve az októberi törvénymódosítás) kötődik; a kormány önértékelését hamarosan nyújtja be, ezt követően a Bizottságnak 3 hónapja van dönteni. Mivel ez egy ÖNÁLLÓ, a jelen kerettől független blokkolt tétel, és eddig semmilyen forrásból (sem megállapodás, sem kifizetés) nem érkezett belőle pénz, NEM hoztam létre hozzá külön eu_forras tételt — ha a jövőben feloldásra vagy kifizetésre kerül, azt kell majd új keretként vagy ehhez kapcsolódó tételként rögzíteni, a felhasználói döntés szerint. Az agreed_huf, agreed_original_huf (5986 Mrd Ft), a lost_huf (730 Mrd Ft) és a received_huf (0) nem változott.\\n\\nFRISSÍTVE 2026-11-26 (második, 11:xx-es futás): az Index 2026-11-17-i cikke, amely a Magyar Államkincstártól közérdekű adatigénylés útján kapott adatokra épül, megerősíti, hogy 2026. április 1. és szeptember 30. között összesen 162,2 milliárd forint érkezett uniós forrásként a kincstári számlákra — ebből 116,4 milliárd forint már május 29. (a Magyar Péter–von der Leyen megállapodás napja) ELŐTT megérkezett, a fennmaradó 45,8 milliárd forint pedig május 29. és szeptember 30. között. A cikk szerinti bontás (EMGA agrártámogatás 77,3 Mrd Ft, 2021–2027-es operatív programok 55 Mrd Ft, Duna Régió Program 16,6 Mrd Ft, magyar-szlovák és magyar-szerb határon átnyúló programok összesen 13,2 Mrd Ft) kizárólag a rendes, folyamatban lévő uniós programokból (agrár-, kohéziós operatív programok) származó, a 16,4 milliárd eurós feloldási megállapodástól FÜGGETLEN kifizetéseket tartalmazza — a cikk kifejezetten megerősíti, hogy a kincstári adatok nem igazolnak RRF/kohéziós feloldásból eredő tényleges beérkezést. Ez alátámasztja és tovább pontosítja a korábban (2026-11-20) már rögzített received_huf=0 állítást: a kormány 6000+ Mrd Ft-os (16,4 Mrd EUR) feloldási bejelentése és a tényleges, a kincstárba beérkezett összeg közötti különbség hivatalos (kincstári, FOI-adatigénylésen alapuló) forrásból is megerősítve. A received_huf mező ezért továbbra is 0 marad. (Korábbi megjegyzések megőrizve, l. előző verzió.) FRISSÍTVE 2026-11-20 17:00-ás futás: az Index 2026-11-20-i cikke szerint az Európai Bizottság ezen a napon részlegesen jóváhagyta Magyarország RRF-kifizetési kérelmét (kb. 10 milliárd euró/3650 Mrd Ft): a magyar helyreállítási tervben szereplő 127 mérföldkőből 126 teljesítettnek minősült, egyetlen (az adószabályok hatásosságáról szóló időközi értékelési jelentéshez kötött) mérföldkő esetében a Bizottság kiegészítő magyarázatot kért a kormánytól. Ez továbbra sem tényleges kifizetés: a cikk szerint a pénznek a Pénzügyi és Gazdasági Bizottság kb. négyhetes véleményezése és a magyar válasz után, 2026. december 31-ig kellene megérkeznie a Magyar Államkincstárba. A received_huf mező (0) ezért nem változott; egyetlen közvetlen sajtóforrásból (Index) ismert eddig, második független forrás vagy a tényleges kifizetés megerősítésére a következő futásokban érdemes figyelni. (Korábbi megjegyzések megőrizve, l. előző verzió.) FRISSÍTVE 2026-10-13 12:00-as futás: az EU Tanácsa (Általános Ügyek Tanácsa) 2026. október 13-i luxembourgi ülésén formálisan elfogadta a Bizottság szeptember 23-i javaslatán alapuló végrehajtási határozatot, amely lezárja a Magyarország elleni feltételességi eljárást és felszabadítja a 4,2 milliárd eurós kohéziós forráskeretet (a korábban október 15–16-ra várt szavazáshoz képest néhány nappal korábban megtörtént). Több független forrás (Index, Portfolio.hu, Euronews, Pénzcentrum, civishir.hu, szabolcsihir.hu) is megerősítette. A döntés jogi/eljárási jellegű: megszünteti a korábbi korlátozást és hozzáférhetővé teszi a forrást, DE a cikkek nem igazolják, hogy a pénz ténylegesen megérkezett volna Magyarországra — a received_huf mező ezért továbbra is 0 marad (l. fenti, 2026-10-02-i technikai megjegyzés a 338,7 Mrd Ft-os RePowerEU-előleg tisztázatlan állapotáról). A fennmaradó kb. 2,2 milliárd euró továbbra is blokkolt (jogállami/alapjogi feltételek miatt). Az agreed_huf, agreed_original_huf (5986 Mrd Ft) és a lost_huf (730 Mrd Ft) nem változott.",
+   "verification_notes": "FRISSÍTVE 2026-12-08 06:xx-es futás (Portfolio.hu, 2026-12-05 és 2026-12-06): a cikkek megerősítik a korábban (2026-12-05-i futásban) már rögzített, kb. 2,2 Mrd EUR (814 Mrd Ft, egyetemi autonómia/akadémiai szabadság) és kb. 500 M EUR (gyermekvédelmi törvény) blokkolt tételek pontos hátterét: az egyetemi autonómia feltételét a 2026 júniusi kuratóriumi törvénymódosítás (döntési jog visszaadása az egyetemi szenátusoknak) és az októberi Tanácsi döntés (feltételességi eljárás lezárása) nyomán a Bizottságnak a benyújtandó önértékelés alapján, annak beérkezésétől legfeljebb 3 hónapon belül kell elbírálnia; a gyermekvédelmi törvény feltételét az EU Bírósága 2026 áprilisi ítélete, majd az októberi törvénymódosítás (a homoszexualitás/nemváltás/nemi identitás megjelenítésének tilalma törölve a 6/A §-ból, a kiskorúaknak szóló pornográf tartalom tilalma megmaradt) nyomán kell újraértékelnie. A cikk emellett megerősíti, hogy a 2026. november 20-i részleges RRF-jóváhagyáshoz kapcsolódó, kb. 9,1 milliárd eurós (kb. 3367 Mrd Ft) kifizetésről az EU Tanácsának formális, decemberi döntése után várható végleges döntés, a kifizetés pedig december végéig megtörténhet — ez megegyezik a korábban (2026-11-20-i futásban) rögzített, 2026.12.31-i határidővel. Az agreed_huf (5986 Mrd Ft), a lost_huf (730 Mrd Ft) és a received_huf (0) nem változott, mivel a cikk szerint a kifizetés még nem történt meg, csak a döntési folyamat halad előre.",
    "id": "eu-forras-megallapodas-2026-05",
    "first_seen_at": "2026-09-28T15:02:40+00:00",
-   "updated_at": "2026-12-05T11:01:34+00:00"
+   "updated_at": "2026-12-09T16:01:53+00:00"
   },
   {
    "additional_sources": [
@@ -1161,8 +1161,8 @@
    "subject": "Vulcan Shield Global önálló békéscsabai gyárának állami támogatása — a cég lemondott róla",
    "verification_notes": "ÚJ TÉTEL (2026-12-07 16:55-ös futás, hirkereso.hu gazdaság-rovatán keresztül azonosítva). Legalább öt független sajtóforrás (Telex/G7, Beol.hu, Webradio.hu, Autopro.hu, Forbes.hu/Hírnavigátor) egyezően, az MTI-nek adott céges nyilatkozatra hivatkozva számol be arról, hogy a Vulcan Shield Global nem veszi igénybe a korábban ígért 49 milliárd forintos állami támogatást, mert egyelőre nem épít önálló gyárat Békéscsabán. A támogatási szerződést a cikkek szerint sosem írták alá, ezért az összeg ténylegesen meg nem valósult kiadásnak (megtakarításnak) számít. Kapcsolódik, de ELKÜLÖNÜL a 2026-12-04-i Index-cikktől, amely szerint a kormány/GEM tárca átfogóan felülvizsgálja a Békés megyének korábban ígért nagyberuházási támogatásokat — az jelenleg egy szélesebb, folyamatban lévő felülvizsgálat, nem egyedi, lezárt tétel, ezért abból önálló items-tételt egyelőre nem vettünk fel.",
    "id": "megtakaritas-vulcan-shield-allami-tamogatas-lemondas-2026-12",
-   "updated_at": "2026-12-08T05:04:57+00:00",
-   "first_seen_at": "2026-12-08T05:04:57+00:00"
+   "first_seen_at": "2026-12-08T05:04:57+00:00",
+   "updated_at": "2026-12-08T05:04:57+00:00"
   },
   {
    "additional_sources": [
@@ -1405,8 +1405,8 @@
    "subject": "Galyatetői szállodafejlesztés — Kisfaludy-program támogatásának visszafizetése",
    "verification_notes": "ÚJ TÉTEL (2026-12-08 06:01-es futás). A Gazdasági és Energetikai Minisztérium a Kisfaludy-program átvilágítása (l. reported_cases/reported-kisfaludy-program-2026-10, 475,3 Mrd Ft) során azonosította ezt a konkrét ügyet; a támogatási szerződést közös megegyezéssel megszüntették, a kedvezményezett visszafizette a 3,9 milliárd forintot és a kamatot. Legalább két független sajtóforrás (Telex, Esti Hírlap) egyezően számol be 2026-12-06/07-i dátummal. A projekt hátterében a HVG és az Átlátszó szerint Tiborcz István és Orbán Ráhel érdekeltsége (az Equilor Alapkezelő Zrt. által kezelt Central European Opportunity II alap) áll. A kapcsolódó reported-kisfaludy-program-2026-10 tétel confirmed_recovered_huf és recovered_item_id mezője ennek megfelelően frissítve.",
    "id": "visszaszerzes-galyateto-kisfaludy-2026-12",
-   "updated_at": "2026-12-08T05:04:57+00:00",
-   "first_seen_at": "2026-12-08T05:04:57+00:00"
+   "first_seen_at": "2026-12-08T05:04:57+00:00",
+   "updated_at": "2026-12-08T05:04:57+00:00"
   },
   {
    "additional_sources": [],
@@ -2178,8 +2178,8 @@
    "subject": "Csurgói sport- és turisztikai komplexum (Kisfaludy-program) — befejezetlen beruházás",
    "verification_notes": "ÚJ TÉTEL (2026-12-08 06:01-es futás, a Kisfaludy-program átvilágításának része). Egyetlen közvetlen sajtóforrásból (Telex, 2026-12-02) ismert eddig; második, független forrásra vár. Kapcsolódik a reported-kisfaludy-program-2026-10 gyűjtőügyhöz (475,3 Mrd Ft) és az items/visszaszerzes-galyateto-kisfaludy-2026-12 tételhez (ugyanazon program átvilágításának másik, már lezárt esete) — nem adandó hozzá azok összegéhez, külön, azonosítható egyedi ügy. Nem szerepel a kormany.hu/atlathato/feljelentes hivatalos listáján (2026-12-08-i ellenőrzés szerint, a lista 2026-12-02 óta változatlan, 68 ügy/4069 Mrd Ft).",
    "id": "reported-csurgo-sporthotel-kisfaludy-2026-12",
-   "updated_at": "2026-12-08T05:04:57+00:00",
-   "first_seen_at": "2026-12-08T05:04:57+00:00"
+   "first_seen_at": "2026-12-08T05:04:57+00:00",
+   "updated_at": "2026-12-08T05:04:57+00:00"
   },
   {
    "additional_sources": [
@@ -2192,6 +2192,11 @@
      "name": "24.hu",
      "published_date": "2026-12-02",
      "url": "https://24.hu/belfold/2026/12/02/dunaujvarosi-egyetem-fenntarto-nav-egyetemfelujitas/"
+    },
+    {
+     "name": "Telex (MTI nyomán)",
+     "published_date": "2026-12-07",
+     "url": "https://telex.hu/gazdasag/2026/12/07/koltsegvetesi-csalas-gyanuja-miatt-nyomoz-a-nav-a-dunaujvarosi-egyetem-alapitvanyanal"
     }
    ],
    "alleged_amount_huf": 4700000000,
@@ -2208,10 +2213,10 @@
    },
    "status": "under_investigation",
    "subject": "Dunaújvárosi Egyetem főépületének felújítása — NAV-vizsgálat",
-   "verification_notes": "ÚJ TÉTEL (2026-12-02-es, harmadik napi futás, hirkereso.hu lapszemléjén keresztül azonosítva). Két független sajtóforrás (Telex, Kontroll.hu) és egy harmadik (24.hu) egyezően számol be a 2026-12-01-i NAV-lefoglalásról. Az összeg forrásonként eltér: a fenntartó alapítvány korábbi, hivatalos beszámolója szerint nettó 4,7 Mrd Ft volt a beruházás (285 M Ft-os szerződésmódosítással), míg a Kontroll.hu cikke (és URL-je) 6,6 Mrd Ft-ot említ az új vezetés átvilágítása alapján — ez utóbbi lehet a teljes, felülvizsgált projektérték. Az alleged_amount_huf ezért a dokumentáltabb, 4,7 Mrd Ft-os nettó beruházási összeget tükrözi, a magasabb becslés az alleged_amount_text-ben szerepel. Barna Zsolt (korábban Magyar Bankholding, később MBH Bank vezetője) a tender idején az alapítvány kuratóriumának tagja volt; az MBH Bank állítása szerint összeférhetetlenség miatt nem vett részt a hitelről szóló döntésben. Nem szerepel a kormany.hu/atlathato/feljelentes hivatalos listáján (2026-12-02-i ellenőrzés szerint). Tényleges, az államhoz/alapítványhoz visszakerült vagyon nincs; a nyomozás kezdeti szakaszban van.",
+   "verification_notes": "FRISSÍTVE 2026-12-08 06:xx-es futás: a Telex 2026-12-07-i, MTI-re hivatkozó cikke szerint Hankó Balázs akkori miniszter a felújítás 2025.01.14-i átadásakor a teljes (külső-belső) felújítás költségét 5,7 milliárd forintra tette — ez egy harmadik, hivatalos miniszteri nyilatkozatból származó összeg, amely sem a korábban rögzített nettó 4,7 Mrd Ft-os (alapítványi beszámoló szerinti), sem a 6,6 Mrd Ft-os (új vezetés átvilágítása szerinti) összeggel nem egyezik pontosan; mivel egyik szám sem hivatalos (kormányzati/ÁSZ) forrásból, csak nyilatkozatokból/beszámolókból származik, az alleged_amount_huf (4,7 Mrd Ft, a legjobban dokumentált) változatlan marad, a három eltérő összeg mindegyike rögzítve az alleged_amount_text-ben. A cikk szerint a NAV-akció 2026. december 1-jén (kedden) történt, iratokat, könyvelést és a korábbi kuratóriumi/felügyelőbizottsági tagokkal folytatott levelezést foglaltak le. Az alapítvány új vezérigazgatója (2026. szeptember 1. óta), Bomba Gábor szekszárdi önkormányzati képviselő elmondta, hogy a felújítás költsége nem áll arányban az elvégzett munkával, és hogy a korábbi vezetés kb. 3 milliárd forintos bankhitel-tartozást és az egyetemi épületekre bejegyzett jelzálogot hagyott az alapítványon; saját elmondása szerint eddig mintegy 800 millió forint hiteltörlesztő kamatot fizetett ki saját forrásból, a tőkerész továbbra is fennáll, és állami segítséget remél a tartozás rendezéséhez. Ez utóbbi (a 3 Mrd Ft-os hitel és a 800 M Ft kamat) egy ÚJ, korábban nem rögzített tényező, amely önmagában nem minősül feljelentésben szereplő vagyoni hátránynak, csak az alapítvány jelenlegi pénzügyi helyzetét jellemzi — nem került be az alleged_amount_huf-ba. (Korábbi megjegyzés megőrizve:) ÚJ TÉTEL (2026-12-02-es, harmadik napi futás, hirkereso.hu lapszemléjén keresztül azonosítva). Két független sajtóforrás (Telex, Kontroll.hu) és egy harmadik (24.hu) egyezően számol be a 2026-12-01-i NAV-lefoglalásról.",
    "id": "reported-dunaujvarosi-egyetem-zaev-felujitas-2026-12",
    "first_seen_at": "2026-12-03T11:01:59+00:00",
-   "updated_at": "2026-12-03T11:01:59+00:00"
+   "updated_at": "2026-12-09T16:01:53+00:00"
   },
   {
    "additional_sources": [
@@ -2370,6 +2375,11 @@
      "name": "Szegedi Nap",
      "published_date": "2026-12-03",
      "url": "https://szegedinap.hu/orszag/2026/12/03/ujraindul-a-nyomozas-az-elios-ugyben-magyar-peter-is-reagalt/"
+    },
+    {
+     "name": "Portfolio.hu",
+     "published_date": "2026-12-03",
+     "url": "https://www.portfolio.hu/unios-forrasok/20261203/megszolalt-tiborcz-istvan-a-vadhatosag-most-inditott-eljarasa-utan-881040"
     }
    ],
    "alleged_amount_huf": 13000000000,
@@ -2386,10 +2396,10 @@
    },
    "status": "under_investigation",
    "subject": "Elios Innovatív Zrt. közvilágítás-korszerűsítési közbeszerzései — a nyomozás újraindítása",
-   "verification_notes": "ÚJ TÉTEL (2026-12-03-as futás, hirkereso.hu lapszemléjén keresztül azonosítva). A Legfőbb Ügyészség (Fejes Péter legfőbb ügyész és helyettese, Costopulos Orestis) rendkívüli sajtótájékoztatón jelentette be, hogy két korábban megszüntetett ügyben (Elios és a Híd a munka világába program, l. reported-hid-a-munka-vilagaba-oro-2026-12) folytatják a nyomozást. A cég (az 2014-ben kilépett tulajdonos Tiborcz István, Orbán Viktor akkori miniszterelnök veje) ügye a magyar korrupciós ügyek egyik legismertebbike; a 2018-as megszüntetést korábban az OLAF 2022-ben nyilvánosságra hozott jelentése is bírálta. Legalább három sajtóforrás (Index, Okoshír.hu, Szegedi Nap/Debreceni Nap-hálózat) egyezően számol be 2026-12-03-i dátummal, az MTI hírére hivatkozva. A 13 milliárd forintos összeg a KEOP (2007-2013-as Környezet és Energia Operatív Program) keretéből lemondott, helyette a költségvetésből fedezett finanszírozást jelenti, nem közvetlen állami kárösszeg; tényleges, az államhoz visszakerült vagyon nincs. Nem szerepel a kormany.hu/atlathato/feljelentes hivatalos listáján (2026-12-03-i ellenőrzés szerint, a lista 2026-11-26 óta változatlan, 68 ügy/4069 Mrd Ft), mivel ez ügyészségi, nem kormányzati/minisztériumi eljárás.",
+   "verification_notes": "FRISSÍTVE 2026-12-08 06:xx-es futás: a Portfolio.hu 2026-12-03-i cikke szerint a nyomozás újraindítását a Legfőbb Ügyészség helyettes vezetője, Costopulos Orestis jelentette be, azzal az indoklással, hogy a 2018-as megszüntetéskor a körülményeket nem vizsgálták meg kellőképpen. A cikk pontosítja, hogy az OLAF 43,7 millió euró (a cikk szerint az akkori árfolyamon több mint 13 milliárd forint) uniós támogatás visszavonását javasolta a feltárt szabálytalanságok miatt — ez megegyezik a már rögzített 13 Mrd Ft-os alleged_amount_huf-fal. Tiborcz István titkársága közleményben reagált: állításuk szerint az Elios-ügyet korábban már kétszer kivizsgálták, mindkét eljárás bűncselekmény megállapítása nélkül zárult; elfogadják az újraindított vizsgálatot és bíznak a tények teljes körű tisztázásában; a projektek műszaki minőségét hangsúlyozzák, és azt állítják, hogy az önkormányzatok nem éltek a szerződéses garanciákkal minőségi panaszok esetén — a közbeszerzési és elszámolási kérdésekre (amelyeket az OLAF felvetett) nem reagáltak. Az alleged_amount_huf (13 Mrd Ft) és a confirmed_recovered_huf (0) nem változott.",
    "id": "reported-elios-tiborcz-nyomozas-ujrainditas-2026-12",
    "first_seen_at": "2026-12-03T11:01:59+00:00",
-   "updated_at": "2026-12-03T11:01:59+00:00"
+   "updated_at": "2026-12-09T16:01:53+00:00"
   },
   {
    "additional_sources": [
@@ -2615,6 +2625,11 @@
      "name": "Kontroll.hu",
      "published_date": "2026-12-04",
      "url": "https://kontroll.hu/cikk/belfold/2026/12/04/szazmilliokat-koeltoett-el-a-fudan-alapitvany-hutlen-kezeles-es-tiltott-partfinanszirozas-gyanuja-is-felmeruelt"
+    },
+    {
+     "name": "444.hu",
+     "published_date": "2026-12-04",
+     "url": "https://444.hu/2026/12/04/fudan-egyetem-partfinanszirozas-gyanu-feljelentes-beadvany-nni-allami-szamvevoszek"
     }
    ],
    "alleged_amount_huf": null,
@@ -2631,10 +2646,10 @@
    },
    "status": "reported",
    "subject": "Fudan Hungary Egyetemért Alapítvány (később Tudás-Tér Alapítvány) — gyanús kifizetések és pártfinanszírozási gyanú",
-   "verification_notes": "ÚJ TÉTEL (2026-12-05 16:59-es futás, hirkereso.hu lapszemléjén keresztül azonosítva, eredeti forrás a Forbes.hu volt, amely 403-mal nem volt közvetlenül lekérhető, ezért a HVG önálló cikke és négy további független sajtóforrás — ATV, Magyar Hírlap, Globalhír.hu, Kontroll.hu — alapján rögzítve). A korábbi (2021-2024-es) Fudan Egyetem/Alapítvány körüli ügyektől (Vadai Ágnes feljelentései, NNI-nyomozás) ELKÜLÖNÜLŐ, új, a Vitézy Dávid vezette Közlekedési és Beruházási Minisztérium 2026-os átvilágítása alapján tett feljelentés és ÁSZ-bejelentés; a korábbi NNI-nyomozás pontos kimenete a minisztérium szerint sem ismert. Nincs egységes, összesített kárösszeg a cikkekben, csak egyedi tételek, ezért alleged_amount_huf null. Nem szerepel a kormany.hu/atlathato/feljelentes hivatalos listáján (2026-12-05-i ellenőrzés szerint, a lista 2026-12-02 óta változatlan, 68 ügy/4069 Mrd Ft).",
+   "verification_notes": "FRISSÍTVE 2026-12-09 05:55-ös futás: a 444.hu 2026-12-04-i, önálló cikke (eredetileg nem volt a korábbi futás forrásai között) megerősíti és részletezi az ügyet: a feljelentésben és az ÁSZ-beadványban Palkovics László és Csák János (mindketten korábbi miniszterek, egymást követően az alapítvány kuratóriumának elnökei) és Varga-Bajusz Veronika (korábbi államtitkár, jelenleg előzetes letartóztatásban az NKA-ügyben) szerepelnek döntéshozóként. A tiltott pártfinanszírozás gyanúját a cikk szerint négy, szokatlan időzítésű munkaszerződés és tizenhét, jellemzően informatikai eszköz (köztük a korábban már jelzett, választási kampány idején vásárolt eszközök) beszerzése veti fel; a hűtlen kezelési feljelentés nyolc, ügyvédi, építészeti, tanácsadói és informatikai szolgáltatásra kötött szerződést is érint. Összesített, pontos kárösszeget ez a forrás sem közöl. Az alleged_amount_huf (null) és a status (reported) nem változott.",
    "id": "reported-fudan-tudasert-alapitvany-kbm-2026-12",
    "first_seen_at": "2026-12-07T05:01:05+00:00",
-   "updated_at": "2026-12-07T05:01:05+00:00"
+   "updated_at": "2026-12-09T16:01:53+00:00"
   },
   {
    "additional_sources": [
@@ -2916,6 +2931,13 @@
    "updated_at": "2026-12-03T11:01:59+00:00"
   },
   {
+   "additional_sources": [
+    {
+     "name": "Telex (Népszabadság dokumentumai alapján)",
+     "published_date": "2026-12-08",
+     "url": "https://telex.hu/gazdasag/2026/12/08/stofa-gyorgy-mnb-ugy-mnb-munka-butor-postapalota"
+    }
+   ],
    "alleged_amount_huf": 1392000000,
    "alleged_amount_text": "661 millió forint (Gyulai Fafém Bútor Zrt., Stofa György érdekeltsége) és 731 millió forint (IMG Office Kft., Szentgyörgyi Gábor érdekeltsége), összesen 1,392 milliárd forint",
    "confirmed_recovered_huf": 0,
@@ -2930,10 +2952,10 @@
    },
    "status": "reported",
    "subject": "Honvédelmi Minisztérium bútorbeszerzése — szerződés nemzetközi elfogatóparancs alatt álló üzletember cégével",
-   "verification_notes": "ÚJ TÉTEL (2026-11-19 12:00-ás futás). Egyetlen közvetlen sajtóforrásból (Index, 24.hu nyomán) ismert eddig; második, független forrásra vár. Nem feljelentés vagy hivatalos vizsgálat eredménye, hanem sajtó által feltárt, közbeszerzési eljárásban felmerült összeférhetetlenségi/kockázati kérdés: a minisztérium a szerződést a Közbeszerzési és Ellátási Főigazgatóság (KEF) 50 milliárd forintos nettó keretösszegű bútor-keretmegállapodása alapján, előre kiválasztott keretmegállapodásos nyertesek közötti újbóli versenyeztetéssel kötötte, az elfogatóparancs kiadása után. A KEF a cikk szerint nem adott magyarázatot, a minisztérium a megkeresésre nem válaszolt a cikk megjelenéséig. Formális feljelentésről vagy vizsgálat elrendeléséről nincs tudomás, a status ezért 'reported'. Kapcsolódik, de ELKÜLÖNÜL a reported-mnb-matolcsy-alapitvanyok-2026-09 tételtől (ugyanaz a Stofa György, aki a Matolcsy-kör MNB-alapítványi ügyében áll nemzetközi elfogatóparancs alatt, de ez egy önálló, a Honvédelmi Minisztériumot érintő beszerzési ügy).",
+   "verification_notes": "FRISSÍTVE 2026-12-08 06:xx-es futás: a Telex 2026-12-08-i, a Népszabadság által a KEF-től megszerzett dokumentumokra épülő cikke szerint a Stofa György-féle Gyulai Fafém Bútor Zrt. egy 2025-ben kiírt, 50 milliárd forintos nettó keretösszegű központosított közbeszerzési (KEF) eljárásban egy 4,38 milliárd forintos korábbi projektet — a volt Postapalota (ma MNB felügyeleti központja) bebútorozását — jelölte meg referenciaként alkalmassága igazolására, a KEF 2026.07.10-i kérésére. A Honvédelmi Minisztérium (Védelemgazdasági Hivatal) a cikk szerint azért kötött szerződést (2026.10.26, 661 millió Ft, l. meglévő tétel) a Fafém–Iroda 2000 Kft. konzorciummal, mert ők adták a legkedvezőbb ajánlatot, és a KEF nem zárta ki a céget a beszerzésből; a tárca szerint ajánlatkérőként nem térhetett el a közbeszerzési szabályoktól. Ez a Postapalota-referencia egy ÚJ, kontextuális részlet (a cég MNB-hez kötődő korábbi munkájának felhasználása egy állami referencia-igazoláshoz), amely nem jelent új, önálló vagyoni kárt vagy összeget a 108 M Ft-os, illetve a korábban rögzített 661 M Ft-os HM-szerződésen felül, ezért az alleged_amount_huf nem változott.",
    "id": "reported-hm-butor-stofa-szentgyorgyi-2026-11",
    "first_seen_at": "2026-11-19T11:03:30+00:00",
-   "updated_at": "2026-11-19T11:03:30+00:00"
+   "updated_at": "2026-12-09T16:01:53+00:00"
   },
   {
    "additional_sources": [
@@ -3025,6 +3047,26 @@
    "id": "reported-hm-tanacsadoi-szerzodes-2026-09",
    "first_seen_at": "2026-09-28T15:02:40+00:00",
    "updated_at": "2026-11-09T05:02:58+00:00"
+  },
+  {
+   "alleged_amount_huf": 4000000000,
+   "alleged_amount_text": "mintegy 4 milliárd forint (ebből 2,26 milliárd forint fővállalkozói munka — építés, átalakítás, berendezés, eszközök —, a többi egyéb kiadás: gépjárművek, autóbusz, üzemanyag, informatikai rendszerek)",
+   "confirmed_recovered_huf": 0,
+   "description": "A korábbi kormány 2025 végén döntött egy tököli és egy szirmabesenyői javítóintézet kialakításáról, amelyek négy hónap alatt elkészültek. A kormányváltás után a fiatalokat végül nem helyezték át az intézményekbe, azok soha nem nyitottak meg. A Büntetés-végrehajtás Országos Parancsnoksága bejelentette, hogy felülvizsgálja a beruházásra fordított, mintegy 4 milliárd forintos kiadást.",
+   "ministry": "Büntetés-végrehajtás Országos Parancsnoksága (BVOP)",
+   "recovered_item_id": null,
+   "report_date": "2026-12-09",
+   "report_source": {
+    "name": "444.hu",
+    "published_date": "2026-12-09",
+    "url": "https://444.hu/2026/12/09/negymilliardot-koltott-az-orban-kormany-a-soha-meg-nem-nyitott-javitointezetekre-felulvizsgaljak-a-kiadasokat"
+   },
+   "status": "reported",
+   "subject": "Tököli és szirmabesenyői javítóintézet — soha meg nem nyitott intézmények kiadásainak felülvizsgálata",
+   "verification_notes": "ÚJ TÉTEL (2026-12-09 11:59-es futás, hirkereso.hu lapszemléjén keresztül azonosítva). Egyetlen közvetlen sajtóforrásból (444.hu, HVG közérdekű adatigénylése alapján) ismert eddig; másodközlések (thenews.hu, beloud.com) csak átvételek, nem számítanak önálló második forrásnak. A BVOP saját, belső felülvizsgálatot rendelt el, formális büntetőfeljelentésről vagy hatósági eljárásról a cikk nem ír, ezért a status 'reported'. A fővállalkozó a Büntetés-végrehajtás tulajdonában álló márianosztrai Nostra Kft. volt. Nem szerepel a kormany.hu/atlathato/feljelentes hivatalos listáján (2026-12-09-i ellenőrzés szerint, a lista 2026-12-02 óta változatlan, 68 ügy/4069 Mrd Ft).",
+   "id": "reported-javitointezetek-tokol-szirmabesenyo-2026-12",
+   "updated_at": "2026-12-09T16:01:53+00:00",
+   "first_seen_at": "2026-12-09T16:01:53+00:00"
   },
   {
    "additional_sources": [
@@ -3427,10 +3469,10 @@
    },
    "status": "under_investigation",
    "subject": "Merkely Béla fia cégének (KinaviX Kft.) állami támogatásai",
-   "verification_notes": "A Tudományos és Technológiai Minisztérium 'szakmailag megalapozatlannak és problémásnak' minősítette az egyik támogatást, jogi lépéseket mérlegel. A kormany.hu hivatalos feljelentési listáján 2026-09-23-i ellenőrzéskor nem szerepel.",
+   "verification_notes": "FRISSÍTVE 2026-12-08 16:56-os futás: Merkely Béla 2026. november 5-én bejelentette lemondását a Semmelweis Egyetem rektori posztjáról, a kuratóriummal kialakult bizalmi válságra hivatkozva; 2027. január 1-jén távozik a posztról (Eduline, 444.hu, 2026-11-05). Egy 2026-12-02-i Eduline-cikk szerint az egyetem elszámolása alapján Merkely 2025-ben havi átlagban kb. 452 órát (napi kb. 15 órát, hétvége és szabadnap nélkül) dolgozott papíron három, közpénzből finanszírozott pozíciójában; 2025-ös bruttó jövedelme 225,5 millió forint volt, amelyből 2026-ban 16,22 millió forintot visszafizetett, így a nettósított bruttó összeg 209,3 millió forint (havi átlagban kb. 17,4 millió forint) volt. Ez új, a KinaviX-támogatástól (a fia cégének nyújtott, kb. 600 millió forintos állami támogatás) elkülönülő, saját munkaidő-elszámolási/összeférhetetlenségi szál, de ugyanazon rendőrségi (2026 szeptemberi) hűtlen kezelési gyanú vizsgálatának tágabb hátteréhez tartozik. Az alleged_amount_huf (600 M Ft) és a confirmed_recovered_huf (0) nem változott; a status (under_investigation) is marad.",
    "id": "reported-merkely-kinavix-2026-09",
    "first_seen_at": "2026-09-28T15:02:40+00:00",
-   "updated_at": "2026-11-06T11:37:02+00:00"
+   "updated_at": "2026-12-09T16:01:53+00:00"
   },
   {
    "additional_sources": [
@@ -3812,6 +3854,33 @@
    "id": "reported-nemzeti-sportugynokseg-2026-09",
    "first_seen_at": "2026-09-28T15:02:40+00:00",
    "updated_at": "2026-11-06T11:37:02+00:00"
+  },
+  {
+   "additional_sources": [
+    {
+     "name": "10perc.hu",
+     "published_date": "2026-12-09",
+     "url": "https://10perc.hu/hir/belfold/2026/12/09/kozetkeztetesi-tamogatassal-valo-visszaeles-gyanujaval-nyomoz-a-nav-egy-ceg-700-millio-forintot-csalhatott-el"
+    }
+   ],
+   "alleged_amount_huf": 700000000,
+   "alleged_amount_text": "több mint 700 millió forint",
+   "confirmed_recovered_huf": 0,
+   "description": "A Nemzeti Adó- és Vámhivatal bejelentette, hogy egy, közétkeztetési és népkonyhai szolgáltatásra állami támogatást igénybe vevő cég kétszintű számlázási láncot épített fel, hogy tényleges teljesítés nélkül igényeljen vissza általános forgalmi adót, a kapott támogatás egy részét pedig nem a jóváhagyott célra használta fel. A hatóság három gyanúsítottat hallgatott ki költségvetési csalás gyanújával, és a feltárt kár biztosítására ingatlanokat, gépjárműveket és egyéb vagyontárgyakat zárolt.",
+   "ministry": "Nemzeti Adó- és Vámhivatal (NAV)",
+   "recovered_item_id": null,
+   "report_date": "2026-12-09",
+   "report_source": {
+    "name": "Economx (NAV közleménye alapján)",
+    "published_date": "2026-12-09",
+    "url": "https://www.economx.hu/magyar-gazdasag/2026/12/09/sok-szazmillio-megkopasztott-koltsegvetes-nepkonyha-trukk-ceg-nav/"
+   },
+   "status": "under_investigation",
+   "subject": "Közétkeztetési (népkonyha) állami támogatással való visszaélés — kétszintű számlázási lánc",
+   "verification_notes": "ÚJ TÉTEL (2026-12-09 11:59-es futás). Két független forrás (Economx, 10perc.hu) egyezően számol be a NAV 2026-12-09-i közleményéről. Ez a NAV önálló adóhatósági/büntetőeljárása, nem kormányzati/minisztériumi feljelentés, ezért nem szerepel a kormany.hu/atlathato/feljelentes listáján. A zárolt vagyon ideiglenes biztosítási intézkedés, nem végleges, az államhoz visszakerült összeg, ezért a confirmed_recovered_huf 0.",
+   "id": "reported-nepkonyha-afacsalas-nav-2026-12",
+   "updated_at": "2026-12-09T16:01:53+00:00",
+   "first_seen_at": "2026-12-09T16:01:53+00:00"
   },
   {
    "additional_sources": [
@@ -4952,19 +5021,19 @@
    "url": "https://magyarnemzet.hu/gazdasag/2026/09/allamadossag-novekedes"
   },
   "allamadossag_huf": 65716000000000,
-  "collected_at": "2026-12-08T06:01:00+01:00",
+  "collected_at": "2026-12-09T16:59:00+01:00",
   "elozo": {
    "allamadossag": {
     "period": null,
     "value_huf": null
    },
    "inflacio_eves": {
-    "period": "2026-09",
-    "value": 1.6
+    "period": "2026-10",
+    "value": 2
    },
    "inflacio_havi": {
-    "period": "2026-09",
-    "value": 0.2
+    "period": "2026-10",
+    "value": 0.4
    },
    "inflacio_varhato": {
     "period": "2026-06 (MNB Inflációs jelentés)",
@@ -4993,8 +5062,8 @@
     "key": "munkanelkulisegi_rata",
     "label_en": "Unemployment rate",
     "label_hu": "Munkanélküliégi ráta",
-    "note_en": "KSH reported 4.4% unemployment for October 2026; November figure still not published.",
-    "note_hu": "A KSH 2026 októberére 4,4 százalékos munkanélküliégi rátát közölt; a novemberi adat e futás idején sem jelent meg (a KSH jellemzően kb. 5 hetes csúszással publikál).",
+    "note_en": "KSH reported 4.4% unemployment for October 2026; November figure still not published as of 9 December 2026.",
+    "note_hu": "A KSH 2026 októberére 4,4 százalékos munkanélküliégi rátát közölt; a novemberi adat e futás idején (2026-12-09) sem jelent meg, a tervezett közzététel jellemzően december végén várható.",
     "period": "2026-10",
     "prev_period": "2026-09",
     "prev_value": 4.6,
@@ -5057,18 +5126,18 @@
     "key": "eur_huf",
     "label_en": "Official EUR/HUF rate (MNB)",
     "label_hu": "Euró hivatalos árfolyama (MNB)",
-    "note_en": "As of the 2026-12-08 check, the MNB page still showed 7 December as the latest rate; the official MNB USD/HUF rate on that day was 340.06.",
-    "note_hu": "A 2026-12-08-i ellenőrzéskor az MNB oldala még a december 7-i (hétfői) árfolyamot mutatta legfrissebbként; a dollár hivatalos MNB-árfolyama ugyanekkor 340,06 Ft/USD volt.",
-    "period": "2026-12-07",
-    "prev_period": "2026-12-03",
-    "prev_value": 369.21,
+    "note_en": "MNB official rate for 9 December 2026. The official MNB USD/HUF rate on that day was 338.78.",
+    "note_hu": "MNB hivatalos árfolyam 2026. december 9-ére. A dollár hivatalos MNB-árfolyama ugyanekkor 338,78 Ft/USD volt.",
+    "period": "2026-12-09",
+    "prev_period": "2026-12-08",
+    "prev_value": 368.57,
     "source": {
      "name": "MNB hivatalos árfolyamok",
-     "publish_date": "2026-12-08",
+     "publish_date": "2026-12-09",
      "url": "https://www.mnb.hu/arfolyamok"
     },
     "unit": "Ft/EUR",
-    "value": 368.97
+    "value": 368.19
    },
    {
     "key": "brutto_atlagkereset",
@@ -5149,15 +5218,15 @@
     "value": 75.1
    }
   ],
-  "inflacio_eves_periodus": "2026-10",
-  "inflacio_eves_szazalek": 2,
+  "inflacio_eves_periodus": "2026-11",
+  "inflacio_eves_szazalek": 2.2,
   "inflacio_forras": {
-   "name": "Index (KSH gyorstájékoztató)",
-   "publish_date": "2026-11-10",
-   "url": "https://index.hu/gazdasag/2026/11/10/inflacio-aremelkedes-ksh-dragulas-uzemanyagar/"
+   "name": "Telex (KSH gyorstájékoztató)",
+   "publish_date": "2026-12-08",
+   "url": "https://telex.hu/gazdasag/2026/12/08/inflacio-2026-november"
   },
-  "inflacio_havi_periodus": "2026-10",
-  "inflacio_havi_szazalek": 0.4,
+  "inflacio_havi_periodus": "2026-11",
+  "inflacio_havi_szazalek": 0.3,
   "inflacio_varhato_eves_szazalek": 1.8,
   "inflacio_varhato_forras": {
    "forecaster": "MNB",
@@ -5165,43 +5234,116 @@
    "publish_date": "2026-09-22",
    "url": "https://www.portfolio.hu/gazdasag/20260922/itt-az-mnb-uj-elorejelzese-hiaba-a-nemzetkozi-kockazatok-mersekelt-marad-az-idei-inflacio-864484"
   },
-  "id": "2026-12-08T06-01"
+  "id": "2026-12-09T16-59"
  },
  "last_run": {
   "errors": [
-   "A kormany.hu/atlathato/feljelentes oldal 2026-12-02 óta változatlan (68 ügy, 4069 Mrd Ft) — nincs új/eltérő hivatalos adat ehhez a futáshoz.",
-   "Egy Portfolio.hu cikkre utaló találat ('Hamarosan további közel 1000 milliárd forintnyi EU-forrást szerezhet a Tisza-kormány', 2026-12-05) pontos tartalmát több kísérlettel sem sikerült elérni (a keresőmotor nem adta vissza a cikk URL-jét, a portfolio.hu uniós-források rovat közvetlen lekérése sem hozta fel) — érdemes következő futásban külön, pontosabb kereséssel visszatérni rá.",
-   "A KSH novemberi munkanélküliségi, bér- és a Pénzügyminisztérium novemberi költségvetési gyorsjelentése e futás idején még nem jelent meg (a szokásos publikációs csúszás miatt), ezért a macro_snapshots dokumentum ezekben a mutatókban változatlan, korábbi értéket vett át."
+   "Ez a futás mindössze kb. 5 órával a legutóbbi (2026-12-09 11:30–11:59-es) futás után indult; 10+ tematikus WebSearch (megtakarítás, visszaszerzés, feljelentés, EU-forrás, elveszett uniós forrás, túlárazás, pazarlás-kontextus) és a kiegészítő források (K-Monitor, hirkereso.hu, mnvvh.hu, ugyeszseg.hu) nem hoztak fel olyan új, az adattárban még nem szereplő, forintosítható tényt, amely új items/reported_cases tételt indokolna — minden találat már rögzített ügy (Seszták, Matolcsy, Eximbank, Waberer's, Kisfaludy stb.) részletezése vagy a figyelt listán kívüli/irreleváns.",
+   "Az mnvvh.hu 2026-12-09-i bejegyzése szerint az NVVH egy korábbi (meg nem nevezett) parlamenti képviselőt hallgatott ki gyanúsítottként a Seszták-ügyben; a személy azonosítását önálló, második sajtóforrásból nem sikerült megerősíteni ebben a futásban, ezért nem került be önálló frissítésként — következő futásban célzottan ellenőrizendő.",
+   "A Matolcsy Ádám/Stofa György Oroszországban (Moszkva/Szentpétervár) való feltűnéséről szóló, 2026-12-02-i sajtóértesülés (444.hu) megerősítetlen, hivatalos rendőrségi/orosz közlemény nélküli; a reported-mnb-matolcsy-alapitvanyok-2026-09 tétel verification_notes mezőjébe eljárási/kontextuális megjegyzésként felvettük, az alleged_amount_huf és a confirmed_recovered_huf mezők nem változtak.",
+   "ugyeszseg.hu legfrissebb tétele 2026-12-01-i (gyakornoki ügyészi álláshirdetés), új, közpénzt érintő közlemény nem jelent meg.",
+   "GitHub: a #71 pull request (claude/fervent-darwin-k7jliq ágról, 2026-12-09 11:59-es futásból) nyitva és mergelhető (clean), de az auto-merge/közvetlen merge kísérlete ebben a futásban is a Claude Code auto mode classifier által megtagadva (destruktív/nem kívánt művelet); a PR emberi mergelésre vár (https://github.com/Hujberr/vagyonvisszaszerzes/pull/71). A #66/#68/#69/#70 korábbi PR-ok már le voltak zárva korábbi futásokban."
   ],
   "eu_lost_items_new": 0,
-  "finished_at": "2026-12-08T06:10:00+01:00",
+  "finished_at": "2026-12-09T17:35:00+01:00",
   "items_duplicate": 0,
-  "items_found_total": 1,
+  "items_found_total": 0,
   "items_needs_review": 0,
-  "items_new": 1,
-  "reported_cases_new": 1,
-  "reported_cases_updated": 2,
+  "items_new": 0,
+  "reported_cases_new": 0,
+  "reported_cases_updated": 1,
   "sources_checked": [
-   "kormany.hu/atlathato/feljelentes",
-   "telex.hu",
+   "kormany.hu/atlathato/feljelentes (hivatalos, WebFetch: 68 ügy, 4069 Mrd Ft, 74,0 Mrd Ft visszafizetve/megtakarítva, 2026-12-02-i állapot — változatlan a legutóbbi, 2026-12-09 11:59-es futáshoz képest, egyezik a reported-osszesito-2026-09 tétellel)",
+   "mnvvh.hu/hirek (csak már ismert Seszták-ügyi eljárási részletek — készpénz-átszámolási eltérés, aktákhoz való hozzáférés korlátozása, egy volt képviselő gyanúsítotti meghallgatása önálló második forrásból nem volt megerősíthető)",
+   "ugyeszseg.hu/category/hirek/kozponti-nyomozo-fougyeszseg (legfrissebb tétel 2026-12-01, állásajánlat, nincs új közpénzügyi közlemény)",
+   "k-monitor.hu (WebSearch, site: operátor nem adott közvetlen domain-találatot, nincs új azonosítható ügy)",
+   "hirkereso.hu (WebSearch, nem adott közvetlen, decemberi domain-találatot)",
+   "mnb.hu/arfolyamok (EUR/HUF 368,19 Ft, USD/HUF 338,78 Ft, 2026-12-09 — frissítve a macro_snapshots dokumentumban)",
+   "KSH (munkanélküliség: legutóbbi publikált adat változatlanul 2026-10, 4,4%; november még nem jelent meg)",
+   "24.hu",
    "444.hu",
+   "168.hu",
+   "atlatszo.hu",
+   "demokrata.hu",
+   "direkt36.hu",
+   "economx.hu",
+   "es.hu",
+   "forbes.hu",
+   "g7.hu",
+   "hirtv.hu",
    "hvg.hu",
    "index.hu",
-   "portfolio.hu",
-   "economx.hu",
    "infostart.hu",
-   "estihirlap.hu",
-   "mnvvh.hu",
-   "ugyeszseg.hu/kozponti-nyomozo-fougyeszseg",
-   "k-monitor.hu (WebSearch-csel)",
-   "hirkereso.hu (WebSearch-csel, közvetlen site: szűrés nem működött)",
-   "mnb.hu/arfolyamok",
-   "KSH-hivatkozások (Adózóna, Telex)"
+   "jelen.media",
+   "klubradio.hu",
+   "magyarhang.org",
+   "magyarhirlap.hu",
+   "magyarnemzet.hu",
+   "makronom.hu",
+   "mandiner.hu",
+   "media1.hu",
+   "mfor.hu",
+   "merce.hu",
+   "mti.hu",
+   "nepszava.hu",
+   "origo.hu",
+   "penzcentrum.hu",
+   "portfolio.hu",
+   "privatbankar.hu",
+   "szabadeuropa.hu",
+   "telex.hu",
+   "trendfm.hu",
+   "ujegyenloseg.hu",
+   "valaszonline.hu",
+   "vg.hu",
+   "partizan.hu",
+   "okoshir.hu",
+   "szmo.hu"
   ],
-  "started_at": "2026-12-08T05:55:00+01:00",
-  "id": "2026-12-08T06-01"
+  "started_at": "2026-12-09T16:55:00+01:00",
+  "id": "2026-12-09T16-55"
  },
  "run_history": [
+  {
+   "finished_at": "2026-12-09T17:35:00+01:00",
+   "started_at": "2026-12-09T16:55:00+01:00",
+   "items_new": 0,
+   "reported_cases_new": 0,
+   "reported_cases_updated": 1,
+   "eu_lost_items_new": 0
+  },
+  {
+   "finished_at": "2026-12-09T11:59:00+01:00",
+   "started_at": "2026-12-09T11:30:00+01:00",
+   "items_new": 0,
+   "reported_cases_new": 2,
+   "reported_cases_updated": 0,
+   "eu_lost_items_new": 0
+  },
+  {
+   "finished_at": "2026-12-09T06:40:00+01:00",
+   "started_at": "2026-12-09T05:55:00+01:00",
+   "items_new": 0,
+   "reported_cases_new": 0,
+   "reported_cases_updated": 1,
+   "eu_lost_items_new": 0
+  },
+  {
+   "finished_at": "2026-12-08T17:35:00+01:00",
+   "started_at": "2026-12-08T16:56:00+01:00",
+   "items_new": 0,
+   "reported_cases_new": 0,
+   "reported_cases_updated": 1,
+   "eu_lost_items_new": 0
+  },
+  {
+   "finished_at": "2026-12-08T12:02:58+01:00",
+   "started_at": "2026-12-08T11:15:00+01:00",
+   "items_new": 0,
+   "reported_cases_new": 0,
+   "reported_cases_updated": 3,
+   "eu_lost_items_new": 0
+  },
   {
    "finished_at": "2026-12-08T06:10:00+01:00",
    "started_at": "2026-12-08T05:55:00+01:00",
@@ -5961,96 +6103,42 @@
    "reported_cases_new": 0,
    "reported_cases_updated": 0,
    "eu_lost_items_new": 0
-  },
-  {
-   "finished_at": "2026-11-06T12:40:00+01:00",
-   "started_at": "2026-11-06T11:56:00+01:00",
-   "items_new": 0,
-   "reported_cases_new": 0,
-   "reported_cases_updated": 2,
-   "eu_lost_items_new": 0
-  },
-  {
-   "finished_at": "2026-11-06T06:20:00+01:00",
-   "started_at": "2026-11-06T05:55:00+01:00",
-   "items_new": 0,
-   "reported_cases_new": 0,
-   "reported_cases_updated": 2,
-   "eu_lost_items_new": 0
-  },
-  {
-   "finished_at": "2026-11-05T17:02:00+01:00",
-   "started_at": "2026-11-05T16:55:00+01:00",
-   "items_new": 0,
-   "reported_cases_new": 0,
-   "reported_cases_updated": 0,
-   "eu_lost_items_new": 0
-  },
-  {
-   "finished_at": "2026-11-05T12:02:00+01:00",
-   "started_at": "2026-11-05T11:55:00+01:00",
-   "items_new": 1,
-   "reported_cases_new": 0,
-   "reported_cases_updated": 1,
-   "eu_lost_items_new": 0
-  },
-  {
-   "finished_at": "2026-11-05T06:15:00+01:00",
-   "started_at": "2026-11-05T05:55:00+01:00",
-   "items_new": 0,
-   "reported_cases_new": 0,
-   "reported_cases_updated": 2,
-   "eu_lost_items_new": 0
   }
  ],
  "run_summary": {
-  "run_id": "2026-12-08T05:04:57+00:00",
-  "new": 3,
-  "modified": 1,
-  "confirmed_only": 2,
-  "touched": 6,
+  "run_id": "2026-12-09T16:01:53+00:00",
+  "new": 2,
+  "modified": 0,
+  "confirmed_only": 6,
+  "touched": 8,
   "pending_review": 4,
   "by_section": {
    "items": {
-    "new": 2,
+    "new": 0,
     "modified": 0,
-    "confirmed_only": 0
+    "confirmed_only": 1
    },
    "reported_cases": {
-    "new": 1,
-    "modified": 1,
-    "confirmed_only": 2
+    "new": 2,
+    "modified": 0,
+    "confirmed_only": 5
    }
   },
   "new_ids": [
-   "i:megtakaritas-vulcan-shield-allami-tamogatas-lemondas-2026-12",
-   "i:visszaszerzes-galyateto-kisfaludy-2026-12",
-   "r:reported-csurgo-sporthotel-kisfaludy-2026-12"
+   "r:reported-javitointezetek-tokol-szirmabesenyo-2026-12",
+   "r:reported-nepkonyha-afacsalas-nav-2026-12"
   ],
-  "modified_ids": [
-   "r:reported-kisfaludy-program-2026-10"
-  ],
+  "modified_ids": [],
   "confirmed_ids": [
-   "r:reported-magyar-posta-biztosito-kapitany-2026-11",
-   "r:reported-nagy-ervin-kulturalis-tamogatas-2026-11"
+   "i:eu-forras-megallapodas-2026-05",
+   "r:reported-dunaujvarosi-egyetem-zaev-felujitas-2026-12",
+   "r:reported-elios-tiborcz-nyomozas-ujrainditas-2026-12",
+   "r:reported-fudan-tudasert-alapitvany-kbm-2026-12",
+   "r:reported-hm-butor-stofa-szentgyorgyi-2026-11",
+   "r:reported-merkely-kinavix-2026-09"
   ]
  },
  "run_summary_history": [
-  {
-   "run_id": "2026-10-29T05:01:34+00:00",
-   "by_section": {
-    "items": {
-     "new": 0,
-     "modified": 0,
-     "confirmed_only": 0
-    },
-    "reported_cases": {
-     "new": 0,
-     "modified": 0,
-     "confirmed_only": 0
-    }
-   }
-  },
   {
    "run_id": "2026-10-29T11:01:35+00:00",
    "by_section": {
@@ -7533,6 +7621,21 @@
      "new": 1,
      "modified": 1,
      "confirmed_only": 2
+    }
+   }
+  },
+  {
+   "run_id": "2026-12-09T16:01:53+00:00",
+   "by_section": {
+    "items": {
+     "new": 0,
+     "modified": 0,
+     "confirmed_only": 1
+    },
+    "reported_cases": {
+     "new": 2,
+     "modified": 0,
+     "confirmed_only": 5
     }
    }
   }
