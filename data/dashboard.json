@@ -1,6 +1,6 @@
 {
  "schema_version": 1,
- "generated_at": "2026-12-10T05:02:12+00:00",
+ "generated_at": "2026-12-10T15:59:54+00:00",
  "summary": {
   "megtakaritas_verified_huf": 2996290700000,
   "visszaszerzes_verified_huf": 1638219300000,
@@ -3065,8 +3065,8 @@
    "subject": "Tököli és szirmabesenyői javítóintézet — soha meg nem nyitott intézmények kiadásainak felülvizsgálata",
    "verification_notes": "ÚJ TÉTEL (2026-12-09 11:59-es futás, hirkereso.hu lapszemléjén keresztül azonosítva). Egyetlen közvetlen sajtóforrásból (444.hu, HVG közérdekű adatigénylése alapján) ismert eddig; másodközlések (thenews.hu, beloud.com) csak átvételek, nem számítanak önálló második forrásnak. A BVOP saját, belső felülvizsgálatot rendelt el, formális büntetőfeljelentésről vagy hatósági eljárásról a cikk nem ír, ezért a status 'reported'. A fővállalkozó a Büntetés-végrehajtás tulajdonában álló márianosztrai Nostra Kft. volt. Nem szerepel a kormany.hu/atlathato/feljelentes hivatalos listáján (2026-12-09-i ellenőrzés szerint, a lista 2026-12-02 óta változatlan, 68 ügy/4069 Mrd Ft).",
    "id": "reported-javitointezetek-tokol-szirmabesenyo-2026-12",
-   "updated_at": "2026-12-10T05:02:12+00:00",
-   "first_seen_at": "2026-12-10T05:02:12+00:00"
+   "first_seen_at": "2026-12-10T05:02:12+00:00",
+   "updated_at": "2026-12-10T05:02:12+00:00"
   },
   {
    "additional_sources": [
@@ -3884,8 +3884,8 @@
    "subject": "Közétkeztetési (népkonyha) állami támogatással való visszaélés — kétszintű számlázási lánc",
    "verification_notes": "ÚJ TÉTEL (2026-12-09 11:59-es futás). Két független forrás (Economx, 10perc.hu) egyezően számol be a NAV 2026-12-09-i közleményéről. Ez a NAV önálló adóhatósági/büntetőeljárása, nem kormányzati/minisztériumi feljelentés, ezért nem szerepel a kormany.hu/atlathato/feljelentes listáján. A zárolt vagyon ideiglenes biztosítási intézkedés, nem végleges, az államhoz visszakerült összeg, ezért a confirmed_recovered_huf 0.",
    "id": "reported-nepkonyha-afacsalas-nav-2026-12",
-   "updated_at": "2026-12-10T05:02:12+00:00",
-   "first_seen_at": "2026-12-10T05:02:12+00:00"
+   "first_seen_at": "2026-12-10T05:02:12+00:00",
+   "updated_at": "2026-12-10T05:02:12+00:00"
   },
   {
    "additional_sources": [
@@ -4587,12 +4587,37 @@
      "name": "Euronews (vagyonzár, 2026-11-21)",
      "published_date": "2026-11-21",
      "url": "https://hu.euronews.com/2026/11/21/zar-ala-vettek-sesztak-miklos-hazat-es-autoszalonjat"
+    },
+    {
+     "name": "Index (Tállai András kihallgatása)",
+     "published_date": "2026-12-10",
+     "url": "https://index.hu/belfold/2026/12/10/tallai-andras-sesztak-ugy-nyomozas-nvvh/"
+    },
+    {
+     "name": "Portfolio.hu (Tállai András kihallgatása)",
+     "published_date": "2026-12-09",
+     "url": "https://www.portfolio.hu/gazdasag/20261209/sajtoertesules-tallai-andrast-hallgattak-ki-gyanusitottkent-a-sesztak-ugyben-882540"
+    },
+    {
+     "name": "Átlátszó (Tállai András gyanúja)",
+     "published_date": "2026-12-10",
+     "url": "https://atlatszo.hu/kozpenz/2026/12/10/vesztegetes-elfogadasaval-gyanusitjak-tallai-andrast-egy-sportszalloval-kapcsolatban/"
+    },
+    {
+     "name": "HVG (Tállai András reakciója)",
+     "published_date": "2026-12-09",
+     "url": "https://hvg.hu/itthon/20261209_tallai-andras-vagyonvvisszaszerzesi-es-vagyonvedelmi-hivatal-kihallgatas"
+    },
+    {
+     "name": "Pénzcentrum (Tállai András kihallgatása)",
+     "published_date": "2026-12-09",
+     "url": "https://www.penzcentrum.hu/gazdasag/20261209/volt-parlamenti-kepviselot-hallgatott-ki-az-nvvh-a-sesztak-ugyben-tagadta-a-vadakat-nem-tett-vallomast-1210494"
     }
    ],
    "alleged_amount_huf": 12600000000,
    "alleged_amount_text": "12,6 milliárd forint (a Legfőbb Ügyészség vádirata szerinti pontos bontásban: 7,076 Mrd Ft Volánbusz-hoz kapcsolódó cégektől 2015–2018 között, 3,7066 Mrd Ft buszbeszerzésekből 2015–2017 között, 1,0507 Mrd Ft egy építőipari cégtől, 270,165 millió Ft a Nemzeti Sportközpontok projektjeivel összefüggésben)",
    "confirmed_recovered_huf": 0,
-   "description": "A Legfőbb Ügyészség 2026.09.22-én indítványozta Seszták Miklós korábbi nemzeti fejlesztési miniszter, egykori MNV-vezető mentelmi jogának felfüggesztését, hivatalos vesztegetés elfogadásának gyanúja miatt. A vádirat szerint 2015–2018 között összesen 12,6 milliárd forint kenőpénzt fogadott el: 7,076 milliárd forintot Volánbusz-hoz kapcsolódó cégektől, 3,7066 milliárd forintot buszbeszerzésekhez kapcsolódóan, 1,0507 milliárd forintot egy építőipari cégtől, valamint 270,165 millió forintot a Nemzeti Sportközpontok projektjeivel összefüggésben. Az Országgyűlés 2026. szeptember 28-án 139 igen szavazattal felfüggesztette mentelmi jogát. A bűncselekmények 5–10 év közötti szabadságvesztéssel büntetendők. 2026. november 13-án a Nemzeti Vagyonvisszaszerzési és Vagyonvédelmi Hivatal (NVVH) bejelentette, hogy az ügyhöz kapcsolódó nyomozás során erdőkben elásva, gazdasági épületekben és páncélszekrényekben összesen mintegy 6,46 milliárd forint értékű készpénzt (5,072 milliárd forint, 2,658 millió euró és 1,257 millió dollár) találtak és foglaltak le; a lefoglalt készpénzt a Magyar Államkincstárba fizették be. 2026. november 21-én a hatóság további, mintegy 9,09 milliárd forint értékben rendelt el vagyonzárat: zár alá vették Seszták kisvárdai ingatlanát és a Ramiris Autó Kft. nevű autószalonban lévő 100 százalékos üzletrészét, mert megalapozottan gyanítható, hogy a vesztegetésből származó vagyonnal gazdagodott.",
+   "description": "A Legfőbb Ügyészség 2026.09.22-én indítványozta Seszták Miklós korábbi nemzeti fejlesztési miniszter, egykori MNV-vezető mentelmi jogának felfüggesztését, hivatalos vesztegetés elfogadásának gyanúja miatt. A vádirat szerint 2015–2018 között összesen 12,6 milliárd forint kenőpénzt fogadott el: 7,076 milliárd forintot Volánbusz-hoz kapcsolódó cégektől, 3,7066 milliárd forintot buszbeszerzésekhez kapcsolódóan, 1,0507 milliárd forintot egy építőipari cégtől, valamint 270,165 millió forintot a Nemzeti Sportközpontok projektjeivel összefüggésben. Az Országgyűlés 2026. szeptember 28-án 139 igen szavazattal felfüggesztette mentelmi jogát. A bűncselekmények 5–10 év közötti szabadságvesztéssel büntetendők. 2026. november 13-án a Nemzeti Vagyonvisszaszerzési és Vagyonvédelmi Hivatal (NVVH) bejelentette, hogy az ügyhöz kapcsolódó nyomozás során erdőkben elásva, gazdasági épületekben és páncélszekrényekben összesen mintegy 6,46 milliárd forint értékű készpénzt (5,072 milliárd forint, 2,658 millió euró és 1,257 millió dollár) találtak és foglaltak le; a lefoglalt készpénzt a Magyar Államkincstárba fizették be. 2026. november 21-én a hatóság további, mintegy 9,09 milliárd forint értékben rendelt el vagyonzárat: zár alá vették Seszták kisvárdai ingatlanát és a Ramiris Autó Kft. nevű autószalonban lévő 100 százalékos üzletrészét, mert megalapozottan gyanítható, hogy a vesztegetésből származó vagyonnal gazdagodott. 2026. december 9-én az NVVH gyanúsítottként hallgatta ki Tállai András korábbi fideszes országgyűlési képviselőt és korábbi NAV-elnököt, aki a mezőkövesdi Zsóry FC sportszálló építési projektjéhez kapcsolódóan, a klub elnökeként, a kivitelezőtől a projekt elnyeréséért kapott jogtalan előny elfogadásának gyanújával érintett; a volt képviselő tagadta a vádakat és nem tett vallomást.",
    "ministry": "Legfőbb Ügyészség (büntetőeljárás, nem kormányzati minisztériumi feljelentés) — érintett korábbi tárca: Nemzeti Fejlesztési Minisztérium / Magyar Nemzeti Vagyonkezelő (MNV)",
    "recovered_item_id": null,
    "report_date": "2026-09-22",
@@ -4603,10 +4628,10 @@
    },
    "status": "under_investigation",
    "subject": "Seszták Miklós korábbi fejlesztési miniszter korrupciós ügye (Volánbusz és építőipari megbízások)",
-   "verification_notes": "FRISSÍTVE 2026-12-05 05:55-ös futás (forrás: mnvvh.hu; e futásban független sajtóforrással nem megerősíthető, ezért csak eljárási részletként rögzítve, érdemi összeg- vagy státuszváltás nélkül): az NVVH 2026-12-01-én korlátozta Seszták Miklós és ügyvédje hozzáférését a nyomozási akták egy részéhez (meghallgatási jegyzőkönyvek, videófelvételek a lefoglalt készpénzről); a védelem panaszt tett, az NVVH a nyomozás érdekeire hivatkozott. 2026-12-02-én a Magyar Államkincstár tételes átszámolása szerint a 2026-11-13-i NVVH-bejelentéshez képest kb. 40 000 forinttal és 600 euróval több készpénzt talált; az eltérés oka nem ismert. Az alleged_amount_huf (12,6 Mrd Ft) és a confirmed_recovered_huf (0) nem változott.\n\nFRISSÍTVE 2026-12-05 (második frissítés, telex.hu önálló cikke alapján): a Telex 2026-12-04-i cikke szerint Fabó György (Seszták régi üzlettársa, a Seszták-ügyben gyanúsított, a győri számlagyár-ügyben vádlott) és felesége, Hódos Éva Csilla október közepe és október 30. között átrendezte érdekeltségeinek tulajdonosi szerkezetét: tizenéves gyermekeik nevére írtak egy, kb. 342,6 millió forint saját tőkéjű céget (amelynek tulajdonában áll egy kb. 5,35 milliárd forintos mérlegfőösszegű másik cég) és egy fóti ingatlant, amelyen a tulajdoni lapon gazdasági épületként feltüntetett villa áll. A cikk szerint két, Seszták régi üzleti köréhez kapcsolódó vagyonkezelő alapítványba is összesen több mint 4,1 milliárd forint értékű vagyont helyeztek, ezek vagyonellenőre Seszták lánya, dr. Seszták Sára. A cikk nem állítja, hogy ezek a vagyonmozgások jogellenesek vagy közvetlenül a lefoglalt készpénzhez kapcsolódnak; a hatóságok nem erősítették meg, hogy a korábban megtalált kb. 6,5 milliárd forintos készpénz Fabóhoz köthető. Ez tisztán eljárási/kontextuális fejlemény, nem érinti az alleged_amount_huf (12,6 Mrd Ft) vagy a confirmed_recovered_huf (0) mezőt.\\n\\nFRISSÍTVE 2026-11-30 16:59-es futás: a Telex/HVG 2026-11-16-i beszámolója szerint Unger Anna NVVH-elnök közel 6,5 milliárd forint készpénz megtalálásáról beszélt, amelynek egy részét egy madáretetőben rejtették el; ez megerősíti (kis eltéréssel pontosítja) a korábban (2026-11-13) már rögzített kb. 6,46 milliárd forintos lefoglalást, új összeg vagy státuszváltás nélkül. Az alleged_amount_huf (12,6 Mrd Ft) és a confirmed_recovered_huf (0) nem változott. (Korábbi megjegyzések megőrizve, l. előző verzió.)\n\nFRISSÍTVE 2026-11-21 16:55-ös futás: a Nemzeti Nyomozó Iroda/NVVH 2026. november 21-én bejelentette, hogy mintegy 9,09 milliárd forint (9 090 080 000 Ft) értékben vagyonzárat rendeltek el Seszták Miklós ellen: zár alá vették kisvárdai ingatlanát és a Ramiris Autó Kft. nevű autószalonban lévő 100%-os üzletrészét, mert a hatóság szerint megalapozottan gyanítható, hogy a vesztegetési bűncselekményből származó vagyonnal gazdagodott, és fennállnak a vagyonelkobzás feltételei. Ez a korábban (2026-11-13) lefoglalt, kb. 6,46 milliárd forintos készpénzen FELÜLI, további vagyonelem; a kettő együtt kb. 15,5 milliárd forint értékű, ideiglenesen zárolt/lefoglalt vagyon. FONTOS: ez mindkét esetben IDEIGLENES vagyonzár/biztosítási intézkedés, NEM jogerős vagyonelkobzás vagy az államhoz véglegesen visszakerült összeg — a confirmed_recovered_huf ezért továbbra is 0, a status (under_investigation) nem változik. Legalább öt független sajtóforrás (Index, 444.hu, HVG, Portfolio, Euronews) egyezően számol be 2026-11-21-i dátummal. (Korábbi megjegyzések megőrizve, l. előző verzió.) FRISSÍTVE 2026-11-20 futás: a Központi Nyomozó Főügyészség indítványozta Seszták Miklós előzetes letartóztatásának további három hónappal történő meghosszabbítását; egy harmadik gyanúsított (ügyvéd) esetében bűnügyi felügyeletet (elektronikus nyomkövetést) indítványoztak. Ugyanezen a napon a TV2 (az mnvvh.hu közvetítésével) arról számolt be, hogy egy Nógrád megyei erdő és egy gazdasági épület — amelyeket korábban a lefoglalt készpénz esetleges rejtekhelyeként azonosítottak — Fabó György üzletember érdekeltségéhez köthető, nem feltétlenül Seszták Miklóshoz; a hatóságok a pontos tulajdonjogi hovatartozást nem erősítették meg. Ez tovább erősíti a korábban (2026-11-14/18) már jelzett bizonytalanságot a lefoglalt kb. 6,46 milliárd forintos készpénz pontos tulajdonosáról. Az alleged_amount_huf (12,6 Mrd Ft) és a confirmed_recovered_huf (0) nem változott. (Korábbi megjegyzések megőrizve, l. előző verzió.)",
+   "verification_notes": "FRISSÍTVE 2026-12-10 11:55-ös futás: az NVVH 2026. december 9-én gyanúsítottként hallgatta ki Tállai András korábbi fideszes országgyűlési képviselőt, pénzügyminisztériumi államtitkárt és korábbi NAV-elnököt, üzletszerűen és bűnszervezetben elkövetett vesztegetés elfogadásának gyanújával. A gyanú szerint a mezőkövesdi Zsóry FC labdarúgóklub elnökeként jogtalan előnyt fogadott el a klub sportszállójának kivitelezőjétől a projekt elnyeréséért cserébe; a kivitelező (a Seszták-ügyben más tételekben is érintett vállalkozói kör) 2016 óta több száz millió, majd 1,5 milliárd forint fölé emelkedő összegben épített a klubnak sportszállót, amelyhez a Seszták Miklós által akkor vezetett Nemzeti Fejlesztési Minisztérium is nyújtott támogatást. Tállai András tagadta a vádakat, nem tett vallomást, egy Hír TV-interjúban hazugságnak nevezte az ellene felmerült gyanút, és egy, a vallomásával őt terhelő gyanúsítottra hivatkozott. Legalább hat független sajtóforrás (Index, Portfolio, Átlátszó, HVG, Pénzcentrum, Népszabadság) egyezően számol be az esetről. Ez egy ÚJ, önálló vesztegetési gyanú ugyanazon (Seszták-ügyi) nyomozási szálon belül, elkülönülő tényállással és szereplővel a korábban rögzített 12,6 Mrd Ft-os, Volánbusz/buszbeszerzés/építőipari tételektől; pontos forintösszeg a Tállai-gyanú kapcsán még nem ismert, ezért az alleged_amount_huf (12,6 Mrd Ft) változatlan marad, amíg hivatalos vagy sajtó-összeg nem válik ismertté. A confirmed_recovered_huf (0) és a status (under_investigation) nem változott.\n\nFRISSÍTVE 2026-12-05 05:55-ös futás (forrás: mnvvh.hu; e futásban független sajtóforrással nem megerősíthető, ezért csak eljárási részletként rögzítve, érdemi összeg- vagy státuszváltás nélkül): az NVVH 2026-12-01-én korlátozta Seszták Miklós és ügyvédje hozzáférését a nyomozási akták egy részéhez (meghallgatási jegyzőkönyvek, videófelvételek a lefoglalt készpénzről); a védelem panaszt tett, az NVVH a nyomozás érdekeire hivatkozott. 2026-12-02-én a Magyar Államkincstár tételes átszámolása szerint a 2026-11-13-i NVVH-bejelentéshez képest kb. 40 000 forinttal és 600 euróval több készpénzt talált; az eltérés oka nem ismert. Az alleged_amount_huf (12,6 Mrd Ft) és a confirmed_recovered_huf (0) nem változott.\n\nFRISSÍTVE 2026-12-05 (második frissítés, telex.hu önálló cikke alapján): a Telex 2026-12-04-i cikke szerint Fabó György (Seszták régi üzlettársa, a Seszták-ügyben gyanúsított, a győri számlagyár-ügyben vádlott) és felesége, Hódos Éva Csilla október közepe és október 30. között átrendezte érdekeltségeinek tulajdonosi szerkezetét: tizenéves gyermekeik nevére írtak egy, kb. 342,6 millió forint saját tőkéjű céget (amelynek tulajdonában áll egy kb. 5,35 milliárd forintos mérlegfőösszegű másik cég) és egy fóti ingatlant, amelyen a tulajdoni lapon gazdasági épületként feltüntetett villa áll. A cikk szerint két, Seszták régi üzleti köréhez kapcsolódó vagyonkezelő alapítványba is összesen több mint 4,1 milliárd forint értékű vagyont helyeztek, ezek vagyonellenőre Seszták lánya, dr. Seszták Sára. A cikk nem állítja, hogy ezek a vagyonmozgások jogellenesek vagy közvetlenül a lefoglalt készpénzhez kapcsolódnak; a hatóságok nem erősítették meg, hogy a korábban megtalált kb. 6,5 milliárd forintos készpénz Fabóhoz köthető. Ez tisztán eljárási/kontextuális fejlemény, nem érinti az alleged_amount_huf (12,6 Mrd Ft) vagy a confirmed_recovered_huf (0) mezőt.\n\nFRISSÍTVE 2026-11-30 16:59-es futás: a Telex/HVG 2026-11-16-i beszámolója szerint Unger Anna NVVH-elnök közel 6,5 milliárd forint készpénz megtalálásáról beszélt, amelynek egy részét egy madáretetőben rejtették el; ez megerősíti (kis eltéréssel pontosítja) a korábban (2026-11-13) már rögzített kb. 6,46 milliárd forintos lefoglalást, új összeg vagy státuszváltás nélkül. Az alleged_amount_huf (12,6 Mrd Ft) és a confirmed_recovered_huf (0) nem változott. (Korábbi megjegyzések megőrizve, l. előző verzió.)\n\nFRISSÍTVE 2026-11-21 16:55-ös futás: a Nemzeti Nyomozó Iroda/NVVH 2026. november 21-én bejelentette, hogy mintegy 9,09 milliárd forint (9 090 080 000 Ft) értékben vagyonzárat rendeltek el Seszták Miklós ellen: zár alá vették kisvárdai ingatlanát és a Ramiris Autó Kft. nevű autószalonban lévő 100%-os üzletrészét, mert a hatóság szerint megalapozottan gyanítható, hogy a vesztegetési bűncselekményből származó vagyonnal gazdagodott, és fennállnak a vagyonelkobzás feltételei. Ez a korábban (2026-11-13) lefoglalt, kb. 6,46 milliárd forintos készpénzen FELÜLI, további vagyonelem; a kettő együtt kb. 15,5 milliárd forint értékű, ideiglenesen zárolt/lefoglalt vagyon. FONTOS: ez mindkét esetben IDEIGLENES vagyonzár/biztosítási intézkedés, NEM jogerős vagyonelkobzás vagy az államhoz véglegesen visszakerült összeg — a confirmed_recovered_huf ezért továbbra is 0, a status (under_investigation) nem változik. Legalább öt független sajtóforrás (Index, 444.hu, HVG, Portfolio, Euronews) egyezően számol be 2026-11-21-i dátummal. (Korábbi megjegyzések megőrizve, l. előző verzió.) FRISSÍTVE 2026-11-20 futás: a Központi Nyomozó Főügyészség indítványozta Seszták Miklós előzetes letartóztatásának további három hónappal történő meghosszabbítását; egy harmadik gyanúsított (ügyvéd) esetében bűnügyi felügyeletet (elektronikus nyomkövetést) indítványoztak. Ugyanezen a napon a TV2 (az mnvvh.hu közvetítésével) arról számolt be, hogy egy Nógrád megyei erdő és egy gazdasági épület — amelyeket korábban a lefoglalt készpénz esetleges rejtekhelyeként azonosítottak — Fabó György üzletember érdekeltségéhez köthető, nem feltétlenül Seszták Miklóshoz; a hatóságok a pontos tulajdonjogi hovatartozást nem erősítették meg. Ez tovább erősíti a korábban (2026-11-14/18) már jelzett bizonytalanságot a lefoglalt kb. 6,46 milliárd forintos készpénz pontos tulajdonosáról. Az alleged_amount_huf (12,6 Mrd Ft) és a confirmed_recovered_huf (0) nem változott. (Korábbi megjegyzések megőrizve, l. előző verzió.)",
    "id": "reported-sesztak-miklos-korrupcio-2026-09",
    "first_seen_at": "2026-09-28T15:02:40+00:00",
-   "updated_at": "2026-12-05T11:01:34+00:00"
+   "updated_at": "2026-12-10T15:59:54+00:00"
   },
   {
    "alleged_amount_huf": null,
@@ -5243,42 +5268,44 @@
  },
  "last_run": {
   "errors": [
+   "Ez a futás kb. 5 órával a legutóbbi (2026-12-10 11:55–12:10-es) futás után indult; legalább 16 tematikus WebSearch (feljelentés/közpénz, megtakarítás, visszaszerzés, uniós forrás megérkezése/elvesztése, túlárazás, pazarlás-kontextus, adófizetők pénze, RRF decemberi kifizetés, N+2 forrásvesztés) nem hozott fel új, az adattárban még nem szereplő, a felvételi kritériumoknak megfelelő tényt — minden találat már rögzített ügy részletezése, a figyelt listán kívüli, vagy nem felel meg a felvételi szabályoknak.",
+   "A 444.hu 2026-11-18-i cikke Orbán Viktor korábbi miniszterelnök külföldi meccsnézéseinek 280+ millió forintos (2016–2026 közötti, KKM-adatközlés alapján) költségéről szól; sem feljelentés, sem hatósági vizsgálat nem kapcsolódik hozzá, csak adatközlés — a felvételi szabály szerint (nincs jelenlegi megtakarítás/visszaszerzés-esemény és nincs feljelentés) nem került fel sem az items, sem a reported_cases kollekcióba.",
+   "Az RRF/kohéziós EU-forrás (eu-forras-megallapodas-2026-05) tekintetében nem található megerősítés tényleges decemberi kifizetésről vagy a 2026 év végi N+2-határidő szerinti újabb forrásvesztésről; mindkét kérdés még nyitott, a received_huf és a lost_items mezők változatlanok.",
    "Az ÁKK hivatalos statisztikai oldala (akk.hu) ebben a futásban sem volt közvetlenül lekérhető; az államadósság értéke változatlanul a 2026-07-31-i (Magyar Nemzet/ÁKK-adatra hivatkozó) állapotot tükrözi.",
-   "A kormany.hu/atlathato/feljelentes oldal teljes listája (68 ügy, 4069 Mrd Ft) átnézve: minden egyedi tétel (feljelentések, visszafizetések, meg nem valósult kiadások) már szerepel az adattárban, nem volt szükség frissítésre.",
-   "A legalább 12 tematikus WebSearch (megtakarítás, visszaszerzés, EU-forrás, elveszett uniós forrás, feljelentés/túlrárazás, adófizetők pénze, pazérlás-kontextus) nem hozott fel új, az adattárban még nem szereplő, a felvételi kritériumoknak megfelelő tényt; a legtöbb találat régebbi (2026 tavasz-ősz) vagy már rögzített ügy volt.",
-   "Egyetlen érdemi, függetlenül megerősített újdonság: Stofa György (az MNB-alapítványi ügy körözött gyanúsítottja) 2026. december 9-i moszkvai elfogása (444.hu, Portfolio.hu, Index.hu) — eljárási fejlemény, a reported-mnb-matolcsy-alapitvanyok-2026-09 tétel verification_notes mezőjében rögzítve, összeg/státusz nem változott.",
-   "Az mnvvh.hu egy másik állítása (egy volt országgyűlési képviselő gyanúsítotti kihallgatása a Seszták-ügyben) független sajóforrással nem volt megerősíthető ebben a futásban, ezért a forrás-hitelességi szabály szerint nem került be az adattárba; követendő egy következő futásban.",
-   "Az MNB december 10-i hivatalos EUR/HUF fixingje nem volt megbízhatóan azonosítható ebben a futásban; a december 9-i érték maradt érvényben.",
-   "Az RRF/kohéziós EU-forrás tekintetében (eu-forras-megallapodas-2026-05) nem található megerősítés tényleges decemberi kifizetésről; a received_huf mező változatlanul 0."
+   "A macro_snapshots kollekcióban már van egy mai (2026-12-10T05-59) friss pillanatkép egy korábbi, ugyanazon napi futásból; ebben a futásban nem készült új, duplikált macro_snapshots dokumentum.",
+   "GitHub: a #74 pull request (claude/fervent-darwin-1ndfld ágról, a 2026-12-10 11:55-ös futásból) továbbra is nyitva és emberi mergelésre vár (https://github.com/Hujberr/vagyonvisszaszerzes/pull/74); mivel ebben a futásban nem történt adatbázis-változás, nincs mit supersede-elni, ezért a PR-t nem zártam le."
   ],
   "eu_lost_items_new": 0,
-  "finished_at": "2026-12-10T07:10:00+01:00",
+  "finished_at": "2026-12-10T17:10:00+01:00",
   "items_duplicate": 0,
   "items_found_total": 0,
   "items_needs_review": 0,
   "items_new": 0,
   "reported_cases_new": 0,
-  "reported_cases_updated": 1,
+  "reported_cases_updated": 0,
   "sources_checked": [
-   "kormany.hu/atlathato/feljelentes (hivatalos, teljes lista ellenőrizve: 68 ügy fejléc / 63 tételesen felsorolva, 4069 Mrd Ft, 74,0 Mrd Ft visszafizetve/megtakarítva — változatlan a 2026-12-02-i állapothoz képest, minden egyedi tétel már szerepel az adattárban)",
-   "mnvvh.hu/hirek (Seszták-ügy: volt országgyűlési képviselő gyanúsként kihallgatása — független sajóforrással nem megerősíthető, nem rögzítve; Stofa György moszkvai elfogásának említése, függetlenül megerősítve)",
-   "ugyeszseg.hu/kozponti-nyomozo-fougyeszseg (nincs új, közpenzügyi tétel)",
-   "k-monitor.hu (WebSearch, site: operátor nem adott közvetlen domain-találatot)",
-   "hirkereso.hu (WebSearch nem adott közvetlen domain-találatot)",
-   "24.hu",
+   "kormany.hu/atlathato/feljelentes (hivatalos, WebFetch: 68 ügy, 4069 Mrd Ft, 74,0 Mrd Ft visszafizetve/megtakarítva, 2026-12-02-i állapot — változatlan a 2026-12-10 11:55-ös futáshoz képest, minden tétel már szerepel az adattárban)",
+   "mnvvh.hu/hirek (legújabb tétel 2026-12-09 — Tállai András kihallgatása, Stofa György moszkvai elfogása, mindkettő korábbi futásban már rögzítve)",
    "444.hu",
+   "telex.hu",
+   "index.hu",
+   "portfolio.hu",
+   "hvg.hu",
+   "economx.hu",
+   "infostart.hu",
+   "privatbankar.hu",
+   "origo.hu",
+   "vg.hu",
+   "nepszava.hu",
+   "mfor.hu",
+   "24.hu",
    "168.hu",
-   "atlatszo.hu",
    "demokrata.hu",
    "direkt36.hu",
-   "economx.hu",
    "es.hu",
    "forbes.hu",
    "g7.hu",
    "hirtv.hu",
-   "hvg.hu",
-   "index.hu",
-   "infostart.hu",
    "jelen.media",
    "klubradio.hu",
    "magyarhang.org",
@@ -5287,31 +5314,37 @@
    "makronom.hu",
    "mandiner.hu",
    "media1.hu",
-   "mfor.hu",
    "merce.hu",
    "mti.hu",
-   "nepszava.hu",
-   "origo.hu",
-   "penzcentrum.hu",
-   "portfolio.hu",
-   "privatbankar.hu",
    "szabadeuropa.hu",
-   "telex.hu",
    "trendfm.hu",
    "ujegyenloseg.hu",
    "valaszonline.hu",
-   "vg.hu",
    "partizan.hu",
    "okoshir.hu",
    "szmo.hu",
-   "mnb.hu/arfolyamok",
-   "ksh.hu (sajtón keresztül)",
-   "akk.hu (sajtón keresztül)"
+   "K-Monitor/hirkereso.hu (WebSearch, nem adott új, azonosítható ügyet)"
   ],
-  "started_at": "2026-12-10T05:59:00+01:00",
-  "id": "2026-12-10T05-59"
+  "started_at": "2026-12-10T16:55:00+01:00",
+  "id": "2026-12-10T16-55"
  },
  "run_history": [
+  {
+   "finished_at": "2026-12-10T17:10:00+01:00",
+   "started_at": "2026-12-10T16:55:00+01:00",
+   "items_new": 0,
+   "reported_cases_new": 0,
+   "reported_cases_updated": 0,
+   "eu_lost_items_new": 0
+  },
+  {
+   "finished_at": "2026-12-10T12:10:00+01:00",
+   "started_at": "2026-12-10T11:55:00+01:00",
+   "items_new": 0,
+   "reported_cases_new": 0,
+   "reported_cases_updated": 1,
+   "eu_lost_items_new": 0
+  },
   {
    "finished_at": "2026-12-10T07:10:00+01:00",
    "started_at": "2026-12-10T05:59:00+01:00",
@@ -6095,74 +6128,34 @@
    "reported_cases_new": 0,
    "reported_cases_updated": 0,
    "eu_lost_items_new": 0
-  },
-  {
-   "finished_at": "2026-11-07T12:40:00+01:00",
-   "started_at": "2026-11-07T11:55:00+01:00",
-   "items_new": 0,
-   "reported_cases_new": 1,
-   "reported_cases_updated": 0,
-   "eu_lost_items_new": 0
-  },
-  {
-   "finished_at": "2026-11-07T06:30:00+01:00",
-   "started_at": "2026-11-07T05:56:00+01:00",
-   "items_new": 1,
-   "reported_cases_new": 0,
-   "reported_cases_updated": 0,
-   "eu_lost_items_new": 0
   }
  ],
  "run_summary": {
-  "run_id": "2026-12-10T05:02:12+00:00",
-  "new": 2,
+  "run_id": "2026-12-10T15:59:54+00:00",
+  "new": 0,
   "modified": 0,
-  "confirmed_only": 7,
-  "touched": 9,
+  "confirmed_only": 1,
+  "touched": 1,
   "pending_review": 4,
   "by_section": {
    "items": {
     "new": 0,
     "modified": 0,
-    "confirmed_only": 1
+    "confirmed_only": 0
    },
    "reported_cases": {
-    "new": 2,
+    "new": 0,
     "modified": 0,
-    "confirmed_only": 6
+    "confirmed_only": 1
    }
   },
-  "new_ids": [
-   "r:reported-javitointezetek-tokol-szirmabesenyo-2026-12",
-   "r:reported-nepkonyha-afacsalas-nav-2026-12"
-  ],
+  "new_ids": [],
   "modified_ids": [],
   "confirmed_ids": [
-   "i:eu-forras-megallapodas-2026-05",
-   "r:reported-dunaujvarosi-egyetem-zaev-felujitas-2026-12",
-   "r:reported-elios-tiborcz-nyomozas-ujrainditas-2026-12",
-   "r:reported-fudan-tudasert-alapitvany-kbm-2026-12",
-   "r:reported-hm-butor-stofa-szentgyorgyi-2026-11",
-   "r:reported-merkely-kinavix-2026-09",
-   "r:reported-mnb-matolcsy-alapitvanyok-2026-09"
+   "r:reported-sesztak-miklos-korrupcio-2026-09"
   ]
  },
  "run_summary_history": [
-  {
-   "run_id": "2026-10-29T11:01:35+00:00",
-   "by_section": {
-    "items": {
-     "new": 0,
-     "modified": 0,
-     "confirmed_only": 0
-    },
-    "reported_cases": {
-     "new": 0,
-     "modified": 0,
-     "confirmed_only": 0
-    }
-   }
-  },
   {
    "run_id": "2026-10-29T16:19:24+00:00",
    "by_section": {
@@ -7645,6 +7638,21 @@
      "new": 2,
      "modified": 0,
      "confirmed_only": 6
+    }
+   }
+  },
+  {
+   "run_id": "2026-12-10T15:59:54+00:00",
+   "by_section": {
+    "items": {
+     "new": 0,
+     "modified": 0,
+     "confirmed_only": 0
+    },
+    "reported_cases": {
+     "new": 0,
+     "modified": 0,
+     "confirmed_only": 1
     }
    }
   }
