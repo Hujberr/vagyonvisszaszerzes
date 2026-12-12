@@ -1,6 +1,6 @@
 {
  "schema_version": 1,
- "generated_at": "2026-12-12T11:01:42+00:00",
+ "generated_at": "2026-12-12T16:01:16+00:00",
  "summary": {
   "megtakaritas_verified_huf": 2996290700000,
   "visszaszerzes_verified_huf": 1638219300000,
@@ -2094,8 +2094,8 @@
    "subject": "Büntetés-végrehajtási főtisztek — gyanús közbeszerzés egy állami tulajdonú kft.-nél",
    "verification_notes": "ÚJ TÉTEL (2026-12-12-es futás, hirkereso.hu lapszemléjén keresztül azonosítva). Legalább négy-öt független sajtóforrás (Telex, 444.hu, Esti Hírlap, Sunshine.hu, Zsaruhírek, Origo, Hírnavigátor) egyezően számol be a 2026-12-09-i rendőrségi akcióról, amelyet a BRFK 2026-12-11-én hozott nyilvánosságra. A Nemzeti Védelmi Szolgálat (NVSz) feljelentésére indult nyomozás; konkrét gyanúsított neve, az érintett állami kft. neve és a vagyoni hátrány összege a cikkekben nem szerepel. Nem szerepel a kormany.hu/atlathato/feljelentes hivatalos listáján (2026-12-12-i ellenőrzés szerint, a lista 2026-12-02 óta változatlan, 68 ügy/4069 Mrd Ft), mivel ez a Nemzeti Védelmi Szolgálat feljelentésére indult rendőrségi eljárás, nem kormányzati/minisztériumi feljelentés. Tényleges, az államhoz visszakerült vagyon nincs.",
    "id": "reported-bv-fotisztek-kozbeszerzes-2026-12",
-   "updated_at": "2026-12-12T11:01:42+00:00",
-   "first_seen_at": "2026-12-12T11:01:42+00:00"
+   "first_seen_at": "2026-12-12T11:01:42+00:00",
+   "updated_at": "2026-12-12T11:01:42+00:00"
   },
   {
    "additional_sources": [
@@ -2930,8 +2930,8 @@
    "subject": "Hatvanpuszta-projekt — Hadházy Ákos feljelentése az NVVH-nál",
    "verification_notes": "ÚJ TÉTEL (2026-12-11-es futás, hirkereso.hu lapszemléjén keresztül azonosítva). Egyetlen közvetlen sajtóforrásból (Economx, Hadházy Ákos Facebook-bejegyzése alapján) ismert eddig; második, független forrásra vár. Hadházy nem nevez meg formális gyanúsítottakat, a leírás Orbán Viktor apjára (Orbán Győző) és Mészáros Lőrincre vonatkozó állításokra épül; az állítások a feljelentő saját, nem hatóság által megerősített állításai. A hatvanpusztai birtokkal kapcsolatban korábban (2025-ben) más jellegű (műemlékrombolási) feljelentést is tett Hadházy, azt a hatóságok elutasították — ez a mostani feljelentés új, költségvetési csalás/hűtlen kezelés gyanújára és az NVVH hatáskörére épül, nem azonos a korábbi üggyel. Nem szerepel a kormany.hu/atlathato/feljelentes hivatalos listáján (ez magánszemély feljelentésére induló, az NVVH-hoz benyújtott ügy, nem kormányzati/minisztériumi feljelentés).",
    "id": "reported-hatvanpuszta-hadhazy-nvvh-2026-12",
-   "updated_at": "2026-12-12T11:01:42+00:00",
-   "first_seen_at": "2026-12-12T11:01:42+00:00"
+   "first_seen_at": "2026-12-12T11:01:42+00:00",
+   "updated_at": "2026-12-12T11:01:42+00:00"
   },
   {
    "additional_sources": [
@@ -5324,34 +5324,38 @@
  },
  "last_run": {
   "errors": [
-   "Ez a futás egy, ugyanazon a napon (2026-12-12 05:58) korábban lezajlott, önálló futás UTÁN történt — az a korábbi futás már elkészítette a mai makro-pillanatképet (2026-12-12T05-58) és egy nyitott GitHub PR-t (#79, branch claude/fervent-darwin-djhf13), items_new/reported_cases_new=0 eredménnyel. Ebben a futásban nem készült új macro_snapshots dokumentum, mert nem jelent meg újabb hivatalos publikáció a mai korábbi pillanatkép óta — az aznapi duplikáció elkerülése érdekében (korábbi futások bevett gyakorlata szerint) a meglévő 2026-12-12T05-58 dokumentum maradt érvényben.",
-   "ÚJ TALÁLAT, amit a korábbi (05:58-as) mai futás még nem talált meg: 2026. december 9-i rendőrségi akció (11 helyszínes házkutatás) büntetés-végrehajtási főtiszteknél, gyanús állami közbeszerzés ügyében (BRFK, a Nemzeti Védelmi Szolgálat feljelentésére) — felvéve reported-bv-fotisztek-kozbeszerzes-2026-12 néven.",
-   "Az ECOFIN 2026-12-11-i túlzotthiány-eljárási megállapítása (Magyarország nem felelt meg az ajánlásnak) a felhasználói kategorizálás szerint nem minősül EU-forrás megszerzésének/elvesztésének (a szankció legfeljebb 2027-től javasolható, 2028-tól alkalmazható, és nem EU-forrás kifizetéséről/visszavonásáról szól), ezért nem került be új tételként.",
-   "A 2026. november 20-i RRF 10 Mrd EUR-os részleges jóváhagyás tényleges decemberi kifizetése ebben a futásban sem volt megerősíthető; a már rögzített eu-forras-megallapodas-2026-05 tétel verification_notes-ja ezt már jelzi, nem indokolt új tétel."
+   "Ez a futás egy, ugyanazon a napon korábban (2026-12-12 11:35–12:00) lezajlott futás után történt, amely már megtalálta és rögzítette a legfrissebb ismert fejleményt (BV-főtisztek közbeszerzési ügye). Ebben a futásban nem jelent meg új, az adattárban még nem szereplő tény — minden talált cikk korábbi (2026 szeptember–december eleji) eseményről szólt, amely már rögzítve van.",
+   "Nem készült új macro_snapshots dokumentum, mert a legutóbbi (2026-12-12T05-58) pillanatkép óta nem jelent meg újabb hivatalos publikáció (KSH/MNB/PM) — a napon belüli duplikáció elkerülése érdekében a meglévő dokumentum maradt érvényben.",
+   "hirkereso.hu főoldalán nem volt külön 'Politika' rovat azonosítható; csak a Gazdaság rovat volt lekérhető."
   ],
   "eu_lost_items_new": 0,
-  "finished_at": "2026-12-12T12:00:00+01:00",
+  "finished_at": "2026-12-12T16:59:00+01:00",
   "items_duplicate": 0,
   "items_found_total": 0,
   "items_needs_review": 0,
   "items_new": 0,
-  "reported_cases_new": 1,
+  "reported_cases_new": 0,
   "reported_cases_updated": 0,
   "sources_checked": [
    "kormany.hu/atlathato/feljelentes (hivatalos, WebFetch: 68 ügy, 4069 Mrd Ft, 74,0 Mrd Ft visszafizetve/megtakarítva, 2026-12-02-i állapot — változatlan, egyezik a reported-osszesito-2026-09 tétellel)",
-   "hirkereso.hu (Gazdaság rovat, 2026-12-12-i állapot)",
-   "mnvvh.hu/hirek",
-   "ugyeszseg.hu/category/hirek/kozponti-nyomozo-fougyeszseg",
-   "K-Monitor (WebSearch, site: operátor nem adott közvetlen domain-találatot)",
-   "WebSearch (feljelentés/közpénz, megtakarítás, vagyonvisszaszerzés, EU-forrás megérkezése, elveszett uniós forrás/decommitment, túlárazás/közbeszerzés, spórolt az állam témakörökben, több mint 10 célzott kereséssel)",
-   "index.hu",
-   "444.hu",
-   "telex.hu"
+   "mnvvh.hu/hirek (Seszták/Tállai kihallgatás, Stofa György moszkvai elfogása, BRFK-házkutatás — mindegyik már korábbi futásokban rögzítve)",
+   "ugyeszseg.hu/category/hirek/kozponti-nyomozo-fougyeszseg (Matolcsy-ügy letartóztatás-meghosszabbítás — már a reported-mnb-matolcsy-alapitvanyok-2026-09 tételben rögzítve)",
+   "K-Monitor (WebSearch, site: operátor csak egy Telex-cikkre mutatott, a Tisza-adó konzultáció ügyében — már rögzítve)",
+   "hirkereso.hu (Gazdaság rovat — nem talált új, azonosítható tényt; a Politika rovat nem volt elérhető a lapon)",
+   "WebSearch (legalább 10 tematikus kereséssel: feljelentés/közpénz, vagyonvisszaszerzés, megtakarítás, EU-forrás megérkezése, elveszett uniós forrás/decommitment, túlárazás/közbeszerzés, adófizetői pénz/Fidesz-pazarlás, spórolt az állam/PPP-kiváltás, mai (12-11/12-i) cikkek célzott keresése)"
   ],
-  "started_at": "2026-12-12T11:35:00+01:00",
-  "id": "2026-12-12T12-00"
+  "started_at": "2026-12-12T16:55:00+01:00",
+  "id": "2026-12-12T16-55"
  },
  "run_history": [
+  {
+   "finished_at": "2026-12-12T16:59:00+01:00",
+   "started_at": "2026-12-12T16:55:00+01:00",
+   "items_new": 0,
+   "reported_cases_new": 0,
+   "reported_cases_updated": 0,
+   "eu_lost_items_new": 0
+  },
   {
    "finished_at": "2026-12-12T12:00:00+01:00",
    "started_at": "2026-12-12T11:35:00+01:00",
@@ -6143,22 +6147,14 @@
    "reported_cases_new": 0,
    "reported_cases_updated": 0,
    "eu_lost_items_new": 0
-  },
-  {
-   "finished_at": "2026-11-09T12:40:00+01:00",
-   "started_at": "2026-11-09T11:58:00+01:00",
-   "items_new": 0,
-   "reported_cases_new": 0,
-   "reported_cases_updated": 0,
-   "eu_lost_items_new": 0
   }
  ],
  "run_summary": {
-  "run_id": "2026-12-12T11:01:42+00:00",
-  "new": 2,
-  "modified": 1,
-  "confirmed_only": 2,
-  "touched": 5,
+  "run_id": "2026-12-12T16:01:16+00:00",
+  "new": 0,
+  "modified": 0,
+  "confirmed_only": 0,
+  "touched": 0,
   "pending_review": 4,
   "by_section": {
    "items": {
@@ -6167,39 +6163,16 @@
     "confirmed_only": 0
    },
    "reported_cases": {
-    "new": 2,
-    "modified": 1,
-    "confirmed_only": 2
+    "new": 0,
+    "modified": 0,
+    "confirmed_only": 0
    }
   },
-  "new_ids": [
-   "r:reported-bv-fotisztek-kozbeszerzes-2026-12",
-   "r:reported-hatvanpuszta-hadhazy-nvvh-2026-12"
-  ],
-  "modified_ids": [
-   "r:reported-e-ing-ingatlan-nyilvantartas-2026-09"
-  ],
-  "confirmed_ids": [
-   "r:reported-csadi-misszio-orban-gaspar-2026-04",
-   "r:reported-sesztak-miklos-korrupcio-2026-09"
-  ]
+  "new_ids": [],
+  "modified_ids": [],
+  "confirmed_ids": []
  },
  "run_summary_history": [
-  {
-   "run_id": "2026-10-29T16:19:24+00:00",
-   "by_section": {
-    "items": {
-     "new": 0,
-     "modified": 0,
-     "confirmed_only": 0
-    },
-    "reported_cases": {
-     "new": 0,
-     "modified": 0,
-     "confirmed_only": 2
-    }
-   }
-  },
   {
    "run_id": "2026-10-30T05:01:52+00:00",
    "by_section": {
@@ -7682,6 +7655,21 @@
      "new": 2,
      "modified": 1,
      "confirmed_only": 2
+    }
+   }
+  },
+  {
+   "run_id": "2026-12-12T16:01:16+00:00",
+   "by_section": {
+    "items": {
+     "new": 0,
+     "modified": 0,
+     "confirmed_only": 0
+    },
+    "reported_cases": {
+     "new": 0,
+     "modified": 0,
+     "confirmed_only": 0
     }
    }
   }
