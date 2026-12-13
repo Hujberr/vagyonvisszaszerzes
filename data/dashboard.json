@@ -1,6 +1,6 @@
 {
  "schema_version": 1,
- "generated_at": "2026-12-12T16:01:16+00:00",
+ "generated_at": "2026-12-13T05:00:04+00:00",
  "summary": {
   "megtakaritas_verified_huf": 2996290700000,
   "visszaszerzes_verified_huf": 1638219300000,
@@ -5108,7 +5108,7 @@
    "url": "https://magyarnemzet.hu/gazdasag/2026/09/allamadossag-novekedes"
   },
   "allamadossag_huf": 65716000000000,
-  "collected_at": "2026-12-12T05:58:00+01:00",
+  "collected_at": "2026-12-13T05:55:00+01:00",
   "elozo": {
    "allamadossag": {
     "period": null,
@@ -5213,18 +5213,18 @@
     "key": "eur_huf",
     "label_en": "Official EUR/HUF rate (MNB)",
     "label_hu": "Euró hivatalos árfolyama (MNB)",
-    "note_en": "The 10-12 December fixing could not be reliably confirmed (12 Dec is a Saturday, no new fixing); latest known value kept.",
-    "note_hu": "A december 10-12-i fixing e futás idején sem volt megbízhatóan azonosítható (december 12. szombat, nincs új fixing), a legutóbbi ismert érték maradt érvényben.",
-    "period": "2026-12-09",
-    "prev_period": "2026-12-08",
-    "prev_value": 368.57,
+    "note_en": "The official USD rate on the same day was 339.83 Ft/USD.",
+    "note_hu": "A dollár hivatalos MNB-árfolyama ugyanezen a napon 339,83 Ft/USD volt.",
+    "period": "2026-12-11",
+    "prev_period": "2026-12-09",
+    "prev_value": 368.19,
     "source": {
      "name": "MNB hivatalos árfolyamok",
-     "publish_date": "2026-12-09",
+     "publish_date": "2026-12-11",
      "url": "https://www.mnb.hu/arfolyamok"
     },
     "unit": "Ft/EUR",
-    "value": 368.19
+    "value": 368.31
    },
    {
     "key": "brutto_atlagkereset",
@@ -5320,34 +5320,52 @@
    "publish_date": "2026-09-22",
    "url": "https://www.portfolio.hu/gazdasag/20260922/itt-az-mnb-uj-elorejelzese-hiaba-a-nemzetkozi-kockazatok-mersekelt-marad-az-idei-inflacio-864484"
   },
-  "id": "2026-12-12T05-58"
+  "id": "2026-12-13T05-55"
  },
  "last_run": {
   "errors": [
-   "Ez a futás egy, ugyanazon a napon korábban (2026-12-12 11:35–12:00) lezajlott futás után történt, amely már megtalálta és rögzítette a legfrissebb ismert fejleményt (BV-főtisztek közbeszerzési ügye). Ebben a futásban nem jelent meg új, az adattárban még nem szereplő tény — minden talált cikk korábbi (2026 szeptember–december eleji) eseményről szólt, amely már rögzítve van.",
-   "Nem készült új macro_snapshots dokumentum, mert a legutóbbi (2026-12-12T05-58) pillanatkép óta nem jelent meg újabb hivatalos publikáció (KSH/MNB/PM) — a napon belüli duplikáció elkerülése érdekében a meglévő dokumentum maradt érvényben.",
-   "hirkereso.hu főoldalán nem volt külön 'Politika' rovat azonosítható; csak a Gazdaság rovat volt lekérhető."
+   "hirkereso.hu és k-monitor.hu közvetlen site: keresése nem adott releváns, az oldalról származó találatot (keresőmotor-korlátozás), ezért kizárólag tematikus WebSearch lekérdezésekkel és a már ismert cikkek nyomán végeztük az ellenőrzést.",
+   "Az ügyészség (ugyeszseg.hu) hírfolyama a lekéréskor legfrissebbként 2026-11-19-i bejegyzést mutatott; nem zárható ki, hogy a lap gyorsabban frissül, mint amit a lekérés mutatott."
   ],
   "eu_lost_items_new": 0,
-  "finished_at": "2026-12-12T16:59:00+01:00",
+  "finished_at": "2026-12-13T06:40:00+01:00",
   "items_duplicate": 0,
   "items_found_total": 0,
   "items_needs_review": 0,
   "items_new": 0,
+  "notes": "Ebben a (napi, kb. 23 órával az előző futás után érkező) futásban kiterjedt keresés (10+ tematikus WebSearch lekérdezés az 1. lépés szerinti kulcsszavakkal és portálokkal, plusz a kötelező kiegészítő források) nem talált olyan tényleges megtakarítási/visszaszerzési/EU-forrás eseményt vagy feljelentett közpénzügyet, amely még nem szerepelne az adattárban, és a kormany.hu hivatalos oldal tartalma (68 ügy, 4069 Mrd Ft, 74,0 Mrd Ft visszafizetve/megtakarítva) változatlan a 2026-12-02-i, már rögzített állapothoz képest. Egyetlen érdemi frissítés történt: az EUR/HUF MNB-árfolyam (368,31 Ft/EUR, 2026-12-11) rögzítve az új macro_snapshots dokumentumban.",
   "reported_cases_new": 0,
   "reported_cases_updated": 0,
   "sources_checked": [
-   "kormany.hu/atlathato/feljelentes (hivatalos, WebFetch: 68 ügy, 4069 Mrd Ft, 74,0 Mrd Ft visszafizetve/megtakarítva, 2026-12-02-i állapot — változatlan, egyezik a reported-osszesito-2026-09 tétellel)",
-   "mnvvh.hu/hirek (Seszták/Tállai kihallgatás, Stofa György moszkvai elfogása, BRFK-házkutatás — mindegyik már korábbi futásokban rögzítve)",
-   "ugyeszseg.hu/category/hirek/kozponti-nyomozo-fougyeszseg (Matolcsy-ügy letartóztatás-meghosszabbítás — már a reported-mnb-matolcsy-alapitvanyok-2026-09 tételben rögzítve)",
-   "K-Monitor (WebSearch, site: operátor csak egy Telex-cikkre mutatott, a Tisza-adó konzultáció ügyében — már rögzítve)",
-   "hirkereso.hu (Gazdaság rovat — nem talált új, azonosítható tényt; a Politika rovat nem volt elérhető a lapon)",
-   "WebSearch (legalább 10 tematikus kereséssel: feljelentés/közpénz, vagyonvisszaszerzés, megtakarítás, EU-forrás megérkezése, elveszett uniós forrás/decommitment, túlárazás/közbeszerzés, adófizetői pénz/Fidesz-pazarlás, spórolt az állam/PPP-kiváltás, mai (12-11/12-i) cikkek célzott keresése)"
+   "kormany.hu/atlathato/feljelentes (hivatalos, 2026-12-02-i állapot, változatlan)",
+   "K-Monitor (WebSearch, site:k-monitor.hu kereséssel nem adott közvetlen találatot, a keresőmotor nem indexeli jól az oldalt; témakörben releváns cikkeket más forrásból találtunk)",
+   "mnvvh.hu/hirek",
+   "ugyeszseg.hu/category/hirek/kozponti-nyomozo-fougyeszseg/ (legfrissebb bejegyzés 2026-11-19, új közpénzügyi közlemény nem jelent meg)",
+   "hirkereso.hu (site: kereséssel nem sikerült közvetlenül elérni, helyette tematikus WebSearch kereséseket futtattunk)",
+   "24.hu",
+   "444.hu",
+   "telex.hu",
+   "hvg.hu",
+   "index.hu",
+   "portfolio.hu",
+   "economx.hu",
+   "infostart.hu",
+   "privatbankar.hu",
+   "vg.hu",
+   "mnb.hu/arfolyamok"
   ],
-  "started_at": "2026-12-12T16:55:00+01:00",
-  "id": "2026-12-12T16-55"
+  "started_at": "2026-12-13T05:55:00+01:00",
+  "id": "2026-12-13T05-55"
  },
  "run_history": [
+  {
+   "finished_at": "2026-12-13T06:40:00+01:00",
+   "started_at": "2026-12-13T05:55:00+01:00",
+   "items_new": 0,
+   "reported_cases_new": 0,
+   "reported_cases_updated": 0,
+   "eu_lost_items_new": 0
+  },
   {
    "finished_at": "2026-12-12T16:59:00+01:00",
    "started_at": "2026-12-12T16:55:00+01:00",
@@ -6139,18 +6157,10 @@
    "reported_cases_new": 1,
    "reported_cases_updated": 1,
    "eu_lost_items_new": 0
-  },
-  {
-   "finished_at": "2026-11-09T17:01:00+01:00",
-   "started_at": "2026-11-09T16:56:00+01:00",
-   "items_new": 1,
-   "reported_cases_new": 0,
-   "reported_cases_updated": 0,
-   "eu_lost_items_new": 0
   }
  ],
  "run_summary": {
-  "run_id": "2026-12-12T16:01:16+00:00",
+  "run_id": "2026-12-13T05:00:04+00:00",
   "new": 0,
   "modified": 0,
   "confirmed_only": 0,
@@ -6173,21 +6183,6 @@
   "confirmed_ids": []
  },
  "run_summary_history": [
-  {
-   "run_id": "2026-10-30T05:01:52+00:00",
-   "by_section": {
-    "items": {
-     "new": 0,
-     "modified": 0,
-     "confirmed_only": 0
-    },
-    "reported_cases": {
-     "new": 0,
-     "modified": 0,
-     "confirmed_only": 0
-    }
-   }
-  },
   {
    "run_id": "2026-10-30T11:03:40+00:00",
    "by_section": {
@@ -7660,6 +7655,21 @@
   },
   {
    "run_id": "2026-12-12T16:01:16+00:00",
+   "by_section": {
+    "items": {
+     "new": 0,
+     "modified": 0,
+     "confirmed_only": 0
+    },
+    "reported_cases": {
+     "new": 0,
+     "modified": 0,
+     "confirmed_only": 0
+    }
+   }
+  },
+  {
+   "run_id": "2026-12-13T05:00:04+00:00",
    "by_section": {
     "items": {
      "new": 0,
