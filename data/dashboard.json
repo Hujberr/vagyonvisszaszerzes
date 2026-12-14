@@ -1,13 +1,13 @@
 {
  "schema_version": 1,
- "generated_at": "2026-12-12T16:01:16+00:00",
+ "generated_at": "2026-12-14T05:02:28+00:00",
  "summary": {
   "megtakaritas_verified_huf": 2996290700000,
   "visszaszerzes_verified_huf": 1638219300000,
   "eu_forras_verified_huf": 8253210000000,
   "eu_forras_lost_huf": 730000000000,
   "items_count": 46,
-  "reported_cases_count": 101
+  "reported_cases_count": 103
  },
  "items": [
   {
@@ -3128,6 +3128,33 @@
   {
    "additional_sources": [
     {
+     "name": "Sunshine.hu",
+     "published_date": "2026-12-08",
+     "url": "https://sunshine.hu/kulonosen-nagy-vagyoni-hatranyt-okozo-hutlen-kezeles-gyanujaval-nyomoznak-a-julia-furdo-ugyeben"
+    }
+   ],
+   "alleged_amount_huf": 195000000,
+   "alleged_amount_text": "184 millió forintos támogatás plusz 11 millió forint kamat, összesen mintegy 195 millió forint",
+   "confirmed_recovered_huf": 0,
+   "description": "Különösen nagy vagyoni hátrányt okozó hűtlen kezelés gyanúja miatt nyomozás indult a nyíregyházi Júlia Fürdő felújításával és üzemeltetésével kapcsolatban. A Magyar Államkincstár a támogatási feltételek nem teljesülése miatt visszaköveteli a korábban folyósított, mintegy 184 millió forintos támogatást és 11 millió forint kamatot, az összeg azonban egyelőre sem az üzemeltető társaságtól, sem az önkormányzattól nem térült meg. A fürdő 2022 októbere óta, a magas energiaárak miatt zárva tart; a teljes felújítás becsült költsége mintegy 2,1 milliárd forint.",
+   "ministry": "Szabolcs-Szatmár-Bereg Vármegyei Főügyészség / rendőrségi nyomozás (országgyűlési képviselői feljelentésre; nem kormányzati/minisztériumi feljelentés)",
+   "recovered_item_id": null,
+   "report_date": "2026-12-08",
+   "report_source": {
+    "name": "ATV",
+    "published_date": "2026-12-12",
+    "url": "https://www.atv.hu/belfold/20261212/julia-furdo-nyomozas-hutlen-kezeles"
+   },
+   "status": "under_investigation",
+   "subject": "Nyíregyházi Júlia Fürdő felújítása és üzemeltetése — állami támogatás elszámolása",
+   "verification_notes": "ÚJ TÉTEL (2026-12-13 11:58-as futás, hirkereso.hu/WebSearch útján azonosítva). Az eredeti feljelentést Szakács Péter Lajos (tiszás) országgyűlési képviselő tette; az ATV szerint a feljelentés 2026.09.25-én érkezett a Szabolcs-Szatmár-Bereg Vármegyei Főügyészségre, a Sunshine.hu szerint a rendőrség 2026.12.08-án rendelte el a nyomozást — a két forrás eltérő hatóságot/dátumot közöl a nyomozás elindulásáról, ezért a report_date a Sunshine.hu szerinti, konkrétabb nyomozás-elrendelési dátumot tükrözi. Helyi/önkormányzati szintű ügy (Nyíregyháza), nem szerepel a kormany.hu/atlathato/feljelentes hivatalos listáján, mivel nem kormányzati/minisztériumi feljelentés. A Magyar Államkincstár által visszakövetelt összeg egyelőre nem térült meg sem az üzemeltetőtől, sem az önkormányzattól, ezért confirmed_recovered_huf=0.",
+   "id": "reported-julia-furdo-nyiregyhaza-2026-12",
+   "updated_at": "2026-12-14T05:02:28+00:00",
+   "first_seen_at": "2026-12-14T05:02:28+00:00"
+  },
+  {
+   "additional_sources": [
+    {
      "name": "Index",
      "published_date": "2026-10-16",
      "url": "https://index.hu/gazdasag/2026/10/16/kisfaludy-program-feljelentes-gazdasagi-es-energetikai-miniszterium-kapitany-istvan-tamogatas/"
@@ -4543,6 +4570,48 @@
    "updated_at": "2026-12-05T11:01:34+00:00"
   },
   {
+   "additional_sources": [
+    {
+     "name": "Telex",
+     "published_date": "2024-10-07",
+     "url": "https://telex.hu/belfold/2024/10/07/integritas-hatosag-raszorulo-szemelyeket-tamogato-operativ-program-koltsegvetesi-csalas"
+    },
+    {
+     "name": "HVG",
+     "published_date": "2024-10-07",
+     "url": "https://hvg.hu/itthon/20241007_integritas-hatosag-feljelentes-tularazas-szgyf-segelyek-unios-penzek"
+    },
+    {
+     "name": "Telex (nyomozás indul)",
+     "published_date": "2024-10-17",
+     "url": "https://telex.hu/gazdasag/2024/10/17/szgyf-csalas-integritas-hatosag"
+    },
+    {
+     "name": "Pénzcentrum",
+     "published_date": "2024-10-07",
+     "url": "https://www.penzcentrum.hu/vasarlas/20241007/erik-a-botrany-magyar-cegek-csaltak-el-tobb-10-milliard-forintot-raszorulokra-hivatkozva-1157500"
+    }
+   ],
+   "alleged_amount_huf": 10200000000,
+   "alleged_amount_text": "10,2 milliárd forint (két vizsgált projektnél feltárt túlárazás: a Halker Kft. vezette konzorcium 70%-os, kb. 7,6 milliárd forintos bruttó túlárazása, valamint a Káta-Mill Plusz Kft. 37%-os, kb. 2,6 milliárd forintos bruttó túlárazása)",
+   "confirmed_recovered_huf": 0,
+   "description": "Az Integritás Hatóság 2024 októberében közzétett vizsgálata szerint a rászoruló személyeket élelmiszercsomagokkal támogató uniós finanszírozású program (RSZTOP) négy vizsgált beszerzése közül kettőnél összesen mintegy 10,2 milliárd forint értékű túlárazást állapított meg: egyes tételeknél a cukrot a piaci ár négyszereséért, a tejet a négyszereséért számlázták ki. A hatóság bűnszervezetben elkövetett költségvetési csalás, pénzmosás, hanyag kezelés és versenyt korlátozó közbeszerzési megállapodás gyanújával tett feljelentést; becslése szerint a túlárazás miatt mintegy 1,4 millió élelmiszercsomaggal kevesebb jutott el a rászorulókhoz.",
+   "ministry": "Integritás Hatóság (önálló vizsgálat, nem kormányzati/minisztériumi feljelentés) — a közbeszerzést koordináló szerv: Szociális és Gyermekvédelmi Főigazgatóság (SZGYF)",
+   "recovered_item_id": null,
+   "report_date": "2024-10-07",
+   "report_source": {
+    "name": "444.hu",
+    "published_date": "2024-10-07",
+    "url": "https://444.hu/2024/10/07/tej-200-helyett-800-cukor-266-helyett-1036-forintert-elkepeszto-tularazasokat-talalt-feljelentest-tesz-az-integritas-hatosag"
+   },
+   "status": "under_investigation",
+   "subject": "Rászoruló Személyeket Támogató Operatív Program (RSZTOP) — élelmiszercsomagok túlárazott beszerzése",
+   "verification_notes": "ÚJ TÉTEL (2026-12-14 05:55-ös futás, WebSearch-en keresztül azonosított, régebbi — 2024 októberi — ügy, amely a korábbi futások adattárában még nem szerepelt). Legalább négy független sajtóforrás (444.hu, Telex, HVG, Pénzcentrum) egyezően számol be az Integritás Hatóság 2024-10-07-i bejelentéséről. A közbeszerzést a Szociális és Gyermekvédelmi Főigazgatóság (SZGYF) koordinálta; a hatóság jelentése nem vizsgálta az SZGYF felelősségét, csak a túlárazó cégekét. A Telex 2024-10-17-i cikke szerint nyomozást indítottak a cégek ellen; ennél újabb fejleményt (vádemelés, tényleges vagyonvisszaszerzés) ebben a futásban nem sikerült találni, ezért a confirmed_recovered_huf 0. Nem szerepel a kormany.hu/atlathato/feljelentes hivatalos listáján, mivel ez az Integritás Hatóság önálló, nem kormányzati/minisztériumi feljelentése. Megjegyzendő: az Integritás Hatóság jelenlegi elnöke (Biró Ferenc) ellen 2026 áprilisában egy másik, önálló (saját pénzügyi) ügyben emeltek vádat hűtlen kezelésért — ez nem kapcsolódik az RSZTOP-ügyhöz, nem keverendő össze vele.",
+   "id": "reported-rsztop-tularazas-2024",
+   "updated_at": "2026-12-14T05:02:28+00:00",
+   "first_seen_at": "2026-12-14T05:02:28+00:00"
+  },
+  {
    "additional_sources": [],
    "alleged_amount_huf": 23000000,
    "alleged_amount_text": "23 millió forint vissza nem térítendő állami támogatás (három részletben, 2025 szeptembere és 2026 februárja között)",
@@ -5108,7 +5177,7 @@
    "url": "https://magyarnemzet.hu/gazdasag/2026/09/allamadossag-novekedes"
   },
   "allamadossag_huf": 65716000000000,
-  "collected_at": "2026-12-12T05:58:00+01:00",
+  "collected_at": "2026-12-14T05:55:00+01:00",
   "elozo": {
    "allamadossag": {
     "period": null,
@@ -5213,18 +5282,18 @@
     "key": "eur_huf",
     "label_en": "Official EUR/HUF rate (MNB)",
     "label_hu": "Euró hivatalos árfolyama (MNB)",
-    "note_en": "The 10-12 December fixing could not be reliably confirmed (12 Dec is a Saturday, no new fixing); latest known value kept.",
-    "note_hu": "A december 10-12-i fixing e futás idején sem volt megbízhatóan azonosítható (december 12. szombat, nincs új fixing), a legutóbbi ismert érték maradt érvényben.",
-    "period": "2026-12-09",
-    "prev_period": "2026-12-08",
-    "prev_value": 368.57,
+    "note_en": "Could not confirm a later official rate this run; previous value retained.",
+    "note_hu": "E futásban nem sikerült megerősíteni későbbi (12-12/12-13-i) hivatalos árfolyamot, ezért az előző futásban rögzített érték maradt érvényben. A dollár hivatalos MNB-árfolyama ugyanezen a napon 339,83 Ft/USD volt.",
+    "period": "2026-12-11",
+    "prev_period": "2026-12-09",
+    "prev_value": 368.19,
     "source": {
      "name": "MNB hivatalos árfolyamok",
-     "publish_date": "2026-12-09",
+     "publish_date": "2026-12-11",
      "url": "https://www.mnb.hu/arfolyamok"
     },
     "unit": "Ft/EUR",
-    "value": 368.19
+    "value": 368.31
    },
    {
     "key": "brutto_atlagkereset",
@@ -5320,34 +5389,79 @@
    "publish_date": "2026-09-22",
    "url": "https://www.portfolio.hu/gazdasag/20260922/itt-az-mnb-uj-elorejelzese-hiaba-a-nemzetkozi-kockazatok-mersekelt-marad-az-idei-inflacio-864484"
   },
-  "id": "2026-12-12T05-58"
+  "id": "2026-12-14T05-55"
  },
  "last_run": {
   "errors": [
-   "Ez a futás egy, ugyanazon a napon korábban (2026-12-12 11:35–12:00) lezajlott futás után történt, amely már megtalálta és rögzítette a legfrissebb ismert fejleményt (BV-főtisztek közbeszerzési ügye). Ebben a futásban nem jelent meg új, az adattárban még nem szereplő tény — minden talált cikk korábbi (2026 szeptember–december eleji) eseményről szólt, amely már rögzítve van.",
-   "Nem készült új macro_snapshots dokumentum, mert a legutóbbi (2026-12-12T05-58) pillanatkép óta nem jelent meg újabb hivatalos publikáció (KSH/MNB/PM) — a napon belüli duplikáció elkerülése érdekében a meglévő dokumentum maradt érvényben.",
-   "hirkereso.hu főoldalán nem volt külön 'Politika' rovat azonosítható; csak a Gazdaság rovat volt lekérhető."
+   "ÁKK hivatalos statisztikai oldala (akk.hu) ebben a futásban sem volt elérhető közvetlen lekéréssel — változatlanul a másodlagos sajtóforrás (Magyar Nemzet) államadosság-adata maradt érvényben",
+   "A 2026-12-12/13-i hivatalos EUR/HUF árfolyam nem volt megbízhatóan megerősíthető websearch-csel, ezért az előző futásban rögzített 2026-12-11-i érték maradt érvényben",
+   "A KSH novemberi munkanélküliségi gyorstájékoztatója e futás idején még nem jelent meg",
+   "A kormany.hu/atlathato/feljelentes oldal tartalma változatlan maradt a 2026-12-02-i állapothoz képest (68 ügy, 4069 Mrd Ft, 74,0 Mrd Ft megtérült/megtakarított) — új vagy módosult tétel nem azonosítható"
   ],
   "eu_lost_items_new": 0,
-  "finished_at": "2026-12-12T16:59:00+01:00",
+  "finished_at": "2026-12-14T06:50:00+01:00",
   "items_duplicate": 0,
   "items_found_total": 0,
   "items_needs_review": 0,
   "items_new": 0,
-  "reported_cases_new": 0,
+  "reported_cases_new": 1,
   "reported_cases_updated": 0,
   "sources_checked": [
-   "kormany.hu/atlathato/feljelentes (hivatalos, WebFetch: 68 ügy, 4069 Mrd Ft, 74,0 Mrd Ft visszafizetve/megtakarítva, 2026-12-02-i állapot — változatlan, egyezik a reported-osszesito-2026-09 tétellel)",
-   "mnvvh.hu/hirek (Seszták/Tállai kihallgatás, Stofa György moszkvai elfogása, BRFK-házkutatás — mindegyik már korábbi futásokban rögzítve)",
-   "ugyeszseg.hu/category/hirek/kozponti-nyomozo-fougyeszseg (Matolcsy-ügy letartóztatás-meghosszabbítás — már a reported-mnb-matolcsy-alapitvanyok-2026-09 tételben rögzítve)",
-   "K-Monitor (WebSearch, site: operátor csak egy Telex-cikkre mutatott, a Tisza-adó konzultáció ügyében — már rögzítve)",
-   "hirkereso.hu (Gazdaság rovat — nem talált új, azonosítható tényt; a Politika rovat nem volt elérhető a lapon)",
-   "WebSearch (legalább 10 tematikus kereséssel: feljelentés/közpénz, vagyonvisszaszerzés, megtakarítás, EU-forrás megérkezése, elveszett uniós forrás/decommitment, túlárazás/közbeszerzés, adófizetői pénz/Fidesz-pazarlás, spórolt az állam/PPP-kiváltás, mai (12-11/12-i) cikkek célzott keresése)"
+   "kormany.hu/atlathato/feljelentes",
+   "k-monitor.hu (WebSearch)",
+   "hirkereso.hu",
+   "mnvvh.hu/hirek",
+   "ugyeszseg.hu/kozponti-nyomozo-fougyeszseg",
+   "Telex",
+   "444.hu",
+   "HVG",
+   "Index",
+   "Portfolio.hu",
+   "Economx",
+   "Infostart",
+   "Adozona",
+   "Penzcentrum",
+   "Privatbankar",
+   "Vilaggazdasag",
+   "444.hu/Direkt36",
+   "Atlatszo"
   ],
-  "started_at": "2026-12-12T16:55:00+01:00",
-  "id": "2026-12-12T16-55"
+  "started_at": "2026-12-14T05:55:00+01:00",
+  "id": "2026-12-14T05-55"
  },
  "run_history": [
+  {
+   "finished_at": "2026-12-14T06:50:00+01:00",
+   "started_at": "2026-12-14T05:55:00+01:00",
+   "items_new": 0,
+   "reported_cases_new": 1,
+   "reported_cases_updated": 0,
+   "eu_lost_items_new": 0
+  },
+  {
+   "finished_at": "2026-12-13T17:12:00+01:00",
+   "started_at": "2026-12-13T16:55:00+01:00",
+   "items_new": 0,
+   "reported_cases_new": 0,
+   "reported_cases_updated": 0,
+   "eu_lost_items_new": 0
+  },
+  {
+   "finished_at": "2026-12-13T11:58:00+01:00",
+   "started_at": "2026-12-13T05:50:00+01:00",
+   "items_new": 0,
+   "reported_cases_new": 1,
+   "reported_cases_updated": 0,
+   "eu_lost_items_new": 0
+  },
+  {
+   "finished_at": "2026-12-13T06:40:00+01:00",
+   "started_at": "2026-12-13T05:55:00+01:00",
+   "items_new": 0,
+   "reported_cases_new": 0,
+   "reported_cases_updated": 0,
+   "eu_lost_items_new": 0
+  },
   {
    "finished_at": "2026-12-12T16:59:00+01:00",
    "started_at": "2026-12-12T16:55:00+01:00",
@@ -6115,46 +6229,14 @@
    "reported_cases_new": 0,
    "reported_cases_updated": 0,
    "eu_lost_items_new": 0
-  },
-  {
-   "finished_at": "2026-11-10T17:40:00+01:00",
-   "started_at": "2026-11-10T16:00:00+01:00",
-   "items_new": 0,
-   "reported_cases_new": 0,
-   "reported_cases_updated": 2,
-   "eu_lost_items_new": 0
-  },
-  {
-   "finished_at": "2026-11-10T13:10:00+01:00",
-   "started_at": "2026-11-10T11:58:00+01:00",
-   "items_new": 0,
-   "reported_cases_new": 0,
-   "reported_cases_updated": 0,
-   "eu_lost_items_new": 0
-  },
-  {
-   "finished_at": "2026-11-10T06:04:00+01:00",
-   "started_at": "2026-11-10T05:56:00+01:00",
-   "items_new": 0,
-   "reported_cases_new": 1,
-   "reported_cases_updated": 1,
-   "eu_lost_items_new": 0
-  },
-  {
-   "finished_at": "2026-11-09T17:01:00+01:00",
-   "started_at": "2026-11-09T16:56:00+01:00",
-   "items_new": 1,
-   "reported_cases_new": 0,
-   "reported_cases_updated": 0,
-   "eu_lost_items_new": 0
   }
  ],
  "run_summary": {
-  "run_id": "2026-12-12T16:01:16+00:00",
-  "new": 0,
+  "run_id": "2026-12-14T05:02:28+00:00",
+  "new": 2,
   "modified": 0,
   "confirmed_only": 0,
-  "touched": 0,
+  "touched": 2,
   "pending_review": 4,
   "by_section": {
    "items": {
@@ -6163,31 +6245,19 @@
     "confirmed_only": 0
    },
    "reported_cases": {
-    "new": 0,
+    "new": 2,
     "modified": 0,
     "confirmed_only": 0
    }
   },
-  "new_ids": [],
+  "new_ids": [
+   "r:reported-julia-furdo-nyiregyhaza-2026-12",
+   "r:reported-rsztop-tularazas-2024"
+  ],
   "modified_ids": [],
   "confirmed_ids": []
  },
  "run_summary_history": [
-  {
-   "run_id": "2026-10-30T05:01:52+00:00",
-   "by_section": {
-    "items": {
-     "new": 0,
-     "modified": 0,
-     "confirmed_only": 0
-    },
-    "reported_cases": {
-     "new": 0,
-     "modified": 0,
-     "confirmed_only": 0
-    }
-   }
-  },
   {
    "run_id": "2026-10-30T11:03:40+00:00",
    "by_section": {
@@ -7668,6 +7738,21 @@
     },
     "reported_cases": {
      "new": 0,
+     "modified": 0,
+     "confirmed_only": 0
+    }
+   }
+  },
+  {
+   "run_id": "2026-12-14T05:02:28+00:00",
+   "by_section": {
+    "items": {
+     "new": 0,
+     "modified": 0,
+     "confirmed_only": 0
+    },
+    "reported_cases": {
+     "new": 2,
      "modified": 0,
      "confirmed_only": 0
     }
