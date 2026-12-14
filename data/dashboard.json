@@ -1,13 +1,13 @@
 {
  "schema_version": 1,
- "generated_at": "2026-12-14T11:01:36+00:00",
+ "generated_at": "2026-12-14T16:02:06+00:00",
  "summary": {
   "megtakaritas_verified_huf": 2996290700000,
   "visszaszerzes_verified_huf": 1638219300000,
   "eu_forras_verified_huf": 8253210000000,
   "eu_forras_lost_huf": 730000000000,
   "items_count": 46,
-  "reported_cases_count": 103
+  "reported_cases_count": 105
  },
  "items": [
   {
@@ -2005,6 +2005,33 @@
    "id": "reported-beloiannisz-fonyod-sportszallo-2026-10",
    "first_seen_at": "2026-10-01T15:13:55+00:00",
    "updated_at": "2026-11-06T11:37:02+00:00"
+  },
+  {
+   "additional_sources": [
+    {
+     "name": "Privátbankár.hu",
+     "published_date": "2026-12-14",
+     "url": "https://privatbankar.hu/cikkek/makro/magyar-peter-szavai-utan-szorul-a-hurok-egy-ujabb-ner-es-ceg-korul.html"
+    }
+   ],
+   "alleged_amount_huf": null,
+   "alleged_amount_text": "Összeg egyelőre nem ismert; a cég korábban 400 milliárd forintos keretszerződés nyertese volt a kórházak takarítására és üzemeltetésére.",
+   "confirmed_recovered_huf": 0,
+   "description": "Magyar Péter miniszterelnök bejelentette, hogy a kormány átvilágítja a kórházak takarítását és üzemeltetését végző B+N Referencia Zrt. (jelenleg B+N Magyarország) valamennyi szerződését: ahol a cég nem teljesített, kötbért hajtanak be, ahol jogsértést találnak, feljelentést tesznek.",
+   "ministry": "Egészségügyi Minisztérium / Miniszterelnökség",
+   "recovered_item_id": null,
+   "report_date": "2026-12-14",
+   "report_source": {
+    "name": "mfor.hu",
+    "published_date": "2026-12-14",
+    "url": "https://mfor.hu/cikkek/egeszsegugy/magyar-peter-bejelentette-elszamoltatjak-a-ner-egyik-oriasceget.html"
+   },
+   "status": "reported",
+   "subject": "B+N Referencia Zrt. kórházi takarítási/üzemeltetési szerződéseinek átvilágítása",
+   "verification_notes": "ÚJ TÉTEL 2026-12-14-es futás. A miniszterelnök 2026-12-14-i (hétfői) napirend előtti felszólalásában jelentette be az átvilágítást, konkrét ügyszám, összeg vagy tényleges feljelentés egyelőre nincs; példaként a Szent János Kórház szülészetén tapasztalt melegvíz-hiányt említette. A kötbér-behajtás a 2026. december 1-10. közötti időszakra is vonatkozik. Követendő a következő futásokban: derül-e ki konkrét összeg vagy történik-e tényleges feljelentés.",
+   "id": "reported-bn-referencia-korhaz-atvilagitas-2026-12",
+   "updated_at": "2026-12-14T16:02:06+00:00",
+   "first_seen_at": "2026-12-14T16:02:06+00:00"
   },
   {
    "additional_sources": [
@@ -4518,6 +4545,26 @@
    "updated_at": "2026-11-06T11:37:02+00:00"
   },
   {
+   "alleged_amount_huf": 2837000000,
+   "alleged_amount_text": "legalább 2,837 milliárd forint (137 millió forint 2018-as ingatlanvásárlás és 2,7 milliárd forint felújítási támogatás, utóbbi 185 millió forintos túllépéssel)",
+   "confirmed_recovered_huf": 0,
+   "description": "A NAV költségvetési csalás gyanúja miatt nyomozást indított egy, a Kereszténydemokrata Néppárt elnökévé választott politikushoz köthető alapítványi hálózat ingatlanügyeiben, köztük a zebegényi Dohánypavilon állami pénzből történt megvásárlásában és felújításában. A felújítás a tervezettnél 185 millió forinttal drágábban és három hónapos csúszással készült el.",
+   "ministry": "NAV (Nemzeti Adó- és Vámhivatal)",
+   "recovered_item_id": null,
+   "report_date": "2026-12-14",
+   "report_source": {
+    "name": "444.hu",
+    "published_date": "2026-12-14",
+    "url": "https://444.hu/2026/12/14/koltsegvetesi-csalas-gyanujaval-nyomoz-a-nav-a-retvari-kozeli-alapitvanyok-ingatlanbirodalmanal"
+   },
+   "status": "under_investigation",
+   "subject": "Rétvári Bence-közeli alapítványi hálózat dunakanyari ingatlanjai (zebegényi Dohánypavilon)",
+   "verification_notes": "ÚJ TÉTEL 2026-12-14-es futás. A NAV Közép-magyarországi Bűnügyi Igazgatósága a 444.hu megkeresésére erősítette meg a nyomozást. A cikk az érintett alapítványokat a szövegben nem nevesíti egyértelműen, csak címkeként (Dunakanyari Védegylet Alapítvány, Millenniumi Pavilon Alapítvány, Családháló Alapítvány); a hálózat összesen négy dunakanyari ingatlant birtokol (Zebegény 2 db, Vác, Szob). Egyelőre egyetlen sajtóforrásból ismert, de a NAV hivatalosan megerősítette a nyomozás tényét; hivatalos közlemény (ügyészség/kormany.hu) még nem jelent meg. Összeg csak a Dohánypavilonra vonatkozik, a többi ingatlanra nincs adat.",
+   "id": "reported-retvari-zebegeny-dohanypavilon-2026-12",
+   "updated_at": "2026-12-14T16:02:06+00:00",
+   "first_seen_at": "2026-12-14T16:02:06+00:00"
+  },
+  {
    "additional_sources": [
     {
      "name": "Index",
@@ -5177,7 +5224,7 @@
    "url": "https://magyarnemzet.hu/gazdasag/2026/09/allamadossag-novekedes"
   },
   "allamadossag_huf": 65716000000000,
-  "collected_at": "2026-12-14T11:55:00+01:00",
+  "collected_at": "2026-12-14T15:55:00+01:00",
   "elozo": {
    "allamadossag": {
     "period": null,
@@ -5389,47 +5436,53 @@
    "publish_date": "2026-09-22",
    "url": "https://www.portfolio.hu/gazdasag/20260922/itt-az-mnb-uj-elorejelzese-hiaba-a-nemzetkozi-kockazatok-mersekelt-marad-az-idei-inflacio-864484"
   },
-  "id": "2026-12-14T11-55"
+  "id": "2026-12-14T15-55"
  },
  "last_run": {
   "errors": [
-   "24.hu cikk (Felcsút tao-támogatás) közvetlen lekérése nem sikerült (WebFetch nem érte el a 24.hu-t); a téma releváns összegét ebben a futásban nem sikerült megerősíteni.",
-   "Egy új Veszprém-Balaton 2023 Zrt. reported_cases tételt hoztam létre a kormany.hu alapján, de kiderült, hogy ez már létezett egy korábbi futásból (reported-vtm-veszprem-balaton-2023-2026-09 néven, részletesebb leírással) — a duplikátumot töröltem."
+   "A kormany.hu/atlathato/feljelentes oldal tartalma (68 ügy, 4069 Mrd Ft, 74,0 Mrd Ft visszafizetve/megtakarítva) változatlan maradt a 2026-12-02-i állapothoz képest — nem volt szükség frissítésre a reported-osszesito-2026-09 tételen.",
+   "Az ÁKK hivatalos statisztikai oldala (akk.hu) ebben a futásban sem volt elérhető közvetlen lekéréssel; az államadósság értéke változatlanul a 2026-07-31-i (Magyar Nemzet/ÁKK-adatra hivatkozó) állapotot tükrözi.",
+   "A Hadházy Ákos által felelevenített Diákhitel Központ-ügy (Index, 2026-12-14) egy már 1,5 éve folyamatban lévő, érdemi fejlemény nélküli nyomozás felidézése, és nem kormányzati/hatósági feljelentés a jelenlegi felhasználói szabály értelmében vett korábbi (Fidesz-korszakbeli) közpénzügyről, hanem egy ellenzéki képviselő állítása a jelenlegi miniszterelnök korábbi vezetői tevékenységéről újabb érdemi fejlemény nélkül — nem került fel a reported_cases kollekióba.",
+   "A Giorgia Meloni/ETS-reform cikk (Portfolio, 2026-12-14) nem unios forrasrol, hanem kibocsatas-kereskedelmi szabalyozasi targyalasrol szol, nem tartozik egyik figyelt kategoriaba sem.",
+   "Az EU 16,4 Mrd eurós csomag RRF-részének végleges (2026-12-31-i határidejű) kifizetése e futás idején még nem erősíthető meg; a received_huf mező változatlanul érvényes marad."
   ],
   "eu_lost_items_new": 0,
-  "finished_at": "2026-12-14T12:40:00+01:00",
+  "finished_at": "2026-12-14T16:40:00+01:00",
   "items_duplicate": 0,
-  "items_found_total": 0,
+  "items_found_total": 2,
   "items_needs_review": 0,
   "items_new": 0,
-  "reported_cases_new": 0,
+  "reported_cases_new": 2,
   "reported_cases_updated": 0,
   "sources_checked": [
    "kormany.hu/atlathato/feljelentes",
-   "24.hu",
+   "hirkereso.hu",
+   "k-monitor.hu (WebSearch)",
+   "mnvvh.hu/hirek",
+   "ugyeszseg.hu/category/hirek/kozponti-nyomozo-fougyeszseg",
    "444.hu",
-   "telex.hu",
    "index.hu",
+   "telex.hu",
    "hvg.hu",
    "portfolio.hu",
-   "economx.hu",
-   "origo.hu",
-   "infostart.hu",
+   "mfor.hu",
    "privatbankar.hu",
-   "penzcentrum.hu",
-   "mandiner.hu",
-   "vg.hu",
-   "k-monitor.hu (WebSearch)",
-   "hirkereso.hu",
-   "mnvvh.hu/hirek",
-   "ugyeszseg.hu (Központi Nyomozó Főügyészség)",
-   "mnb.hu/arfolyamok",
-   "adozona.hu"
+   "economx.hu",
+   "infostart.hu",
+   "penzcentrum.hu"
   ],
-  "started_at": "2026-12-14T11:55:00+01:00",
-  "id": "2026-12-14T11-55"
+  "started_at": "2026-12-14T15:55:00+01:00",
+  "id": "2026-12-14T15-55"
  },
  "run_history": [
+  {
+   "finished_at": "2026-12-14T16:40:00+01:00",
+   "started_at": "2026-12-14T15:55:00+01:00",
+   "items_new": 0,
+   "reported_cases_new": 2,
+   "reported_cases_updated": 0,
+   "eu_lost_items_new": 0
+  },
   {
    "finished_at": "2026-12-14T12:40:00+01:00",
    "started_at": "2026-12-14T11:55:00+01:00",
@@ -6221,22 +6274,14 @@
    "reported_cases_new": 0,
    "reported_cases_updated": 1,
    "eu_lost_items_new": 0
-  },
-  {
-   "finished_at": "2026-11-11T12:40:00+01:00",
-   "started_at": "2026-11-11T12:00:00+01:00",
-   "items_new": 0,
-   "reported_cases_new": 0,
-   "reported_cases_updated": 0,
-   "eu_lost_items_new": 0
   }
  ],
  "run_summary": {
-  "run_id": "2026-12-14T11:01:36+00:00",
-  "new": 0,
+  "run_id": "2026-12-14T16:02:06+00:00",
+  "new": 2,
   "modified": 0,
   "confirmed_only": 0,
-  "touched": 0,
+  "touched": 2,
   "pending_review": 4,
   "by_section": {
    "items": {
@@ -6245,31 +6290,19 @@
     "confirmed_only": 0
    },
    "reported_cases": {
-    "new": 0,
+    "new": 2,
     "modified": 0,
     "confirmed_only": 0
    }
   },
-  "new_ids": [],
+  "new_ids": [
+   "r:reported-bn-referencia-korhaz-atvilagitas-2026-12",
+   "r:reported-retvari-zebegeny-dohanypavilon-2026-12"
+  ],
   "modified_ids": [],
   "confirmed_ids": []
  },
  "run_summary_history": [
-  {
-   "run_id": "2026-10-30T16:01:46+00:00",
-   "by_section": {
-    "items": {
-     "new": 0,
-     "modified": 0,
-     "confirmed_only": 0
-    },
-    "reported_cases": {
-     "new": 0,
-     "modified": 0,
-     "confirmed_only": 0
-    }
-   }
-  },
   {
    "run_id": "2026-10-31T05:04:02+00:00",
    "by_section": {
@@ -7750,6 +7783,21 @@
     },
     "reported_cases": {
      "new": 0,
+     "modified": 0,
+     "confirmed_only": 0
+    }
+   }
+  },
+  {
+   "run_id": "2026-12-14T16:02:06+00:00",
+   "by_section": {
+    "items": {
+     "new": 0,
+     "modified": 0,
+     "confirmed_only": 0
+    },
+    "reported_cases": {
+     "new": 2,
      "modified": 0,
      "confirmed_only": 0
     }
