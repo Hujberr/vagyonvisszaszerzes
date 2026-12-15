@@ -1,6 +1,6 @@
 {
  "schema_version": 1,
- "generated_at": "2026-12-15T11:00:49+00:00",
+ "generated_at": "2026-12-15T15:59:43+00:00",
  "summary": {
   "megtakaritas_verified_huf": 2996290700000,
   "visszaszerzes_verified_huf": 1638219300000,
@@ -5224,7 +5224,7 @@
    "url": "https://magyarnemzet.hu/gazdasag/2026/09/allamadossag-novekedes"
   },
   "allamadossag_huf": 65716000000000,
-  "collected_at": "2026-12-15T11:58:43+01:00",
+  "collected_at": "2026-12-15T15:55:00+01:00",
   "elozo": {
    "allamadossag": {
     "period": null,
@@ -5312,8 +5312,8 @@
     "key": "jegybanki_alapkamat",
     "label_en": "Central bank base rate",
     "label_hu": "Jegybanki alapkamat",
-    "note_en": "The next rate decision meeting is 15 Dec 2026 (today); the outcome is not yet known at this run time (late morning).",
-    "note_hu": "A soron következő kamatdöntő ülés 2026. december 15-én (a jelen futás napján) lesz; az eredmény e futás idején (délelőtt) még nem ismert.",
+    "note_en": "The outcome of today's (2026-12-15) rate decision meeting could not yet be reliably confirmed from press sources at this run time; the value reflects the last known (17 November) decision.",
+    "note_hu": "A 2026-12-15-i kamatdöntő ülés eredménye e futás idején (kora délután) még nem volt megbízhatóan megerősíthető sajtóforrásból; az érték a legutóbbi (november 17-i) ismert döntést tükrözi.",
     "period": "2026-11-17",
     "prev_period": "2026-10-20",
     "prev_value": 5.5,
@@ -5329,18 +5329,18 @@
     "key": "eur_huf",
     "label_en": "Official EUR/HUF rate (MNB)",
     "label_hu": "Euró hivatalos árfolyama (MNB)",
-    "note_en": "Today's (2026-12-15) rate is not yet published at this run time; the official MNB USD rate on 2026-12-14 was about 342.0 Ft/USD.",
-    "note_hu": "A mai (2026-12-15-i) árfolyam e futás idején még nem publikus; a dollár hivatalos MNB-árfolyama 2026-12-14-én kb. 342,0 Ft/USD volt.",
-    "period": "2026-12-14",
-    "prev_period": "2026-12-11",
-    "prev_value": 368.31,
+    "note_en": "The official MNB USD rate on 2026-12-15 was 342.65 Ft/USD.",
+    "note_hu": "A dollár hivatalos MNB-árfolyama 2026-12-15-én 342,65 Ft/USD volt.",
+    "period": "2026-12-15",
+    "prev_period": "2026-12-14",
+    "prev_value": 368.13,
     "source": {
      "name": "MNB hivatalos árfolyamok",
-     "publish_date": "2026-12-14",
+     "publish_date": "2026-12-15",
      "url": "https://www.mnb.hu/arfolyamok"
     },
     "unit": "Ft/EUR",
-    "value": 368.13
+    "value": 368.08
    },
    {
     "key": "brutto_atlagkereset",
@@ -5436,20 +5436,19 @@
    "publish_date": "2026-09-22",
    "url": "https://www.portfolio.hu/gazdasag/20260922/itt-az-mnb-uj-elorejelzese-hiaba-a-nemzetkozi-kockazatok-mersekelt-marad-az-idei-inflacio-864484"
   },
-  "id": "2026-12-15T11-58"
+  "id": "2026-12-15T15-55"
  },
  "last_run": {
   "errors": [
-   "A kormany.hu/atlathato/feljelentes oldal aktuális állapota (68 ügy, 4069 Mrd Ft, 2026-12-02-i állapot) változatlan volt az előző (2026-12-15 04:55-ös) futáshoz képest — nem volt szükség frissítésre.",
-   "Az mnvvh.hu/hirek legújabb bejegyzése (2026-12-12, NVVH-eljárásrendi kormányrendelet) és az ugyeszseg.hu legújabb bejegyzése (2026-11-19, Matolcsy-ügy) nem hozott új, a meglévő tételekhez képest érdemi adatot ebben a futásban.",
-   "Az MNB 2026-12-15-i kamatdöntésének eredménye e futás idején (délelőtt) még nem ismert; az EUR/HUF és USD/HUF hivatalos árfolyam e futás idején sem frissült a 2026-12-14-i állapothoz képest.",
-   "Az ÁKK hivatalos statisztikai oldala (akk.hu) ezúttal sem volt közvetlenül lekérhető; az államadósság értéke változatlanul a 2026-07-31-i (Magyar Nemzet/ÁKK-adatra hivatkozó) állapotot tükrözi.",
-   "A hirkereso.hu lapszemléjén talált 'B+N Referencia/NER takarítócég átvilágítása' (Privátbankár, Forbes, 2026-12-14) téma már a 2026-12-14-i futásban rögzítésre került a reported-bn-referencia-korhaz-atvilagitas-2026-12 tételként, új érdemi adat (összeg, tényleges feljelentés) nem merült fel.",
-   "A Seszták/Tállai-ügyben (reported-sesztak-miklos-korrupcio-2026-09) és az MNB-alapítványok ügyében (reported-mnb-matolcsy-alapitvanyok-2026-09, Stofa György moszkvai elfogása) a legutóbbi (2026-12-09/10-i) fejlemények már korábbi futásokban rögzítésre kerültek; e futásban (2026-12-13 és 2026-12-15 közötti időszakra) sem a sajtó, sem az mnvvh.hu, sem az ugyeszseg.hu nem közölt új fejleményt egyik ügyben sem.",
-   "Legalább 12 tematikus keresés (megtakarítás, visszaszerzés, EU-forrás érkezett/elveszett, feljelentés, túlárazás, adófizetők pénze/pazarlás, spórolt az állam, K-Monitor) nem hozott 2026-12-13 és 2026-12-15 közötti, a meglévő adattártól eltérő, új és ellenőrizhető tételt."
+   "A kormany.hu/atlathato/feljelentes oldal állapota (68 ügy, 4069 Mrd Ft, 74,0 Mrd Ft visszafizetve/megtakarítva, 2026-12-02-i állapot) változatlan maradt a mai korábbi (2026-12-15 11:58-as) futáshoz képest — nem volt szükség frissítésre.",
+   "Az mnvvh.hu/hirek legfrissebb bejegyzése (2026-12-12) és az ugyeszseg.hu legfrissebb bejegyzése (2026-11-19) nem hozott új, a meglévő tételekhez képest érdemi adatot.",
+   "Legalább 7 tematikus keresés (feljelentés/visszaélés, túlárazás/visszafizetés, EU-forrás érkezett, EU-forrás elveszett, K-Monitor, spórolt/megtakarított az állam, Magyar Péter vagyonvisszaszerzési bejelentés) nem hozott a mai korábbi (11:58-as) futás óta új, ellenőrizhető, a meglévő adattártól eltérő tételt — ez a mai második futás, mindössze kb. 4 óra telt el az előző óta.",
+   "Kapitány István (gazdasági és energetikai miniszter) 2026-11-22-i (infostart.hu) nyilatkozata szerint 2026 decemberében várhatóan 3+ milliárd euró uniós forrás érkezik hálózatfejlesztési/energetikai programokra, az Európai Bizottság előzetes értékelése szerint a 127 RRF-mérföldkőből 126 teljesült — ez a hír már a 2026-11-22 és e futás közötti korábbi futásokban feldolgozásra kerülhetett vagy feldolgozásra vár; tényleges, kincstárba történő beérkezésről (received_huf) megerősítés e futásban nem volt található, ezért a meglévő eu-forras-megallapodas-2026-05 tétel received_huf mezője nem változott.",
+   "Az MNB 2026-12-15-i kamatdöntő ülésének eredménye e futás idején (kora délután) sajtóból még nem volt megerősíthető; a jegybanki_alapkamat mutató változatlanul a november 17-i ismert döntést tükrözi. Az EUR/HUF és USD/HUF hivatalos MNB-árfolyam viszont frissült a mai napra (368,08 Ft/EUR, 342,65 Ft/USD) és a macro_snapshots dokumentumban rögzítve lett.",
+   "Az ÁKK hivatalos statisztikai oldala (akk.hu) ezúttal sem volt közvetlenül lekérhető; az államadósság értéke változatlanul a 2026-07-31-i (Magyar Nemzet/ÁKK-adatra hivatkozó) állapotot tükrözi."
   ],
   "eu_lost_items_new": 0,
-  "finished_at": "2026-12-15T12:10:00+01:00",
+  "finished_at": "2026-12-15T16:20:00+01:00",
   "items_duplicate": 0,
   "items_found_total": 0,
   "items_needs_review": 0,
@@ -5460,24 +5459,29 @@
    "kormany.hu/atlathato/feljelentes",
    "mnvvh.hu/hirek",
    "ugyeszseg.hu/kozponti-nyomozo-fougyeszseg",
-   "hirkereso.hu",
-   "k-monitor.hu (site:-keresés)",
-   "Telex",
+   "k-monitor.hu (WebSearch)",
    "444.hu",
+   "Telex",
    "HVG",
    "Portfolio.hu",
    "Index.hu",
    "Infostart.hu",
    "Economx",
    "Privátbankár.hu",
-   "Pénzcentrum",
-   "Adózóna",
-   "vg.hu"
+   "mnb.hu/arfolyamok"
   ],
-  "started_at": "2026-12-15T11:55:00+01:00",
-  "id": "2026-12-15T11-58"
+  "started_at": "2026-12-15T15:55:00+01:00",
+  "id": "2026-12-15T15-55"
  },
  "run_history": [
+  {
+   "finished_at": "2026-12-15T16:20:00+01:00",
+   "started_at": "2026-12-15T15:55:00+01:00",
+   "items_new": 0,
+   "reported_cases_new": 0,
+   "reported_cases_updated": 0,
+   "eu_lost_items_new": 0
+  },
   {
    "finished_at": "2026-12-15T12:10:00+01:00",
    "started_at": "2026-12-15T11:55:00+01:00",
@@ -6269,18 +6273,10 @@
    "reported_cases_new": 1,
    "reported_cases_updated": 0,
    "eu_lost_items_new": 0
-  },
-  {
-   "finished_at": "2026-11-12T12:40:00+01:00",
-   "started_at": "2026-11-12T11:56:00+01:00",
-   "items_new": 0,
-   "reported_cases_new": 0,
-   "reported_cases_updated": 0,
-   "eu_lost_items_new": 0
   }
  ],
  "run_summary": {
-  "run_id": "2026-12-15T11:00:49+00:00",
+  "run_id": "2026-12-15T15:59:43+00:00",
   "new": 0,
   "modified": 0,
   "confirmed_only": 0,
@@ -6303,21 +6299,6 @@
   "confirmed_ids": []
  },
  "run_summary_history": [
-  {
-   "run_id": "2026-10-31T11:01:33+00:00",
-   "by_section": {
-    "items": {
-     "new": 0,
-     "modified": 0,
-     "confirmed_only": 0
-    },
-    "reported_cases": {
-     "new": 0,
-     "modified": 0,
-     "confirmed_only": 0
-    }
-   }
-  },
   {
    "run_id": "2026-10-31T16:03:57+00:00",
    "by_section": {
@@ -7790,6 +7771,21 @@
   },
   {
    "run_id": "2026-12-15T11:00:49+00:00",
+   "by_section": {
+    "items": {
+     "new": 0,
+     "modified": 0,
+     "confirmed_only": 0
+    },
+    "reported_cases": {
+     "new": 0,
+     "modified": 0,
+     "confirmed_only": 0
+    }
+   }
+  },
+  {
+   "run_id": "2026-12-15T15:59:43+00:00",
    "by_section": {
     "items": {
      "new": 0,
