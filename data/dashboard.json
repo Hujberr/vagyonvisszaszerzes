@@ -1,6 +1,6 @@
 {
  "schema_version": 1,
- "generated_at": "2026-12-15T04:59:56+00:00",
+ "generated_at": "2026-12-15T11:00:49+00:00",
  "summary": {
   "megtakaritas_verified_huf": 2996290700000,
   "visszaszerzes_verified_huf": 1638219300000,
@@ -2030,8 +2030,8 @@
    "subject": "B+N Referencia Zrt. kórházi takarítási/üzemeltetési szerződéseinek átvilágítása",
    "verification_notes": "ÚJ TÉTEL 2026-12-14-es futás. A miniszterelnök 2026-12-14-i (hétfői) napirend előtti felszólalásában jelentette be az átvilágítást, konkrét ügyszám, összeg vagy tényleges feljelentés egyelőre nincs; példaként a Szent János Kórház szülészetén tapasztalt melegvíz-hiányt említette. A kötbér-behajtás a 2026. december 1-10. közötti időszakra is vonatkozik. Követendő a következő futásokban: derül-e ki konkrét összeg vagy történik-e tényleges feljelentés.",
    "id": "reported-bn-referencia-korhaz-atvilagitas-2026-12",
-   "updated_at": "2026-12-15T04:59:56+00:00",
-   "first_seen_at": "2026-12-15T04:59:56+00:00"
+   "first_seen_at": "2026-12-15T04:59:56+00:00",
+   "updated_at": "2026-12-15T04:59:56+00:00"
   },
   {
    "additional_sources": [
@@ -4561,8 +4561,8 @@
    "subject": "Rétvári Bence-közeli alapítványi hálózat dunakanyari ingatlanjai (zebegényi Dohánypavilon)",
    "verification_notes": "ÚJ TÉTEL 2026-12-14-es futás. A NAV Közép-magyarországi Bűnügyi Igazgatósága a 444.hu megkeresésére erősítette meg a nyomozást. A cikk az érintett alapítványokat a szövegben nem nevesíti egyértelműen, csak címkeként (Dunakanyari Védegylet Alapítvány, Millenniumi Pavilon Alapítvány, Családháló Alapítvány); a hálózat összesen négy dunakanyari ingatlant birtokol (Zebegény 2 db, Vác, Szob). Egyelőre egyetlen sajtóforrásból ismert, de a NAV hivatalosan megerősítette a nyomozás tényét; hivatalos közlemény (ügyészség/kormany.hu) még nem jelent meg. Összeg csak a Dohánypavilonra vonatkozik, a többi ingatlanra nincs adat.",
    "id": "reported-retvari-zebegeny-dohanypavilon-2026-12",
-   "updated_at": "2026-12-15T04:59:56+00:00",
-   "first_seen_at": "2026-12-15T04:59:56+00:00"
+   "first_seen_at": "2026-12-15T04:59:56+00:00",
+   "updated_at": "2026-12-15T04:59:56+00:00"
   },
   {
    "additional_sources": [
@@ -5224,7 +5224,7 @@
    "url": "https://magyarnemzet.hu/gazdasag/2026/09/allamadossag-novekedes"
   },
   "allamadossag_huf": 65716000000000,
-  "collected_at": "2026-12-15T05:55:00+01:00",
+  "collected_at": "2026-12-15T11:58:43+01:00",
   "elozo": {
    "allamadossag": {
     "period": null,
@@ -5312,8 +5312,8 @@
     "key": "jegybanki_alapkamat",
     "label_en": "Central bank base rate",
     "label_hu": "Jegybanki alapkamat",
-    "note_en": "The next rate decision meeting is 15 Dec 2026 (today); the outcome is not yet known at this early-morning run.",
-    "note_hu": "A soron következő kamatdöntő ülés 2026. december 15-én (a jelen futás napján) lesz, az eredmény e futás idején (kora reggel) még nem ismert.",
+    "note_en": "The next rate decision meeting is 15 Dec 2026 (today); the outcome is not yet known at this run time (late morning).",
+    "note_hu": "A soron következő kamatdöntő ülés 2026. december 15-én (a jelen futás napján) lesz; az eredmény e futás idején (délelőtt) még nem ismert.",
     "period": "2026-11-17",
     "prev_period": "2026-10-20",
     "prev_value": 5.5,
@@ -5436,17 +5436,20 @@
    "publish_date": "2026-09-22",
    "url": "https://www.portfolio.hu/gazdasag/20260922/itt-az-mnb-uj-elorejelzese-hiaba-a-nemzetkozi-kockazatok-mersekelt-marad-az-idei-inflacio-864484"
   },
-  "id": "2026-12-15T04-55"
+  "id": "2026-12-15T11-58"
  },
  "last_run": {
   "errors": [
-   "kormany.hu/atlathato/feljelentes 2026-12-02-i állapothoz képest változatlan (68 ügy, 4069 Mrd Ft) - nincs új/eltérő tétel.",
-   "mnvvh.hu/hirek és ugyeszseg.hu listái a legutóbbi (2026-12-14-i) futás óta nem tartalmaznak új, közpénzt érintő, még nem rögzített tényt.",
-   "Forbes.hu cikk (B+N Referencia végrehajtás) 403-as hibát adott WebFetch-re, WebSearch-ös kivonatból nem derült ki új, a meglévő reported-bn-referencia-korhaz-atvilagitas-2026-12 tételen felüli tény.",
-   "Hadházy Ákos Diákhitel Központ/Magyar Péter elleni feljelentése (2026-12-14, Index) a felhasználói szűrési szabály szerint nem tartozik a reported_cases körbe, mert nem a kormány korábbi (Fidesz/Orbán-korszakbeli) közpénzügyekben tett feljelentéséről szól, hanem a jelenlegi miniszterelnök korábbi (Diákhitel Központ-beli) tevékenységét érintő, ellenzéki (Hadházy) feljelentésről."
+   "A kormany.hu/atlathato/feljelentes oldal aktuális állapota (68 ügy, 4069 Mrd Ft, 2026-12-02-i állapot) változatlan volt az előző (2026-12-15 04:55-ös) futáshoz képest — nem volt szükség frissítésre.",
+   "Az mnvvh.hu/hirek legújabb bejegyzése (2026-12-12, NVVH-eljárásrendi kormányrendelet) és az ugyeszseg.hu legújabb bejegyzése (2026-11-19, Matolcsy-ügy) nem hozott új, a meglévő tételekhez képest érdemi adatot ebben a futásban.",
+   "Az MNB 2026-12-15-i kamatdöntésének eredménye e futás idején (délelőtt) még nem ismert; az EUR/HUF és USD/HUF hivatalos árfolyam e futás idején sem frissült a 2026-12-14-i állapothoz képest.",
+   "Az ÁKK hivatalos statisztikai oldala (akk.hu) ezúttal sem volt közvetlenül lekérhető; az államadósság értéke változatlanul a 2026-07-31-i (Magyar Nemzet/ÁKK-adatra hivatkozó) állapotot tükrözi.",
+   "A hirkereso.hu lapszemléjén talált 'B+N Referencia/NER takarítócég átvilágítása' (Privátbankár, Forbes, 2026-12-14) téma már a 2026-12-14-i futásban rögzítésre került a reported-bn-referencia-korhaz-atvilagitas-2026-12 tételként, új érdemi adat (összeg, tényleges feljelentés) nem merült fel.",
+   "A Seszták/Tállai-ügyben (reported-sesztak-miklos-korrupcio-2026-09) és az MNB-alapítványok ügyében (reported-mnb-matolcsy-alapitvanyok-2026-09, Stofa György moszkvai elfogása) a legutóbbi (2026-12-09/10-i) fejlemények már korábbi futásokban rögzítésre kerültek; e futásban (2026-12-13 és 2026-12-15 közötti időszakra) sem a sajtó, sem az mnvvh.hu, sem az ugyeszseg.hu nem közölt új fejleményt egyik ügyben sem.",
+   "Legalább 12 tematikus keresés (megtakarítás, visszaszerzés, EU-forrás érkezett/elveszett, feljelentés, túlárazás, adófizetők pénze/pazarlás, spórolt az állam, K-Monitor) nem hozott 2026-12-13 és 2026-12-15 közötti, a meglévő adattártól eltérő, új és ellenőrizhető tételt."
   ],
   "eu_lost_items_new": 0,
-  "finished_at": "2026-12-15T05:10:00Z",
+  "finished_at": "2026-12-15T12:10:00+01:00",
   "items_duplicate": 0,
   "items_found_total": 0,
   "items_needs_review": 0,
@@ -5455,31 +5458,34 @@
   "reported_cases_updated": 0,
   "sources_checked": [
    "kormany.hu/atlathato/feljelentes",
-   "24.hu",
-   "444.hu",
-   "168.hu",
-   "atlatszo.hu",
-   "telex.hu",
-   "hvg.hu",
-   "index.hu",
-   "economx.hu",
-   "portfolio.hu",
-   "vg.hu",
-   "privatbankar.hu",
-   "infostart.hu",
-   "forbes.hu",
-   "mfor.hu",
-   "penzcentrum.hu",
-   "hirkereso.hu",
    "mnvvh.hu/hirek",
-   "ugyeszseg.hu/category/hirek/kozponti-nyomozo-fougyeszseg",
-   "k-monitor.hu (WebSearch)",
-   "mnb.hu/arfolyamok"
+   "ugyeszseg.hu/kozponti-nyomozo-fougyeszseg",
+   "hirkereso.hu",
+   "k-monitor.hu (site:-keresés)",
+   "Telex",
+   "444.hu",
+   "HVG",
+   "Portfolio.hu",
+   "Index.hu",
+   "Infostart.hu",
+   "Economx",
+   "Privátbankár.hu",
+   "Pénzcentrum",
+   "Adózóna",
+   "vg.hu"
   ],
-  "started_at": "2026-12-15T04:55:00Z",
-  "id": "2026-12-15T04-55"
+  "started_at": "2026-12-15T11:55:00+01:00",
+  "id": "2026-12-15T11-58"
  },
  "run_history": [
+  {
+   "finished_at": "2026-12-15T12:10:00+01:00",
+   "started_at": "2026-12-15T11:55:00+01:00",
+   "items_new": 0,
+   "reported_cases_new": 0,
+   "reported_cases_updated": 0,
+   "eu_lost_items_new": 0
+  },
   {
    "finished_at": "2026-12-15T05:10:00Z",
    "started_at": "2026-12-15T04:55:00Z",
@@ -6271,22 +6277,14 @@
    "reported_cases_new": 0,
    "reported_cases_updated": 0,
    "eu_lost_items_new": 0
-  },
-  {
-   "finished_at": "2026-11-12T06:45:00+01:00",
-   "started_at": "2026-11-12T06:00:00+01:00",
-   "items_new": 0,
-   "reported_cases_new": 0,
-   "reported_cases_updated": 0,
-   "eu_lost_items_new": 0
   }
  ],
  "run_summary": {
-  "run_id": "2026-12-15T04:59:56+00:00",
-  "new": 2,
+  "run_id": "2026-12-15T11:00:49+00:00",
+  "new": 0,
   "modified": 0,
   "confirmed_only": 0,
-  "touched": 2,
+  "touched": 0,
   "pending_review": 4,
   "by_section": {
    "items": {
@@ -6295,34 +6293,16 @@
     "confirmed_only": 0
    },
    "reported_cases": {
-    "new": 2,
+    "new": 0,
     "modified": 0,
     "confirmed_only": 0
    }
   },
-  "new_ids": [
-   "r:reported-bn-referencia-korhaz-atvilagitas-2026-12",
-   "r:reported-retvari-zebegeny-dohanypavilon-2026-12"
-  ],
+  "new_ids": [],
   "modified_ids": [],
   "confirmed_ids": []
  },
  "run_summary_history": [
-  {
-   "run_id": "2026-10-31T05:04:02+00:00",
-   "by_section": {
-    "items": {
-     "new": 0,
-     "modified": 0,
-     "confirmed_only": 0
-    },
-    "reported_cases": {
-     "new": 0,
-     "modified": 0,
-     "confirmed_only": 2
-    }
-   }
-  },
   {
    "run_id": "2026-10-31T11:01:33+00:00",
    "by_section": {
@@ -7803,6 +7783,21 @@
     },
     "reported_cases": {
      "new": 2,
+     "modified": 0,
+     "confirmed_only": 0
+    }
+   }
+  },
+  {
+   "run_id": "2026-12-15T11:00:49+00:00",
+   "by_section": {
+    "items": {
+     "new": 0,
+     "modified": 0,
+     "confirmed_only": 0
+    },
+    "reported_cases": {
+     "new": 0,
      "modified": 0,
      "confirmed_only": 0
     }
