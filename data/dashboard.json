@@ -1,13 +1,13 @@
 {
  "schema_version": 1,
- "generated_at": "2026-12-15T11:00:49+00:00",
+ "generated_at": "2026-12-18T05:05:55+00:00",
  "summary": {
   "megtakaritas_verified_huf": 2996290700000,
-  "visszaszerzes_verified_huf": 1638219300000,
+  "visszaszerzes_verified_huf": 1676639300000,
   "eu_forras_verified_huf": 8253210000000,
   "eu_forras_lost_huf": 730000000000,
-  "items_count": 46,
-  "reported_cases_count": 105
+  "items_count": 47,
+  "reported_cases_count": 108
  },
  "items": [
   {
@@ -297,10 +297,10 @@
    "source_url": "https://444.hu/2026/10/28/az-europai-bizottsag-hozzajarult-hogy-magyarorszag-54-milliard-euro-hitelt-vegyen-fel-vedelmi-beruhazasokra",
    "status": "verified",
    "subject": "SAFE uniós védelmi hitelprogram — Magyarország 5,4 milliárd eurós hitelkerete",
-   "verification_notes": "FRISSÍTVE 2026-11-10 16:56-os futás: a 444.hu 2026-11-10-i cikke szerint a keret kb. kétharmada (mintegy 3,45 milliárd euró) már aláírt szerződésekhez kötött, jórészt a korábbi (Orbán-)kormányok által elindított haditechnikai fejlesztések (pl. SAMP-T légvédelem, Leopard harckocsi, Lynx gyalogsági harcjármű, L-39NG gyakorlórepülőgép, MISTRAL rakéta) folytatásához — az új kormány nem önálló, új fegyverkezési programot indított, hanem nagyrészt a korábban megkezdett beszerzéseket finanszírozza tovább ebből a hitelkeretből. Tényleges folyósítási ütemezésről vagy a Tanácsi jóváhagyásról a cikk nem ad új információt. Az agreed_huf (1971 Mrd Ft / 5,4 Mrd EUR) és a received_huf (0) nem változott.",
+   "verification_notes": "FRISSÍTVE 2026-12-18 05:55-ös futás (Index.hu, 2026-12-17): az Európai Bizottság a SAFE (haderőfejlesztési) hitelprogram MÁSODIK körében mintegy 1,7 milliárd euró további hitelkeretet különített el Magyarország számára (a program egészében 10 ország kapott összesen 12,7 milliárd eurót a második körben). Ez EGYELŐRE CSAK egy EU-szintű kapacitás-allokáció, NEM megállapodás: Magyarországnak 2027. február 15-ig kell benyújtania az erre vonatkozó nemzeti tervét, amelyet a Bizottságnak értékelnie, a Tanácsnak pedig jóvá kell hagynia, mielőtt a forrás elérhetővé válna — a már jóváhagyott (első körös, 5,4 Mrd EUR-os) tervhez képest ez egy önálló, későbbi elbírálási szakaszban lévő tétel. A felhasználói EU-keretek szabálya szerint amíg nincs tényleges megállapodás/jóváhagyás, az agreed_huf-ot nem módosítjuk ezzel az összeggel; a fejlemény csak tájékoztató jelleggel, a verification_notes-ban kerül rögzítésre. Ha 2027 elején megszületik a jóváhagyás, a tétel frissítendő (vagy — ha a felhasználói szabály szerint önálló körnek minősül — egy új, kiegészítő keret hozható létre). Az agreed_huf (1971 Mrd Ft / 5,4 Mrd EUR, az első körös, már jóváhagyott terv) és a received_huf (0) nem változott. (Korábbi megjegyzés megőrizve:) FRISSÍTVE 2026-11-10 16:56-os futás: a 444.hu 2026-11-10-i cikke szerint a keret kb. kétharmada (mintegy 3,45 milliárd euró) már aláírt szerződésekhez kötött, jórészt a korábbi (Orbán-)kormányok által elindított haditechnikai fejlesztések folytatásához.",
    "id": "eu-forras-safe-vedelmi-hitel-2026-10",
    "first_seen_at": "2026-11-09T16:02:51+00:00",
-   "updated_at": "2026-11-10T16:04:15+00:00"
+   "updated_at": "2026-12-18T05:05:55+00:00"
   },
   {
    "additional_sources": [
@@ -1774,6 +1774,39 @@
   {
    "additional_sources": [
     {
+     "name": "Index",
+     "published_date": "2026-12-16",
+     "url": "https://index.hu/gazdasag/2026/12/16/kapitany-istvan-utalas-penz-waberers-kolcson-magyar-fejlesztesi-bank/"
+    },
+    {
+     "name": "Portfolio.hu",
+     "published_date": "2026-12-15",
+     "url": "https://www.portfolio.hu/gazdasag/20261215/bejelentest-tett-a-waberers-kamatostul-visszafizetik-a-teljes-tartozasukat-az-mfb-nek-883908"
+    }
+   ],
+   "amount_huf": 38420000000,
+   "amount_text": "102 964 419 euró és 521 026 377 forint, összesen mintegy 38,4 milliárd forint",
+   "category": "visszaszerzes",
+   "collected_at": "2026-12-17T05:55:00+01:00",
+   "currency_note": "az euróösszeg a 2026-12-15-i hivatalos MNB árfolyamon (368,08 Ft/EUR) átszámítva",
+   "dedup_key": "visszaszerzes|waberers mfb kotveny korai visszafizetes|38420000000",
+   "description": "A Waberer's International Nyrt. 2026. december 15-16-án kamatostul, lejárat előtt visszafizette a Magyar Fejlesztési Banktól (MFB) 2026 márciusában kapott, 100 millió eurós kötvénykibocsátásból (2038/1 sorozat) származó teljes tartozását. A finanszírozást Kapitány István gazdasági és energetikai miniszter 2026 szeptemberében feljelentette, mert szerinte az MFB a saját forrásköltségénél kedvezőbb feltételekkel nyújtotta a hitelt, ami a futamidő alatt akár 10 milliárd forintos költségvetési terhet is jelenthetett volna. A Waberer's a korai visszafizetést azzal indokolta, hogy az üggyel kapcsolatos bizonytalanság kockázatossá tette a forrás további tartását; a cég szerint a tervezett beruházásai még nem indultak el, ezért a teljes összeg rendelkezésre állt, és más kereskedelmi bankokkal tárgyal alternatív finanszírozásról.",
+   "duplicate_of": null,
+   "event_date": "2026-12-16",
+   "from_whom": "Waberer's International Nyrt. (Tiborcz István érdekeltségéhez köthető BDPST Equity részesedésével)",
+   "source_name": "Világgazdaság",
+   "source_published_date": "2026-12-16",
+   "source_url": "https://www.vg.hu/vilaggazdasag-magyar-gazdasag/2026/12/waberer-kapitany-istvan-kolcson-visszafizetes",
+   "status": "verified",
+   "subject": "Waberer's — állami (MFB) kölcsön korai, teljes visszafizetése",
+   "verification_notes": "ÚJ TÉTEL (2026-12-17 05:55-ös futás). Legalább négy független sajtóforrás (Világgazdaság, Index, Portfolio.hu, ma.hu) egyezően számol be Kapitány István 2026-12-16-i bejelentéséről. A visszafizetés a reported_cases/reported-waberers-mfb-kotveny-2026-09 tételben (a korábban a reported-egyeb-miniszteriumi-18ugy-2026 gyűjtőtételből kiemelt, 77 Mrd Ft-os Waberer's-MFB finanszírozás) rögzített feljelentéshez kapcsolódik; az ottani confirmed_recovered_huf és recovered_item_id mező ennek megfelelően frissítve. A Waberer's a visszafizetéssel egyidejűleg is vitatja a jogellenes előny tényét; a büntetőeljárás a visszafizetéstől függetlenül folytatódik.",
+   "id": "visszaszerzes-waberers-mfb-kotveny-2026-12",
+   "updated_at": "2026-12-18T05:05:55+00:00",
+   "first_seen_at": "2026-12-18T05:05:55+00:00"
+  },
+  {
+   "additional_sources": [
+    {
      "name": "Zaol.hu",
      "published_date": "2026-08-24",
      "url": "https://www.zaol.hu/helyi-kozelet/2026/08/zalazone-kekva-allami-vagyon"
@@ -2367,10 +2400,10 @@
    "updated_at": "2026-11-06T11:37:02+00:00"
   },
   {
-   "alleged_amount_huf": 993688880000,
-   "alleged_amount_text": "kb. 993,69 milliárd forint (26, egyedileg megnevezett tétel összege a kormany.hu hivatalos listája alapján, 2026-11-05-i állapot, az Eximbank-ügyek, az M6-koncessziós ügy, a Szuverenitásvédelmi Hivatal konzorciumi szerződése és a civil szervezetek (FICSAK és társai) támogatásai nélkül — azok önálló tételekben; +6 további, összeg nélkül említett ügy)",
+   "alleged_amount_huf": 916688880000,
+   "alleged_amount_text": "kb. 916,69 milliárd forint (25, egyedileg megnevezett tétel összege a kormany.hu hivatalos listája alapján, 2026-12-17-i állapot, az Eximbank-ügyek, az M6-koncessziós ügy, a Szuverenitásvédelmi Hivatal konzorciumi szerződése, a civil szervezetek (FICSAK és társai) támogatásai és a Waberer's/MFB kötvényfinanszírozás nélkül — azok önálló tételekben; +6 további, összeg nélkül említett ügy)",
    "confirmed_recovered_huf": 0,
-   "description": "A kormány hivatalos feljelentési listáján szereplő további minisztériumi ügyek gyűjtőtétele. Főbb ügyek: lélegeztetőgép-beszerzés (300 milliárd Ft), Mohácsi Duna-híd előleg (155,8 milliárd Ft), Kréta/Neptun/Poszeidón rendszerek (100 milliárd Ft), Gondosóra-program (100 milliárd Ft), Waberer's MFB-finanszírozás (77 milliárd Ft), OMSZ járműbeszerzés (70 milliárd Ft), veglegestorles.hu (39,6 milliárd Ft), ortodox akadémia (38,2 milliárd Ft), Observer médiamonitoring (31 milliárd Ft), Kommentár Alapítvány (27,8 milliárd Ft), Fradivárosi projekt (24,9 milliárd Ft), kínai kazánbeszerzés (10,5 milliárd Ft), Triton Communications (4,2 milliárd Ft), Papp László Budapest Sportaréna tízéves bérbeadása (4,012 milliárd Ft), miniszteri delegációs utazások (4 milliárd Ft), BTR-80 harcjárművek értékesítése Szerbiának (0,577 milliárd Ft), p2m/Balásy-csoport (3,3 milliárd Ft), Puskás Aréna – az MLSZ-nek átengedett páholyok (1,01 milliárd Ft), Kárpát-medencei Tehetséggondozó (0,825 milliárd Ft), Szuverenitásvédelmi Hivatal ügyvédi megbízásai (0,0464 milliárd Ft), MIKK (0,3 milliárd Ft), nyuszimotor-vásárlások (0,239 milliárd Ft), BOK Sportcsarnok bérletei (0,13 milliárd Ft), pénzügyminisztériumi támogatási visszaélés (0,09 milliárd Ft), pártpropaganda/Tartalom Előkészítő Osztály (0,05 milliárd Ft), HM Zrínyi Kft. MATASZ megbízási szerződések (9,58 millió Ft), a Nemzetgazdasági Minisztérium delegációinak külföldi útjai (0,1 milliárd Ft, 2026.10.26-i feljelentés), valamint a Kovács Katalin Nemzeti Kajak-Kenu Akadémia Alapítvány ügye (összeg nélkül).",
+   "description": "A kormány hivatalos feljelentési listáján szereplő további minisztériumi ügyek gyűjtőtétele. Főbb ügyek: lélegeztetőgép-beszerzés (300 milliárd Ft), Mohácsi Duna-híd előleg (155,8 milliárd Ft), Kréta/Neptun/Poszeidón rendszerek (100 milliárd Ft), Gondosóra-program (100 milliárd Ft), OMSZ járműbeszerzés (70 milliárd Ft), veglegestorles.hu (39,6 milliárd Ft), ortodox akadémia (38,2 milliárd Ft), Observer médiamonitoring (31 milliárd Ft), Kommentár Alapítvány (27,8 milliárd Ft), Fradivárosi projekt (24,9 milliárd Ft), kínai kazánbeszerzés (10,5 milliárd Ft), Triton Communications (4,2 milliárd Ft), Papp László Budapest Sportaréna tízéves bérbeadása (4,012 milliárd Ft), miniszteri delegációs utazások (4 milliárd Ft), BTR-80 harcjárművek értékesítése Szerbiának (0,577 milliárd Ft), p2m/Balásy-csoport (3,3 milliárd Ft), Puskás Aréna – az MLSZ-nek átengedett páhozók (1,01 milliárd Ft), Kárpát-medencei Tehetséggondozó (0,825 milliárd Ft), Szuverenitásvédelmi Hivatal ügyvédi megbízásai (0,0464 milliárd Ft), MIKK (0,3 milliárd Ft), nyuszimotor-vásárlások (0,239 milliárd Ft), BOK Sportcsarnok bérletei (0,13 milliárd Ft), pénzügyminisztériumi támogatási visszaélés (0,09 milliárd Ft), pártpropaganda/Tartalom Előkészítő Osztály (0,05 milliárd Ft), HM Zrínyi Kft. MATASZ megbízási szerződések (9,58 millió Ft), a Nemzetgazdasági Minisztérium delegációinak külföldi útjai (0,1 milliárd Ft, 2026.10.26-i feljelentés), valamint a Kovács Katalin Nemzeti Kajak-Kenu Akadémia Alapítvány ügye (összeg nélkül).",
    "ministry": "Több tárca (Közlekedési és Beruházási, Tudományos, Egészségügyi, Miniszterelnkség, Belügy, Szociális, Társadalmi Kapcsolatokért Felelős, Pénzügy)",
    "recovered_item_id": null,
    "report_date": "2026-09-02",
@@ -2381,10 +2414,10 @@
    },
    "status": "under_investigation",
    "subject": "További 18 minisztériumi feljelentés (összeg egyenként nem publikált)",
-   "verification_notes": "FRISSÍTVE 2026-11-26 05:59-es futás: a 'civil szervezetek (pl. FICSAK)' tétel (1,5 milliárd Ft, Miniszterelnökség, 2026.07.14-i feljelentés) önálló tétellé emelve a gyűjtőből, mert a Nemzeti Nyomozó Iroda 2026. november 24-én tizenkét helyszínen házkutatást tartott az ügyben (l. önálló tétel: reported-civil-szervezetek-kiraly-nora-2026-11) — ez lényegesen túlnő a gyűjtőtétel korábbi, puszta feljelentés-szintű információján. Az összeg ennek megfelelően 995,19 Mrd Ft-ról 993,69 Mrd Ft-ra csökkentve, a dupla számolás elkerülése végett.\n\nFRISSÍTVE 2026-11-24 05:59-es futás: a fenti táblázatban szereplő 'Mohácsi Duna-híd előleg' (155,8 Mrd Ft) tételhez kapcsolódóan azonosítottuk, hogy a Duna Aszfalt Zrt. már 2026 júniusában (nyilvánosan 2026-08-18-án bejelentve) mintegy 58,6 milliárd forintot visszafizetett a korábban túlzottan (98%-ra) megemelt előlegből (l. önálló tétel: items/visszaszerzes-duna-aszfalt-mohacsi-hid-eloleg-2026-08). Ez a 155,8 Mrd Ft-os feljelentett összegnek egy már megerősítetten, részben megtérült komponense; a gyűjtőtétel összesített alleged_amount_huf-ja és status-a (under_investigation) emiatt nem változik, mert az összeg a feljelentés szerinti eredeti állapotot tükrözi, a tényleges megtérülést az önálló items-tétel rögzíti a dupla számolás elkerülésével.\n\nFRISSÍTVE 2026-11-15 16:59-es futás: a kormany.hu/atlathato/feljelentes hivatalos oldal 2026-11-13-i állapota szerint a 'p2m-cégcsoport és Balásy Gyula cégeihez kapcsolódó megrendelések' (hat feljelentés, TTM, összesen 3,3 Mrd Ft) tételnél a NAV Közép-magyarországi Bűnügyi Igazgatósága négy ügyben nyomozást rendelt el (a hivatalos oldal 2026-10-21-i tájékoztatása szerint) — ez korábban nem volt feljegyezve ebben a gyűjtőtételben. A gyűjtőtétel összesített összege és státusza (under_investigation) emiatt nem változik, csak ennek az egy komponensnek a nyomozási állása pontosodott.\n\nFRISSÍTVE 2026-11-06 12:00-ás futás: a kormany.hu/atlathato/feljelentes oldal 2026-11-05-i állapotában megjelent egy új, korábban nem rögzített tétel: 'Nemzetgazdasági Minisztérium delegációinak külföldi útjai' (Pénzügyminisztérium, 100+ millió forint, feljelentés 2026.10.26). A tétel felvételre került ebbe a gyűjtőbe. A hivatalos oldal összesítője eközben változatlanul maradt (csak az ügyszám nőtt), tehát az új tétel felvétele nem változtatta meg érdemben az összesített számot (kerekítési tartományon belül). (Korábbi megjegyzések megőrizve, l. korábbi verziók.)",
+   "verification_notes": "FRISSÍTVE 2026-12-17 05:55-ös futás: a 'Waberer's MFB-finanszírozás' tétel (77 Mrd Ft) önálló tétellé emelve a gyűjtőből, mert a Waberer's 2026-12-15/16-án kamatostul visszafizette a 100 millió eurós (kb. 38,4 Mrd Ft-os) kötvénysorozat teljes tartozását (l. önálló tétel: reported-waberers-mfb-kotveny-2026-09). Az összeg ennek megfelelően 993,69 Mrd Ft-ról 916,69 Mrd Ft-ra csökkentve, a dupla számolás elkerülése végett.\n\nFRISSÍTVE 2026-11-26 05:59-es futás: a 'civil szervezetek (pl. FICSAK)' tétel (1,5 milliárd Ft, Miniszterelnökség, 2026.07.14-i feljelentés) önálló tétellé emelve a gyűjtőből, mert a Nemzeti Nyomozó Iroda 2026. november 24-én tizenkét helyszínen házkutatást tartott az ügyben (l. önálló tétel: reported-civil-szervezetek-kiraly-nora-2026-11) — ez lényegesen túlnő a gyűjtőtétel korábbi, puszta feljelentés-szintű információján. Az összeg ennek megfelelően 995,19 Mrd Ft-ról 993,69 Mrd Ft-ra csökkentve, a dupla számolás elkerülése végett.\n\n(Korábbi megjegyzések megőrizve, l. előző verziók.)",
    "id": "reported-egyeb-miniszteriumi-18ugy-2026",
    "first_seen_at": "2026-09-28T15:02:40+00:00",
-   "updated_at": "2026-11-26T05:02:50+00:00"
+   "updated_at": "2026-12-18T05:05:55+00:00"
   },
   {
    "additional_sources": [
@@ -3347,10 +3380,10 @@
    },
    "status": "under_investigation",
    "subject": "Lélegeztetőgép- és maszkbeszerzés — bűnszervezet elleni NAV-fellépés (letartóztatások, nemzetközi elfogatóparancsok)",
-   "verification_notes": "FRISSÍTVE 2026-11-05 05:55-ös futás: Orbán Anita külügyminiszter 2026. november 4-i Facebook-bejegyzésében jelezte, hogy a Nemzeti Nyomozó Iroda bizonyítékokat foglalt le a Külügyminisztériumban a 2020-as, kínai lélegeztetőgép-/maszkbeszerzéshez kapcsolódóan; az NNI itt kifejezetten a beszerzés esetleges túlárazását és az eszközök alkalmazhatóságát vizsgálja hűtlen kezelés gyanújával — ez a korábban (l. alábbi, 2026-10-31-i megjegyzés) már jelzett, a NAV adócsalási/pénzmosási szálától elkülönülő NNI-vizsgálati szál konkrét, bejelentett eljárási lépése. Az alleged_amount_huf (660 M Ft, a NAV-ügy áfacsalási kára) és a confirmed_recovered_huf (0) nem változott; a 15,6 Mrd Ft-os teljes 2020-as beszerzési érték a cikk szerint is megegyezik a korábban rögzítettel. (Korábbi megjegyzések megőrizve, l. előző verzió.) FRISSÍTVE 2026-10-31 napi futás: a 24.hu dokumentumigénylése nyomán a 444.hu, Portfolio.hu és Contextus.hu 2026-10-30/31-én egy másik, a 2020-as lélegeztetőgép-beszerzéshez kapcsolódó beszállítót, a Limitless Medical Kft.-t mutatta be: a céget 2020.04.14-én alapították, 2020.04.16-án jegyezték be, és már 2020.04.17-én, illetve 04.22-én összesen 2,3 milliárd forint értékű szerződést kötött a Külügyminisztériummal, amit teljes egészében, a szállítás előtt előlegként fizettek ki. A cikkek szerint ez a 2,3 Mrd Ft a KÜM hivatalos, 300 Mrd Ft-os lélegeztetőgép-feljelentésének (l. reported-egyeb-miniszteriumi-18ugy-2026) része, és NEM kapcsolódik a NAV jelen tételben rögzített, OTT-One Nyrt.-t érintő bűnszervezeti ügyéhez — a Limitless Medical és az OTT-One különálló cég/ügy, ezért ide csak kereszthivatkozásként került be, az alleged_amount_huf (660 M Ft) és a confirmed_recovered_huf (0) nem változott. FRISSÍTVE 2026-10-29 17:12-es futás (megerősítés): a NAV sajtóközleménye (nav.gov.hu) és az adozona.hu megerősíti a korábban rögzített tényeket (800 lélegeztetőgép + 3 millió maszk, Kínából, 15,6 Mrd Ft összérték, 660+ M Ft áfacsalási kár, 1,5 Mrd Ft lefoglalt vagyon, egy fő elfogása Ausztriában, 11 gyanúsított kihallgatása); új részlet, hogy a haszon egy részét egy Egyesült Arab Emírségekben bejegyzett társasághoz utalták, a többit belföldön készpénzben vették fel. Az alleged_amount_huf (660 M Ft) és a confirmed_recovered_huf (0) nem változott. (Korábbi megjegyzések megőrizve, l. előző verzió.)",
+   "verification_notes": "FRISSÍTVE 2026-12-18 05:55-ös futás: a Győri Járásbíróság 2026. december 17-én (csütörtökön) elrendelte Májer Bálint, az OTT-One Nyrt. volt vezérigazgatójának letartóztatását. Májer december 16-án (szerdán) tért haza Baliról, ekkor vették őrizetbe (a vele szemben 2026. október 27-én kiadott elfogatóparancs nyomán). A bíróság a bizonyítás megnehezítésének és a bűnismétlésnek a veszélyét látta megalapozottnak, a szökés veszélyét nem, mivel önként hazatért. Az OTT-One a Külügyminisztériummal 4,7 milliárd forint, az Állami Egészségügyi Ellátóközponttal 7,7 milliárd forint értékben (összesen kb. 12,4 milliárd forint) szerződött 800 lélegeztetőgép és 3 millió védőmaszk szállítására; a hatóságok szerint akár 15,6 milliárd forintos kár is számon kérhető. Ez megerősíti és pontosítja a korábban (2026-10-27/30) már rögzített ügyet; az alleged_amount_huf (660 M Ft, a konkrét áfacsalási/pénzmosási kár) és a confirmed_recovered_huf (0) nem változott, a status (under_investigation) is marad. Forrás: 444.hu, 2026-12-17.",
    "id": "reported-lelegeztetogep-nav-bunszervezet-2026-10",
    "first_seen_at": "2026-10-28T05:05:43+00:00",
-   "updated_at": "2026-11-06T11:37:02+00:00"
+   "updated_at": "2026-12-18T05:05:55+00:00"
   },
   {
    "alleged_amount_huf": 21000000000,
@@ -3564,6 +3597,63 @@
    "id": "reported-mediatanacs-jutalom-2026-11",
    "first_seen_at": "2026-11-10T05:05:18+00:00",
    "updated_at": "2026-11-10T05:05:18+00:00"
+  },
+  {
+   "additional_sources": [
+    {
+     "name": "444.hu",
+     "published_date": "2026-12-15",
+     "url": "https://444.hu/2026/12/15/porschera-es-marketingre-is-jutott-a-veradasra-szant-200-milliobol-hegedus-zsolt-feljelentest-tett-takacs-peter-ellen"
+    },
+    {
+     "name": "Origo",
+     "published_date": "2026-12-15",
+     "url": "https://www.origo.hu/belpol/2026/12/takacs-peter-hegedus-zsolt-feljelentes-hutlen-kezeles"
+    },
+    {
+     "name": "Economx",
+     "published_date": "2026-12-15",
+     "url": "https://www.economx.hu/belfold/2026/12/15/hegedus-zsolt-feljelentes-verszallitas-koltsegvetesi-csalas/"
+    },
+    {
+     "name": "Szeged.hu",
+     "published_date": "2026-12-15",
+     "url": "https://szeged.hu/cikk/porschera-koltottek-az-orszagos-verellato-szolgalatnak-szant-tamogatas-egy-reszet-megy-a-feljelentes-hutlen-kezeles-miatt"
+    },
+    {
+     "name": "Globalhír.hu",
+     "published_date": "2026-12-15",
+     "url": "https://www.globalhir.hu/2026/12/15/feljelentest-tett-az-egeszsegugyi-miniszter-a-magyar-mentoszolgalat-alapitvany-ugyeben/"
+    },
+    {
+     "name": "Index",
+     "published_date": "2026-12-17",
+     "url": "https://index.hu/belfold/2026/12/17/hegedus-zsolt-takacs-peter-porsche-verszallitas"
+    },
+    {
+     "name": "HVG",
+     "published_date": "2026-12-17",
+     "url": "https://hvg.hu/itthon/20261217_hegedus-zsolt-takacs-peter-magyar-mentoszolgalat-alapitvany-porsche-cayenne"
+    }
+   ],
+   "alleged_amount_huf": 114252733,
+   "alleged_amount_text": "114 252 733 forint (a 2021-es, 200 millió forintos támogatásból nem igazolt rész; az elszámolásban egy személygépkocsi és marketingköltségek is szerepeltek)",
+   "confirmed_recovered_huf": 0,
+   "description": "Az Egészségügyi Minisztérium 2026. december 15-én feljelentést tett Takács Péter volt egészségügyi államtitkár és ismeretlen tettes ellen, különösen nagy vagyoni hátrányt okozó hűtlen kezelés és költségvetési csalás gyanúja miatt. A Magyar Mentőszolgálat Alapítvány 2021-ben 200 millió forint támogatást kapott sürgős vérszállításra és egy mobil véradóállomás működtetésére. A minisztérium 2026 februári felülvizsgálata szerint az alapítvány 114 252 733 forint felhasználását nem tudta megfelelően igazolni: egyes tételeknél hiányoztak a számlák, másoknál nem volt bizonyítható, hogy a kifizetés a támogatott célt szolgálta. A sajtó szerint az elszámolásban egy Porsche személygépkocsi vásárlása és marketingköltségek is szerepeltek.",
+   "ministry": "Egészségügyi Minisztérium",
+   "recovered_item_id": null,
+   "report_date": "2026-12-15",
+   "report_source": {
+    "name": "Kormany.hu",
+    "published_date": "2026-12-15",
+    "url": "https://kormany.hu/hirek/egy-porschet-is-elszamoltak-a-verszallitasra-adott-tamogatasbol-feljelentes-takacs-peter-volt-egeszsegugyi-allamtitkar-ellen"
+   },
+   "status": "reported",
+   "subject": "Magyar Mentőszolgálat Alapítvány — vérszállítási támogatás elszámolása",
+   "verification_notes": "FRISSÍTVE 2026-12-18 05:55-ös futás: az Economx 2026-12-17-i cikke szerint a vizsgálat megállapítása alapján a 200 millió forintos vérszállítási támogatásból több mint 54 millió forint Pesty László és Huth Gergely üzleti érdekeltségeihez köthető kifizetésként került elszámolásra; Takács Péter volt egészségügyi államtitkár 2026. április 24-én, a választás után 12 nappal, 186 millió forint összegben fogadta el a beszámolót annak ellenére, hogy a tárca belső vizsgálata súlyos szabálytalanságokat talált. Hegedűs Zsolt egészségügyi miniszter Facebook-bejegyzésében fényképpel is alátámasztva megismételte, hogy a támogatásból egy magánszemélytől vásárolt Porsche Cayenne-t számoltak el, és cáfolta Takács korábbi, azt tagadó állítását. Takács Péter továbbra is vitatja a Porsche-vásárlást, állítása szerint a Porsche Hungária (a hivatalos márkaimportőr) cégtől Skoda típusú gépkocsikat vásároltak. A vita jelenleg nyitott, egyik fél állítását sem erősítette meg független (hatósági vagy dokumentumos) forrás; a Vérlovagok csoport felfüggeszti tevékenységét, az Országos Vérellátó Szolgálat vezetője lemondott. Az alleged_amount_huf (114 252 733 Ft) és a confirmed_recovered_huf (0) nem változott, a status (reported) is marad, mivel formális hatósági eljárás elrendeléséről továbbra sincs megerősített hír. (Korábbi megjegyzés megőrizve, l. előző verzió.)",
+   "id": "reported-mentoszolgalat-alapitvany-takacs-2026-12",
+   "updated_at": "2026-12-18T05:05:55+00:00",
+   "first_seen_at": "2026-12-18T05:05:55+00:00"
   },
   {
    "alleged_amount_huf": 600000000,
@@ -4025,10 +4115,10 @@
    },
    "status": "under_investigation",
    "subject": "Neumann János Egyetemért Alapítvány — Tudásváros projekt és Optima Investment kötvényvásárlás",
-   "verification_notes": "FRISSÍTVE 2026-11-28-as futás: a Portfolio.hu (Telex nyomán, 2026-11-28 16:29) szerint az Állami Számvevőszék tíz ügyben fordult a Közbeszerzési Döntőbizottsághoz az alapítvány és érdekeltségei közbeszerzési eljárás nélküli szerződései miatt (ezek még gyanúk, nem megerősített jogsértések): öt ügy a kecskeméti kampuszberuházáshoz kapcsolódik (a kivitelezés kiszervezésétől a projektcég átvételéig), egy a bugaci ingatlan évi 100+ millió forintos üzemeltetési-karbantartási szerződéseihez (a cég ügyvezetője egyúttal az alapítvány felügyelőbizottságának elnöke is volt), kettő a Budapesti Metropolitan Egyetem 2024-es, végül elmaradt felvásárlásához kapcsolódó pénzügyi/adó átvilágítási és tranzakciós tanácsadási megbízásokhoz (a Közbeszerzési Döntőbizottság nyilvántartása szerint D.739/2026 és D.740/2026 ügyszámon, 2026-11-24-i beérkezéssel), a többi kommunikációs és eseménymenedzsment-megbízásokhoz. A cikk pontosított összegeket is közöl: a 2020-2021-es 144,5 milliárd forintos állami támogatásból az alapítvány 127,5 milliárd forintot fektetett az Optima-kötvényekbe; a beruházás befejezéséhez további 19,5 milliárd forint nettó állami forrásra volt szükség; az Optimától az alapítványnak járó, bizonytalanul behajtható követelés mintegy 113,5 milliárd forint. A végleges, részletes ÁSZ-jelentés várhatóan decemberben jelenik meg, az eddigi közlés csak a Döntőbizottsághoz fordulás tényét erősíti meg. (Korábbi megjegyzések megőrizve, l. előző verzió.)",
+   "verification_notes": "FRISSÍTVE 2026-12-18 05:55-ös futás: az Állami Számvevőszék 2026. december 17-én nyilvánosságra hozta a Neumann János Egyetemért Alapítvány gazdálkodásáról szóló jelentését, és emellett ismét bűncselekmény gyanúja (több bűncselekmény gyanúja, pontos minősítés a cikkben nem szerepel) miatt feljelentést tett, valamint a Közbeszerzési Döntőbizottsághoz is fordult. Új, pontosított adatok: a 127,5 milliárd forintos Optima-kötvénybefektetésen az ÁSZ becslése szerint mintegy 23,6 milliárd forint elmaradt hozam (egy tízéves állampapírhoz képest) keletkezett; a 2024-es beszámolóban akár 65,6 milliárd forintos el nem számolt értékvesztés is felmerülhetett; a kecskeméti Campus II beruházás tervezett 18 milliárd forintos nettó költsége legalább 38,1 milliárd forintra nőtt (a befejezés 2027 májusára várható, a kiegészítő állami forrás márciusban 19,5 milliárd forint volt); az alapítvány 2023-ban 1,2 milliárd forintért (bruttó), hasznosítási terv nélkül vásárolt egy wellnessrészleggel és borospincével ellátott bugaci ingatlanegyüttest, amely bevételt nem termelt, fenntartása évi 447,7 millió forintba került. Az egyetem vezetése 2026. november 27-én elhatárolódott az alapítvány korábbi működésétől. Forrás: Népszabadság (nszo.hu), 2026-12-17. (Korábbi megjegyzés megőrizve:) FRISSÍTVE 2026-11-28-as futás: a Portfolio.hu (Telex nyomán, 2026-11-28 16:29) szerint az Állami Számvevőszék tíz ügyben fordult a Közbeszerzési Döntőbizottsághoz az alapítvány és érdekeltségei közbeszerzési eljárás nélküli szerződései miatt (ezek még gyanúk, nem megerősített jogsértések): öt ügy a kecskeméti kampuszberuházáshoz kapcsolódik (a kivitelezés kiszervezésétől a projektcég átvételéig), egy a bugaci ingatlan évi 100+ millió forintos üzemeltetési-karbantartási szerződéseihez (a cég ügyvezetője egyúttal az alapítvány felügyelőbizottságának elnöke is volt), kettő a Budapesti Metropolitan Egyetem 2024-es, végül elmaradt felvásárlásához kapcsolódó pénzügyi/adó átvilágítási és tranzakciós tanácsadási megbízásokhoz, a többi kommunikációs és eseménymenedzsment-megbízásokhoz. A cikk pontosított összegeket is közöl: a 2020-2021-es 144,5 milliárd forintos állami támogatásból az alapítvány 127,5 milliárd forintot fektetett az Optima-kötvényekbe; a beruházás befejezéséhez további 19,5 milliárd forint nettó állami forrásra volt szükség; az Optimától az alapítványnak járó, bizonytalanul behajtható követelés mintegy 113,5 milliárd forint. (Korábbi megjegyzések megőrizve, l. előző verzió.)",
    "id": "reported-neumann-egyetem-optima-kotveny-2026-08",
    "first_seen_at": "2026-10-05T15:07:04+00:00",
-   "updated_at": "2026-11-28T16:03:34+00:00"
+   "updated_at": "2026-12-18T05:05:55+00:00"
   },
   {
    "additional_sources": [],
@@ -4545,6 +4635,13 @@
    "updated_at": "2026-11-06T11:37:02+00:00"
   },
   {
+   "additional_sources": [
+    {
+     "name": "Telex",
+     "published_date": "2026-12-14",
+     "url": "https://telex.hu/gazdasag/2026/12/14/nav-nyomozas-kdnp-alapitvany-dunakanyar"
+    }
+   ],
    "alleged_amount_huf": 2837000000,
    "alleged_amount_text": "legalább 2,837 milliárd forint (137 millió forint 2018-as ingatlanvásárlás és 2,7 milliárd forint felújítási támogatás, utóbbi 185 millió forintos túllépéssel)",
    "confirmed_recovered_huf": 0,
@@ -4559,10 +4656,10 @@
    },
    "status": "under_investigation",
    "subject": "Rétvári Bence-közeli alapítványi hálózat dunakanyari ingatlanjai (zebegényi Dohánypavilon)",
-   "verification_notes": "ÚJ TÉTEL 2026-12-14-es futás. A NAV Közép-magyarországi Bűnügyi Igazgatósága a 444.hu megkeresésére erősítette meg a nyomozást. A cikk az érintett alapítványokat a szövegben nem nevesíti egyértelműen, csak címkeként (Dunakanyari Védegylet Alapítvány, Millenniumi Pavilon Alapítvány, Családháló Alapítvány); a hálózat összesen négy dunakanyari ingatlant birtokol (Zebegény 2 db, Vác, Szob). Egyelőre egyetlen sajtóforrásból ismert, de a NAV hivatalosan megerősítette a nyomozás tényét; hivatalos közlemény (ügyészség/kormany.hu) még nem jelent meg. Összeg csak a Dohánypavilonra vonatkozik, a többi ingatlanra nincs adat.",
+   "verification_notes": "FRISSÍTVE 2026-12-16 15:55-ös futás: a Telex 2026-12-14-i, önálló cikke második független sajtóforrásként megerősíti a NAV nyomozását ugyanerről a dohánypavilon-ügyről, és további részleteket közöl: a foundation (Millenniumi Dohánypavilon Alapítvány) 2020–2025 között 98 millió forintot fordított személyi jellegű kiadásokra, ebből 42 millió forintot a vezető tisztségviselő juttatásaira; az alapítvány azzal védekezik, hogy egy 2026 áprilisi módosított támogatói döntés alapján használta fel a forrást. A négy dunakanyari ingatlan (2 Zebegény, 1 Vác, 1 Szob) megerősítve. Az alleged_amount_huf (2,837 Mrd Ft) és a status (under_investigation) nem változott, mivel a Telex sem közöl új, eltérő összeget. (Korábbi megjegyzés megőrizve:) ÚJ TÉTEL 2026-12-14-es futás. A NAV Közép-magyarországi Bűnügyi Igazgatósága a 444.hu megkeresésére erősítette meg a nyomozást. A cikk az érintett alapítványokat a szövegben nem nevesíti egyértelműen, csak címkeként (Dunakanyari Védegylet Alapítvány, Millenniumi Pavilon Alapítvány, Családháló Alapítvány); a hálózat összesen négy dunakanyari ingatlant birtokol (Zebegény 2 db, Vác, Szob). Egyelőre egyetlen sajtóforrásból ismert, de a NAV hivatalosan megerősítette a nyomozás tényét; hivatalos közlemény (ügyészség/kormany.hu) még nem jelent meg. Összeg csak a Dohánypavilonra vonatkozik, a többi ingatlanra nincs adat.",
    "id": "reported-retvari-zebegeny-dohanypavilon-2026-12",
    "first_seen_at": "2026-12-15T04:59:56+00:00",
-   "updated_at": "2026-12-15T04:59:56+00:00"
+   "updated_at": "2026-12-18T05:05:55+00:00"
   },
   {
    "additional_sources": [
@@ -4865,6 +4962,43 @@
    "id": "reported-szazadveg-kutatasok-2026-09",
    "first_seen_at": "2026-09-28T15:02:40+00:00",
    "updated_at": "2026-11-28T16:03:34+00:00"
+  },
+  {
+   "additional_sources": [
+    {
+     "name": "Kontroll.hu",
+     "published_date": "2026-12-16",
+     "url": "https://kontroll.hu/belfold/tisztitotuz-perzsel-a-szerencsejatek-zrt-nel-feljelentest-tett-az-allami-ceg/"
+    },
+    {
+     "name": "Contextus.hu",
+     "published_date": "2026-12-16",
+     "url": "https://contextus.hu/szerencsejatek-zrt-feljelentes-szponzoracio/"
+    },
+    {
+     "name": "ATV",
+     "published_date": "2026-12-16",
+     "url": "https://www.atv.hu/belfold/20261216/zsolti-bacsi-uggyel-orban-viktor"
+    }
+   ],
+   "alleged_amount_huf": null,
+   "alleged_amount_text": "A Szerencsejáték Service Nonprofit Kft. éves támogatási/szponzorációs kerete korábban 2–4 milliárd forint volt, 2025-ben közel 12 milliárd forintra nőtt, a 2026 áprilisi választást megelőző három hónapban pedig meghaladta a 8,2 milliárd forintot. A feljelentés több mint egy tucat szerződést érint; egyedi példák: a Magyar Turisztikai Szövetség Alapítvány választás előtti, 709 millió forintos (ki nem fizetett) támogatása, és a Szövetség a Nemzetért Alapítvány 80 millió forintos szponzorációja.",
+   "confirmed_recovered_huf": 0,
+   "description": "A Szerencsejáték Zrt. új vezetése 2026. december 16-án feljelentést tett ismeretlen tettes ellen hűtlen kezelés gyanújával a társaság és leányvállalata, a Szerencsejáték Service Nonprofit Kft. egyes szponzorációs és támogatási szerződései ügyében. A megbízott külső auditor előzetes megállapítása szerint a támogatási kérelmeket egy ötfős, az előző kormány alatt politikai alapon kinevezett testület szakmai indokok nélkül, politikai szempontok szerint bírálta el. Az érintett szervezetek között szerepel az Orbán Ráhelhez köthető Magyar Turisztikai Szövetség Alapítvány és a Szövetség a Nemzetért Alapítvány.",
+   "ministry": "Szerencsejáték Zrt. és leányvállalata, a Szerencsejáték Service Nonprofit Kft. (állami tulajdonú gazdasági társaság saját feljelentése, nem kormányzati/minisztériumi feljelentés)",
+   "recovered_item_id": null,
+   "report_date": "2026-12-16",
+   "report_source": {
+    "name": "HVG",
+    "published_date": "2026-12-16",
+    "url": "https://hvg.hu/kkv/20261216_szerencsejatek-zrt-atvilagitas-feljelentes-hutlen-kezeles"
+   },
+   "status": "reported",
+   "subject": "Szerencsejáték Zrt. — Orbán Ráhelhez köthető és más Fidesz-közeli szervezetek szponzorációs támogatásai",
+   "verification_notes": "ÚJ TÉTEL (2026-12-18 05:55-ös futás, hirkereso.hu lapszemléjén keresztül azonosítva). Legalább négy független sajtóforrás (HVG, Kontroll.hu, Contextus.hu, Pécsi STOP) egyezően számol be a 2026-12-16-i bejelentésről. Ez egy állami tulajdonú gazdasági társaság (Szerencsejáték Zrt.) saját, belső átvilágítás nyomán tett feljelentése, nem kormányzati/minisztériumi feljelentés, ezért nem szerepel a kormany.hu/atlathato/feljelentes hivatalos listáján. Az auditor megállapításai előzetesek, konkrét összesített kárösszeg nincs közölve, ezért alleged_amount_huf null; a vizsgált keretösszegeket és egyedi szerződéses tételeket az alleged_amount_text tartalmazza. Orbán Viktor titkársága korábban azt közölte, hogy a cég szabályszerűen és átláthatóan működött.",
+   "id": "reported-szerencsejatek-zrt-orban-csalad-2026-12",
+   "updated_at": "2026-12-18T05:05:55+00:00",
+   "first_seen_at": "2026-12-18T05:05:55+00:00"
   },
   {
    "additional_sources": [
@@ -5197,6 +5331,26 @@
    "updated_at": "2026-11-06T11:37:02+00:00"
   },
   {
+   "alleged_amount_huf": 77000000000,
+   "alleged_amount_text": "77 milliárd forint (két kötvénykibocsátás, 2022 és 2026, összesen; az MFB a kötvények kizárólagos jegyzője)",
+   "confirmed_recovered_huf": 38420000000,
+   "description": "Kapitány István gazdasági és energetikai miniszter 2026 szeptemberében feljelentést tett ismeretlen tettes ellen a Waberer's International Nyrt. (amelyben a miniszterelnök vejének érdekeltsége, a BDPST Equity 26,8 százalékos részesedéssel bír) két, összesen 77 milliárd forint értékű kötvénykibocsátása miatt, amelyeket a Magyar Fejlesztési Bank (MFB) kizárólagos jegyzőként finanszírozott a 2026 áprilisi választás előtt, a miniszter szerint a bank saját forrásköltségénél kedvezőbb feltételekkel. A Waberer's elutasítja, hogy jogellenes előnyben részesült volna, állítása szerint a finanszírozás piaci vállalati forrásbevonás volt, nem vissza nem térítendő állami támogatás.",
+   "ministry": "Gazdasági és Energetikai Minisztérium",
+   "recovered_item_id": "visszaszerzes-waberers-mfb-kotveny-2026-12",
+   "report_date": "2026-09-07",
+   "report_source": {
+    "name": "444.hu",
+    "published_date": "2026-09-07",
+    "url": "https://444.hu/2026/09/07/feljelentest-tesz-a-gazdasagi-es-energetikai-miniszterium-a-tiborczeknak-adott-allami-kolcson-miatt"
+   },
+   "status": "partially_recovered",
+   "subject": "Waberer's (Tiborcz István érdekeltség) — MFB-kötvényfinanszírozás kedvezményes feltételekkel",
+   "verification_notes": "ÚJ, ÖNÁLLÓ TÉTEL (2026-12-17 05:55-ös futás) — kiemelve a reported-egyeb-miniszteriumi-18ugy-2026 gyűjtőtételből, mert a 100 millió eurós (2026 márciusi) kötvénysorozatot a Waberer's 2026-12-15/16-án kamatostul, lejárat előtt teljes egészében visszafizette (l. items/visszaszerzes-waberers-mfb-kotveny-2026-12). A visszafizetés csak a 2026 márciusi, 100 millió eurós (kb. 38,4 Mrd Ft-os) kötvénysorozatot érinti; a 2022-es kötvénykibocsátás (a 77 Mrd Ft-os összesített feljelentett összeg fennmaradó része) sorsáról a sajtó nem közöl új információt, ezért a confirmed_recovered_huf egyelőre csak a ténylegesen megerősített, 2026-decemberi visszafizetést tükrözi, a status partially_recovered. A gyűjtőtételben ez a komponens (77 Mrd Ft) kivonásra került a dupla számolás elkerülése végett.",
+   "id": "reported-waberers-mfb-kotveny-2026-09",
+   "updated_at": "2026-12-18T05:05:55+00:00",
+   "first_seen_at": "2026-12-18T05:05:55+00:00"
+  },
+  {
    "alleged_amount_huf": 300000000000,
    "alleged_amount_text": "Az állam több mint 300 milliárd forintot kér vissza a Zugló városközpont irodakomplexum korábban kifizetett vételárából (a szerződés szerinti nettó vételár 254,8 milliárd forint, a bruttó eladási ár 323,6 milliárd forint volt). A csődeljárásban az összes hitelező (58 hitelező, köztük bankok) együttes követelése a Forbes.hu szerint 502 milliárd forint; ebből a legnagyobb hitelező az állam.",
    "confirmed_recovered_huf": 0,
@@ -5224,18 +5378,18 @@
    "url": "https://magyarnemzet.hu/gazdasag/2026/09/allamadossag-novekedes"
   },
   "allamadossag_huf": 65716000000000,
-  "collected_at": "2026-12-15T11:58:43+01:00",
+  "collected_at": "2026-12-18T05:55:00+01:00",
   "elozo": {
    "allamadossag": {
     "period": null,
     "value_huf": null
    },
    "inflacio_eves": {
-    "period": "2026-11",
-    "value": 2.2
+    "period": "2026-10",
+    "value": 2
    },
    "inflacio_havi": {
-    "period": "2026-11",
+    "period": "2026-10",
     "value": 0.3
    },
    "inflacio_varhato": {
@@ -5312,15 +5466,15 @@
     "key": "jegybanki_alapkamat",
     "label_en": "Central bank base rate",
     "label_hu": "Jegybanki alapkamat",
-    "note_en": "The next rate decision meeting is 15 Dec 2026 (today); the outcome is not yet known at this run time (late morning).",
-    "note_hu": "A soron következő kamatdöntő ülés 2026. december 15-én (a jelen futás napján) lesz; az eredmény e futás idején (délelőtt) még nem ismert.",
-    "period": "2026-11-17",
-    "prev_period": "2026-10-20",
+    "note_en": "Unchanged since the 2026-12-15 rate decision.",
+    "note_hu": "Nem változott a 2026-12-15-i kamatdöntés óta.",
+    "period": "2026-12-15",
+    "prev_period": "2026-11-17",
     "prev_value": 5.5,
     "source": {
      "name": "Telex (MNB Monetáris Tanács döntése)",
-     "publish_date": "2026-11-17",
-     "url": "https://telex.hu/gazdasag/2026/11/17/alapkamat-kamatdontes-monetaris-tanacs-5-5-szazalek"
+     "publish_date": "2026-12-15",
+     "url": "https://telex.hu/gazdasag/2026/12/15/kamatdontes-monetaris-tanacs-december-jegybanki-alapkamat"
     },
     "unit": "%",
     "value": 5.5
@@ -5329,18 +5483,18 @@
     "key": "eur_huf",
     "label_en": "Official EUR/HUF rate (MNB)",
     "label_hu": "Euró hivatalos árfolyama (MNB)",
-    "note_en": "Today's (2026-12-15) rate is not yet published at this run time; the official MNB USD rate on 2026-12-14 was about 342.0 Ft/USD.",
-    "note_hu": "A mai (2026-12-15-i) árfolyam e futás idején még nem publikus; a dollár hivatalos MNB-árfolyama 2026-12-14-én kb. 342,0 Ft/USD volt.",
-    "period": "2026-12-14",
-    "prev_period": "2026-12-11",
-    "prev_value": 368.31,
+    "note_en": "No newer official fixing was available today; 2026-12-17 (366.2 Ft/EUR) remains the latest.",
+    "note_hu": "A mai napon (2026-12-18) sem jelent meg újabb hivatalos fixing; a 2026-12-17-i (366,2 Ft/EUR) az utolsó elérhető. A dollár árfolyama ugyanekkor 342,18 Ft/USD.",
+    "period": "2026-12-17",
+    "prev_period": "2026-12-15",
+    "prev_value": 368.08,
     "source": {
      "name": "MNB hivatalos árfolyamok",
-     "publish_date": "2026-12-14",
+     "publish_date": "2026-12-17",
      "url": "https://www.mnb.hu/arfolyamok"
     },
     "unit": "Ft/EUR",
-    "value": 368.13
+    "value": 366.2
    },
    {
     "key": "brutto_atlagkereset",
@@ -5436,48 +5590,115 @@
    "publish_date": "2026-09-22",
    "url": "https://www.portfolio.hu/gazdasag/20260922/itt-az-mnb-uj-elorejelzese-hiaba-a-nemzetkozi-kockazatok-mersekelt-marad-az-idei-inflacio-864484"
   },
-  "id": "2026-12-15T11-58"
+  "id": "2026-12-18T05-55"
  },
  "last_run": {
   "errors": [
-   "A kormany.hu/atlathato/feljelentes oldal aktuális állapota (68 ügy, 4069 Mrd Ft, 2026-12-02-i állapot) változatlan volt az előző (2026-12-15 04:55-ös) futáshoz képest — nem volt szükség frissítésre.",
-   "Az mnvvh.hu/hirek legújabb bejegyzése (2026-12-12, NVVH-eljárásrendi kormányrendelet) és az ugyeszseg.hu legújabb bejegyzése (2026-11-19, Matolcsy-ügy) nem hozott új, a meglévő tételekhez képest érdemi adatot ebben a futásban.",
-   "Az MNB 2026-12-15-i kamatdöntésének eredménye e futás idején (délelőtt) még nem ismert; az EUR/HUF és USD/HUF hivatalos árfolyam e futás idején sem frissült a 2026-12-14-i állapothoz képest.",
-   "Az ÁKK hivatalos statisztikai oldala (akk.hu) ezúttal sem volt közvetlenül lekérhető; az államadósság értéke változatlanul a 2026-07-31-i (Magyar Nemzet/ÁKK-adatra hivatkozó) állapotot tükrözi.",
-   "A hirkereso.hu lapszemléjén talált 'B+N Referencia/NER takarítócég átvilágítása' (Privátbankár, Forbes, 2026-12-14) téma már a 2026-12-14-i futásban rögzítésre került a reported-bn-referencia-korhaz-atvilagitas-2026-12 tételként, új érdemi adat (összeg, tényleges feljelentés) nem merült fel.",
-   "A Seszták/Tállai-ügyben (reported-sesztak-miklos-korrupcio-2026-09) és az MNB-alapítványok ügyében (reported-mnb-matolcsy-alapitvanyok-2026-09, Stofa György moszkvai elfogása) a legutóbbi (2026-12-09/10-i) fejlemények már korábbi futásokban rögzítésre kerültek; e futásban (2026-12-13 és 2026-12-15 közötti időszakra) sem a sajtó, sem az mnvvh.hu, sem az ugyeszseg.hu nem közölt új fejleményt egyik ügyben sem.",
-   "Legalább 12 tematikus keresés (megtakarítás, visszaszerzés, EU-forrás érkezett/elveszett, feljelentés, túlárazás, adófizetők pénze/pazarlás, spórolt az állam, K-Monitor) nem hozott 2026-12-13 és 2026-12-15 közötti, a meglévő adattártól eltérő, új és ellenőrizhető tételt."
+   "Forbes.hu cikk (MNB-botrány/Neumann ÁSZ-jelentés) 403-as hibával nem volt elérhető WebFetch-csel közvetlenül — tartalma más forrásból (nszo.hu) megerősítve és rögzítve.",
+   "24.hu cikk (Szerencsejáték Zrt.) WebFetch-csel nem volt elérhető — tartalma HVG, Kontroll.hu és Contextus.hu alapján rögzítve.",
+   "A 'Meglérkezett a 112 milliárd a kórházakhoz' (Népszabadság, 2026-12-17) hír rutinszerű költségvetési/beszállítói kifizetés, nem minősül elszámoltatási jellegű megtakarításnak/visszaszerzésnek, ezért nem került fel az items kollekcióba.",
+   "A Libri/Bookline állami irányításváltozata/oszdalékfizetése (Economx, 2026-12-17) önmagában nem egyértelműen megtakarítás/visszaszerzés esemény, konkrét forrás és részletek hiányában nem került fel; következő futásban érdemes lehet rákeresni.",
+   "Az EB kotelezettsegszegési eljárásokról szóló 2026-12-17-i hír (Magyar Hirlap) jogi megfelelési ügyekre (például médiaszabadág) vonatkozik, nem uniós forrás elvesztésére, ezért nem került fel a lost_items közé.",
+   "KSH decemberi (novemberi utáni) inflációs gyorstájékoztató e futás idején még nem jelent meg, a makro-pillanatkép a legutóbbi (2026-11) adatokat és a változatlan MNB-fixinget viszi tovább.",
+   "A SAFE védelmi hitelprogram második körében Magyarországnak allokált kb. 1,7 milliárd euró (Index.hu, 2026-12-17) még nem véglegesen megállapodott összeg (2027-02-15-ig kell nemzeti tervet benyújtani) — az eu-forras-safe-vedelmi-hitel-2026-10 tétel verification_notes mezejében rögzítve, az agreed_huf nem módosítva."
   ],
   "eu_lost_items_new": 0,
-  "finished_at": "2026-12-15T12:10:00+01:00",
+  "finished_at": "2026-12-18T06:45:00+01:00",
   "items_duplicate": 0,
-  "items_found_total": 0,
+  "items_found_total": 6,
   "items_needs_review": 0,
   "items_new": 0,
-  "reported_cases_new": 0,
-  "reported_cases_updated": 0,
+  "reported_cases_new": 1,
+  "reported_cases_updated": 4,
   "sources_checked": [
-   "kormany.hu/atlathato/feljelentes",
-   "mnvvh.hu/hirek",
-   "ugyeszseg.hu/kozponti-nyomozo-fougyeszseg",
-   "hirkereso.hu",
-   "k-monitor.hu (site:-keresés)",
-   "Telex",
+   "kormany.hu/atlathato/feljelentes (változatlan: 68 ügy, 4069 Mrd Ft, 2026-12-02-i állapot)",
+   "hirkereso.hu (főoldal, Gazdaság/Politika)",
+   "k-monitor.hu (WebSearch, nincs új releváns találat)",
+   "mnvvh.hu/hirek (nincs 2026-12-15–18 közötti új ügy)",
+   "ugyeszseg.hu/category/hirek/kozponti-nyomozo-fougyeszseg (nincs új közpénz-vonatkozású tétel ebben a futásban)",
+   "nszo.hu (Népszabadság)",
+   "24.hu",
+   "hvg.hu",
+   "kontroll.hu",
+   "contextus.hu",
+   "atv.hu",
    "444.hu",
-   "HVG",
-   "Portfolio.hu",
-   "Index.hu",
-   "Infostart.hu",
-   "Economx",
-   "Privátbankár.hu",
-   "Pénzcentrum",
-   "Adózóna",
-   "vg.hu"
+   "economx.hu",
+   "index.hu",
+   "telex.hu",
+   "forbes.hu (403, nem elérhető közvetlen lekéréssel)",
+   "mnb.hu/arfolyamok",
+   "portfolio.hu",
+   "privatbankar.hu"
   ],
-  "started_at": "2026-12-15T11:55:00+01:00",
-  "id": "2026-12-15T11-58"
+  "started_at": "2026-12-18T05:55:00+01:00",
+  "id": "2026-12-18T05-55"
  },
  "run_history": [
+  {
+   "finished_at": "2026-12-18T06:45:00+01:00",
+   "started_at": "2026-12-18T05:55:00+01:00",
+   "items_new": 0,
+   "reported_cases_new": 1,
+   "reported_cases_updated": 4,
+   "eu_lost_items_new": 0
+  },
+  {
+   "finished_at": "2026-12-17T16:40:00+01:00",
+   "started_at": "2026-12-17T15:55:00+01:00",
+   "items_new": 0,
+   "reported_cases_new": 0,
+   "reported_cases_updated": 2,
+   "eu_lost_items_new": 0
+  },
+  {
+   "finished_at": "2026-12-17T12:30:00+01:00",
+   "started_at": "2026-12-17T11:55:00+01:00",
+   "items_new": 0,
+   "reported_cases_new": 0,
+   "reported_cases_updated": 0,
+   "eu_lost_items_new": 0
+  },
+  {
+   "finished_at": "2026-12-17T06:40:00+01:00",
+   "started_at": "2026-12-17T05:55:00+01:00",
+   "items_new": 1,
+   "reported_cases_new": 1,
+   "reported_cases_updated": 1,
+   "eu_lost_items_new": 0
+  },
+  {
+   "finished_at": "2026-12-16T16:35:00Z",
+   "started_at": "2026-12-16T15:55:00Z",
+   "items_new": 0,
+   "reported_cases_new": 0,
+   "reported_cases_updated": 1,
+   "eu_lost_items_new": 0
+  },
+  {
+   "finished_at": "2026-12-16T11:40:00Z",
+   "started_at": "2026-12-16T10:55:00Z",
+   "items_new": 0,
+   "reported_cases_new": 1,
+   "reported_cases_updated": 0,
+   "eu_lost_items_new": 0
+  },
+  {
+   "finished_at": "2026-12-16T05:40:00Z",
+   "started_at": "2026-12-16T04:55:00Z",
+   "items_new": 0,
+   "reported_cases_new": 0,
+   "reported_cases_updated": 0,
+   "eu_lost_items_new": 0
+  },
+  {
+   "finished_at": "2026-12-15T16:20:00+01:00",
+   "started_at": "2026-12-15T15:55:00+01:00",
+   "items_new": 0,
+   "reported_cases_new": 0,
+   "reported_cases_updated": 0,
+   "eu_lost_items_new": 0
+  },
   {
    "finished_at": "2026-12-15T12:10:00+01:00",
    "started_at": "2026-12-15T11:55:00+01:00",
@@ -6213,111 +6434,44 @@
    "reported_cases_new": 0,
    "reported_cases_updated": 0,
    "eu_lost_items_new": 0
-  },
-  {
-   "finished_at": "2026-11-14T17:40:00+01:00",
-   "started_at": "2026-11-14T16:56:00+01:00",
-   "items_new": 0,
-   "reported_cases_new": 0,
-   "reported_cases_updated": 0,
-   "eu_lost_items_new": 0
-  },
-  {
-   "finished_at": "2026-11-14T12:40:00+01:00",
-   "started_at": "2026-11-14T11:56:00+01:00",
-   "items_new": 0,
-   "reported_cases_new": 0,
-   "reported_cases_updated": 1,
-   "eu_lost_items_new": 0
-  },
-  {
-   "finished_at": "2026-11-14T06:40:00+01:00",
-   "started_at": "2026-11-14T05:55:00+01:00",
-   "items_new": 0,
-   "reported_cases_new": 0,
-   "reported_cases_updated": 0,
-   "eu_lost_items_new": 0
-  },
-  {
-   "finished_at": "2026-11-13T17:06:00+01:00",
-   "started_at": "2026-11-13T17:03:00+01:00",
-   "items_new": 0,
-   "reported_cases_new": 1,
-   "reported_cases_updated": 1,
-   "eu_lost_items_new": 0
-  },
-  {
-   "finished_at": "2026-11-13T12:45:00+01:00",
-   "started_at": "2026-11-13T12:01:00+01:00",
-   "items_new": 0,
-   "reported_cases_new": 1,
-   "reported_cases_updated": 1,
-   "eu_lost_items_new": 0
-  },
-  {
-   "finished_at": "2026-11-13T06:15:00+01:00",
-   "started_at": "2026-11-13T05:56:00+01:00",
-   "items_new": 0,
-   "reported_cases_new": 0,
-   "reported_cases_updated": 0,
-   "eu_lost_items_new": 0
-  },
-  {
-   "finished_at": "2026-11-12T17:30:00+01:00",
-   "started_at": "2026-11-12T16:55:00+01:00",
-   "items_new": 0,
-   "reported_cases_new": 1,
-   "reported_cases_updated": 0,
-   "eu_lost_items_new": 0
-  },
-  {
-   "finished_at": "2026-11-12T12:40:00+01:00",
-   "started_at": "2026-11-12T11:56:00+01:00",
-   "items_new": 0,
-   "reported_cases_new": 0,
-   "reported_cases_updated": 0,
-   "eu_lost_items_new": 0
   }
  ],
  "run_summary": {
-  "run_id": "2026-12-15T11:00:49+00:00",
-  "new": 0,
-  "modified": 0,
-  "confirmed_only": 0,
-  "touched": 0,
+  "run_id": "2026-12-18T05:05:55+00:00",
+  "new": 4,
+  "modified": 1,
+  "confirmed_only": 4,
+  "touched": 9,
   "pending_review": 4,
   "by_section": {
    "items": {
-    "new": 0,
+    "new": 1,
     "modified": 0,
-    "confirmed_only": 0
+    "confirmed_only": 1
    },
    "reported_cases": {
-    "new": 0,
-    "modified": 0,
-    "confirmed_only": 0
+    "new": 3,
+    "modified": 1,
+    "confirmed_only": 3
    }
   },
-  "new_ids": [],
-  "modified_ids": [],
-  "confirmed_ids": []
+  "new_ids": [
+   "i:visszaszerzes-waberers-mfb-kotveny-2026-12",
+   "r:reported-mentoszolgalat-alapitvany-takacs-2026-12",
+   "r:reported-szerencsejatek-zrt-orban-csalad-2026-12",
+   "r:reported-waberers-mfb-kotveny-2026-09"
+  ],
+  "modified_ids": [
+   "r:reported-egyeb-miniszteriumi-18ugy-2026"
+  ],
+  "confirmed_ids": [
+   "i:eu-forras-safe-vedelmi-hitel-2026-10",
+   "r:reported-lelegeztetogep-nav-bunszervezet-2026-10",
+   "r:reported-neumann-egyetem-optima-kotveny-2026-08",
+   "r:reported-retvari-zebegeny-dohanypavilon-2026-12"
+  ]
  },
  "run_summary_history": [
-  {
-   "run_id": "2026-10-31T11:01:33+00:00",
-   "by_section": {
-    "items": {
-     "new": 0,
-     "modified": 0,
-     "confirmed_only": 0
-    },
-    "reported_cases": {
-     "new": 0,
-     "modified": 0,
-     "confirmed_only": 0
-    }
-   }
-  },
   {
    "run_id": "2026-10-31T16:03:57+00:00",
    "by_section": {
@@ -7800,6 +7954,21 @@
      "new": 0,
      "modified": 0,
      "confirmed_only": 0
+    }
+   }
+  },
+  {
+   "run_id": "2026-12-18T05:05:55+00:00",
+   "by_section": {
+    "items": {
+     "new": 1,
+     "modified": 0,
+     "confirmed_only": 1
+    },
+    "reported_cases": {
+     "new": 3,
+     "modified": 1,
+     "confirmed_only": 3
     }
    }
   }
