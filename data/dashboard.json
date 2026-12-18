@@ -1,6 +1,6 @@
 {
  "schema_version": 1,
- "generated_at": "2026-12-18T11:02:57+00:00",
+ "generated_at": "2026-12-18T16:01:02+00:00",
  "summary": {
   "megtakaritas_verified_huf": 2996290700000,
   "visszaszerzes_verified_huf": 1676639300000,
@@ -5378,7 +5378,7 @@
    "url": "https://magyarnemzet.hu/gazdasag/2026/09/allamadossag-novekedes"
   },
   "allamadossag_huf": 65716000000000,
-  "collected_at": "2026-12-18T05:55:00+01:00",
+  "collected_at": "2026-12-18T15:55:00+01:00",
   "elozo": {
    "allamadossag": {
     "period": null,
@@ -5483,18 +5483,18 @@
     "key": "eur_huf",
     "label_en": "Official EUR/HUF rate (MNB)",
     "label_hu": "Euró hivatalos árfolyama (MNB)",
-    "note_en": "No newer official fixing was available today; 2026-12-17 (366.2 Ft/EUR) remains the latest.",
-    "note_hu": "A mai napon (2026-12-18) sem jelent meg újabb hivatalos fixing; a 2026-12-17-i (366,2 Ft/EUR) az utolsó elérhető. A dollár árfolyama ugyanekkor 342,18 Ft/USD.",
-    "period": "2026-12-17",
-    "prev_period": "2026-12-15",
-    "prev_value": 368.08,
+    "note_en": "USD rate on the same day was 341.18 Ft/USD.",
+    "note_hu": "A dollár árfolyama ugyanekkor 341,18 Ft/USD.",
+    "period": "2026-12-18",
+    "prev_period": "2026-12-17",
+    "prev_value": 366.2,
     "source": {
      "name": "MNB hivatalos árfolyamok",
-     "publish_date": "2026-12-17",
+     "publish_date": "2026-12-18",
      "url": "https://www.mnb.hu/arfolyamok"
     },
     "unit": "Ft/EUR",
-    "value": 366.2
+    "value": 365.98
    },
    {
     "key": "brutto_atlagkereset",
@@ -5545,6 +5545,7 @@
     "key": "kozponti_alrendszer_hiany",
     "label_en": "Central government deficit (year to date)",
     "label_hu": "Központi alrendszer hiánya (év eleje óta)",
+    "note_en": null,
     "note_hu": "A novemberi gyorsjelentés e futás idején sem jelent meg.",
     "period": "2026 január–október",
     "prev_period": "2026 január–szeptember",
@@ -5561,6 +5562,7 @@
     "key": "allamadossag_gdp_arany",
     "label_en": "Government debt to GDP",
     "label_hu": "Államadósság a GDP arányában",
+    "note_en": null,
     "note_hu": "A 2026 Q3-i adat e futás idején sem jelent meg megbízhatóan azonosítható formában.",
     "period": "2026-06-30",
     "prev_period": "2026-03-31",
@@ -5590,42 +5592,51 @@
    "publish_date": "2026-09-22",
    "url": "https://www.portfolio.hu/gazdasag/20260922/itt-az-mnb-uj-elorejelzese-hiaba-a-nemzetkozi-kockazatok-mersekelt-marad-az-idei-inflacio-864484"
   },
-  "id": "2026-12-18T05-55"
+  "id": "2026-12-18T15-55"
  },
  "last_run": {
   "errors": [
-   "ugyeszseg.hu (Központi Nyomozó Főügyészség hírrovata) ezen a futáson nem lett külön lekérve (időkeret), a következő futásra marad.",
-   "A kiegészítő sajtókeresések 2026 december közepénél korábbi (szeptember-novemberi) találatokat adtak vissza a 'megtakarítás'/'vagyonvisszaszerzés'/'túlárazás' kulcsszavakra, friss (2026-12-15 és 12-18 közötti) új items-kategóriás tételt nem sikerült azonosítani ezen a futáson túl a már korábban rögzített (Rogán Antal, Mentőszolgálat Alapítvány, Szerencsejáték Zrt.) frissítéseken."
+   "Ez a futás csak kb. 10 órával az előző (2026-12-18 05:55-ös) futás után indult, ezért a 3 napos figyelési ablakban alig volt új, még nem rögzített tény.",
+   "Alteo/Éltex-ügy (rendőrségi vizsgálat, hatszoros túlárazás gyanúja, Tiborcz István üzleti köréhez köthető eladó) — NEM került fel: tőzsdei magáncég (Alteo) és magánszemélyek közötti üzleti vita, nem állami/közpénzt érintő ügy, ezért nem felel meg a reported_cases-szabálynak.",
+   "Varga Mihály balatoni (gyenesdiási) villája — csak 2021-2022-es Átlátszó-cikkek, friss (2026-as) hatósági vizsgálatra utaló forrás nem található, ezért nem került fel.",
+   "Budapesti Nagykörút EU-s (TOP Plusz) felújítási támogatása (4,5 Mrd Ft megítélve, +5,47 Mrd Ft elbírálás alatt) — önkormányzati szintű, rutinszerű uniós pályázati forrás, nem a nemzeti szintű EU-keretek (RRF/kohéziós/SAFE/Norvég Alap stb.) része, ezért nem vettük fel önálló eu_forras tételként.",
+   "Miskolc 7 Mrd Ft-os válságtámogatása — önkormányzati mentőcsomag, nem egyértelműen illeszkedik a figyelt kategóriákba, ezért nem került fel."
   ],
   "eu_lost_items_new": 0,
-  "finished_at": "2026-12-18T11:40:00Z",
+  "finished_at": "2026-12-18T16:40:00+01:00",
   "items_duplicate": 0,
   "items_found_total": 0,
   "items_needs_review": 0,
   "items_new": 0,
-  "reported_cases_new": 2,
+  "reported_cases_new": 0,
   "reported_cases_updated": 0,
   "sources_checked": [
-   "kormany.hu/atlathato/feljelentes",
-   "hirkereso.hu",
-   "mnvvh.hu/hirek",
-   "k-monitor.hu (WebSearch)",
+   "kormany.hu/atlathato/feljelentes (2026-12-02-i állapot, 68 ügy / 4069 Mrd Ft — változatlan az előző, 2026-12-18 05:55-ös futáshoz képest)",
+   "mnvvh.hu/hirek (csak eljárási/korábban már rögzített fejlemények: BRFK-házkutatás BV-főtiszteknél, Tállai András kihallgatása, Stofa György moszkvai elfogása — mind már rögzítve)",
+   "ugyeszseg.hu/category/hirek/kozponti-nyomozo-fougyeszseg (egyetlen friss tétel: reptéri vesztegetési ügy, nem közpénzt érint)",
+   "k-monitor.hu (WebSearch, nincs új, még nem rögzített releváns találat)",
+   "hirkereso.hu (Gazdaság/Politika rovat áttekintve)",
    "telex.hu",
    "444.hu",
-   "index.hu",
    "hvg.hu",
+   "index.hu",
    "origo.hu",
    "portfolio.hu",
    "economx.hu",
-   "vg.hu",
-   "penzcentrum.hu",
-   "infostart.hu",
-   "privatbankar.hu"
+   "mnb.hu/arfolyamok"
   ],
-  "started_at": "2026-12-18T10:55:00Z",
-  "id": "2026-12-18T10-55"
+  "started_at": "2026-12-18T15:55:00+01:00",
+  "id": "2026-12-18T15-55"
  },
  "run_history": [
+  {
+   "finished_at": "2026-12-18T16:40:00+01:00",
+   "started_at": "2026-12-18T15:55:00+01:00",
+   "items_new": 0,
+   "reported_cases_new": 0,
+   "reported_cases_updated": 0,
+   "eu_lost_items_new": 0
+  },
   {
    "finished_at": "2026-12-18T11:40:00Z",
    "started_at": "2026-12-18T10:55:00Z",
@@ -6417,18 +6428,10 @@
    "reported_cases_new": 0,
    "reported_cases_updated": 1,
    "eu_lost_items_new": 0
-  },
-  {
-   "finished_at": "2026-11-15T12:40:00+01:00",
-   "started_at": "2026-11-15T11:58:00+01:00",
-   "items_new": 0,
-   "reported_cases_new": 0,
-   "reported_cases_updated": 0,
-   "eu_lost_items_new": 0
   }
  ],
  "run_summary": {
-  "run_id": "2026-12-18T11:02:57+00:00",
+  "run_id": "2026-12-18T16:01:02+00:00",
   "new": 0,
   "modified": 0,
   "confirmed_only": 0,
@@ -6451,21 +6454,6 @@
   "confirmed_ids": []
  },
  "run_summary_history": [
-  {
-   "run_id": "2026-11-01T05:01:39+00:00",
-   "by_section": {
-    "items": {
-     "new": 0,
-     "modified": 0,
-     "confirmed_only": 0
-    },
-    "reported_cases": {
-     "new": 0,
-     "modified": 0,
-     "confirmed_only": 0
-    }
-   }
-  },
   {
    "run_id": "2026-11-01T11:07:32+00:00",
    "by_section": {
@@ -7938,6 +7926,21 @@
   },
   {
    "run_id": "2026-12-18T11:02:57+00:00",
+   "by_section": {
+    "items": {
+     "new": 0,
+     "modified": 0,
+     "confirmed_only": 0
+    },
+    "reported_cases": {
+     "new": 0,
+     "modified": 0,
+     "confirmed_only": 0
+    }
+   }
+  },
+  {
+   "run_id": "2026-12-18T16:01:02+00:00",
    "by_section": {
     "items": {
      "new": 0,
