@@ -1,13 +1,13 @@
 {
  "schema_version": 1,
- "generated_at": "2026-12-19T05:00:32+00:00",
+ "generated_at": "2026-12-19T11:05:30+00:00",
  "summary": {
   "megtakaritas_verified_huf": 2996290700000,
   "visszaszerzes_verified_huf": 1676639300000,
   "eu_forras_verified_huf": 8253210000000,
   "eu_forras_lost_huf": 730000000000,
   "items_count": 47,
-  "reported_cases_count": 108
+  "reported_cases_count": 115
  },
  "items": [
   {
@@ -130,10 +130,10 @@
    "source_url": "https://telex.hu/kulfold/2026/05/29/magyar-peter-ursula-von-der-leyen-unios-penzek-targyalas-helyreallitasi-alap-kohezios-penzek",
    "status": "verified",
    "subject": "Befagyasztott EU-s (RRF + kohéziós) források feloldásáról szóló megállapodás",
-   "verification_notes": "FRISSÍTVE 2026-12-08 06:xx-es futás (Portfolio.hu, 2026-12-05 és 2026-12-06): a cikkek megerősítik a korábban (2026-12-05-i futásban) már rögzített, kb. 2,2 Mrd EUR (814 Mrd Ft, egyetemi autonómia/akadémiai szabadság) és kb. 500 M EUR (gyermekvédelmi törvény) blokkolt tételek pontos hátterét: az egyetemi autonómia feltételét a 2026 júniusi kuratóriumi törvénymódosítás (döntési jog visszaadása az egyetemi szenátusoknak) és az októberi Tanácsi döntés (feltételességi eljárás lezárása) nyomán a Bizottságnak a benyújtandó önértékelés alapján, annak beérkezésétől legfeljebb 3 hónapon belül kell elbírálnia; a gyermekvédelmi törvény feltételét az EU Bírósága 2026 áprilisi ítélete, majd az októberi törvénymódosítás (a homoszexualitás/nemváltás/nemi identitás megjelenítésének tilalma törölve a 6/A §-ból, a kiskorúaknak szóló pornográf tartalom tilalma megmaradt) nyomán kell újraértékelnie. A cikk emellett megerősíti, hogy a 2026. november 20-i részleges RRF-jóváhagyáshoz kapcsolódó, kb. 9,1 milliárd eurós (kb. 3367 Mrd Ft) kifizetésről az EU Tanácsának formális, decemberi döntése után várható végleges döntés, a kifizetés pedig december végéig megtörténhet — ez megegyezik a korábban (2026-11-20-i futásban) rögzített, 2026.12.31-i határidővel. Az agreed_huf (5986 Mrd Ft), a lost_huf (730 Mrd Ft) és a received_huf (0) nem változott, mivel a cikk szerint a kifizetés még nem történt meg, csak a döntési folyamat halad előre.",
+   "verification_notes": "FRISSÍTVE 2026-12-19-es futás (Telex, Daily News Hungary, 2026-12-17/18): Magyar Péter miniszterelnök a 2026. december 17-i (csütörtöki) uniós csúcstalálkozó után bejelentette, hogy az Európai Unió 2026. december 23-án mintegy 10 milliárd eurót (kb. 3700 milliárd forintot) utal át Magyarországnak RRF-forrásból; emellett egy további, a 2021-2027-es uniós kohéziós költségvetésből származó, kb. 6,4 milliárd eurós összeg is említésre került (ez utóbbi nem RRF-pénz). A kifizetés a 2026.07.10-i ECOFIN-jóváhagyás és a 2026.11.20-i részleges RRF-jóváhagyás nyomán, az RRF-keret 2026.12.31-i végső határidejéhez kapcsolódik. FONTOS: ez egy BEJELENTETT, a jelen futás (2026-12-19) idupontjában MÉG BE NEM ÉRKEZETT kifizetés (a bejelentett dátum, dec. 23., a mai nap után van) — a received_huf ezért egyelőre változatlanul 0 marad; a tényleges megérkezést egy következő futásban kell megerősíteni és csak akkor szabad a received_huf mezőbe felvenni. A 10 milliárd eurós összeg nagyságrendileg megegyezik a korábban (2026-11-20, 2026-12-08) már jelzett, kb. 9,1 milliárd eurós (3367 Mrd Ft) részleges RRF-jóváhagyással — a pontos végleges összeg a tényleges átutaláskor derül ki, ezért az nem módosítja most az agreed_huf-ot (ami változatlanul az eredeti, teljes 16,4 Mrd EUR/5986 Mrd Ft megállapodást tükrözi).\n\nFRISSÍTVE 2026-12-08 06:xx-es futás (Portfolio.hu, 2026-12-05 és 2026-12-06): a cikkek megerősítik a korábban (2026-12-05-i futásban) már rögzített, kb. 2,2 Mrd EUR (814 Mrd Ft, egyetemi autonómia/akadémiai szabadság) és kb. 500 M EUR (gyermekvédelmi törvény) blokkolt tételek pontos hátterét: az egyetemi autonómia feltételét a 2026 júniusi kuratóriumi törvénymódosítás (döntési jog visszaadása az egyetemi szenátusoknak) és az októberi Tanácsi döntés (feltételességi eljárás lezárása) nyomán a Bizottságnak a benyújtandó önértékelés alapján, annak beérkezésétől legfeljebb 3 hónapon belül kell elbírálnia; a gyermekvédelmi törvény feltételét az EU Bírósága 2026 áprilisi ítélete, majd az októberi törvénymódosítás (a homoszexualitás/nemváltás/nemi identitás megjelenítésének tilalma törölve a 6/A §-ból, a kiskorúaknak szóló pornográf tartalom tilalma megmaradt) nyomán kell újraértékelnie. A cikk emellett megerősíti, hogy a 2026. november 20-i részleges RRF-jóváhagyáshoz kapcsolódó, kb. 9,1 milliárd eurós (kb. 3367 Mrd Ft) kifizetésről az EU Tanácsának formális, decemberi döntése után várható végleges döntés, a kifizetés pedig december végéig megtörténhet — ez megegyezik a korábban (2026-11-20-i futásban) rögzített, 2026.12.31-i határidővel. Az agreed_huf (5986 Mrd Ft), a lost_huf (730 Mrd Ft) és a received_huf (0) nem változott, mivel a cikk szerint a kifizetés még nem történt meg, csak a döntési folyamat halad előre.",
    "id": "eu-forras-megallapodas-2026-05",
    "first_seen_at": "2026-09-28T15:02:40+00:00",
-   "updated_at": "2026-12-10T05:02:12+00:00"
+   "updated_at": "2026-12-19T11:05:30+00:00"
   },
   {
    "additional_sources": [
@@ -1845,6 +1845,48 @@
  ],
  "reported_cases": [
   {
+   "additional_sources": [],
+   "alleged_amount_huf": 30800000,
+   "alleged_amount_text": "30,8 millió forint (hivatalos, kormany.hu szerint, öt szerződés)",
+   "confirmed_recovered_huf": 0,
+   "description": "Feljelentés a Nemzeti Agrárgazdasági Kamara öt, összesen mintegy 30,8 millió forint értékű megbízási szerződése ügyében.",
+   "ministry": "Agrár- és Élelmiszergazdaságért Felelős Minisztérium (Nemzeti Agrárgazdasági Kamara)",
+   "recovered_item_id": null,
+   "report_date": "2026-12-07",
+   "report_source": {
+    "name": "Kormány.hu – Feljelentett billiók",
+    "published_date": "2026-12-07",
+    "url": "https://atlathato.kormany.hu/feljelentes"
+   },
+   "status": "reported",
+   "subject": "Agrárkamara — öt megbízási szerződés",
+   "verification_notes": "ÚJ TÉTEL (2026-12-19-es futás, hivatalos forrásból azonosítva, l. kapcsolódó agrárkamarai tételek ugyanazon a napon). Független sajtóforrás egyelőre nem található.",
+   "id": "reported-agrarkamara-ot-megbizasi-szerzodes-2026-12",
+   "updated_at": "2026-12-19T11:05:30+00:00",
+   "first_seen_at": "2026-12-19T11:05:30+00:00"
+  },
+  {
+   "additional_sources": [],
+   "alleged_amount_huf": 180600000,
+   "alleged_amount_text": "180,6 millió forint (hivatalos, kormany.hu szerint, 68 szerződés)",
+   "confirmed_recovered_huf": 0,
+   "description": "Feljelentés a Nemzeti Agrárgazdasági Kamara által úgynevezett „vidékfejlesztési támogatóknak” kötött, összesen 68 szerződés ügyében, mintegy 180,6 millió forint értékben.",
+   "ministry": "Agrár- és Élelmiszergazdaságért Felelős Minisztérium (Nemzeti Agrárgazdasági Kamara)",
+   "recovered_item_id": null,
+   "report_date": "2026-12-07",
+   "report_source": {
+    "name": "Kormány.hu – Feljelentett billiók",
+    "published_date": "2026-12-07",
+    "url": "https://atlathato.kormany.hu/feljelentes"
+   },
+   "status": "reported",
+   "subject": "Agrárkamara — 68, „vidékfejlesztési támogatóknak” kötött szerződés",
+   "verification_notes": "ÚJ TÉTEL (2026-12-19-es futás, hivatalos forrásból azonosítva). Független sajtóforrás egyelőre nem található; megkülönböztetendő a korábban rögzített items/megtakaritas-nak-atvilagitas-2026-09 tételtől (2026-09-24-i, más jellegű feltárás).",
+   "id": "reported-agrarkamara-videkfejlesztesi-tamogatok-2026-12",
+   "updated_at": "2026-12-19T11:05:30+00:00",
+   "first_seen_at": "2026-12-19T11:05:30+00:00"
+  },
+  {
    "additional_sources": [
     {
      "name": "Economx",
@@ -2092,6 +2134,38 @@
    "id": "reported-boldog-istvan-top-palyazat-2026-10",
    "first_seen_at": "2026-10-30T11:03:40+00:00",
    "updated_at": "2026-11-06T11:37:02+00:00"
+  },
+  {
+   "additional_sources": [
+    {
+     "name": "Telex",
+     "published_date": "2026-07-03",
+     "url": "https://telex.hu/belfold/2026/07/03/hegedus-zsolt-feljelentes-hutlen-kezeles-borsod-abauj-zemplen-varmegyei-kozponti-korhaz"
+    },
+    {
+     "name": "Infostart",
+     "published_date": "2026-07-03",
+     "url": "https://infostart.hu/belfold/2026/07/03/feljelentest-tett-az-egeszsegugyi-miniszter"
+    }
+   ],
+   "alleged_amount_huf": 330700000,
+   "alleged_amount_text": "330,7 millió forint (hivatalos, kormany.hu szerint)",
+   "confirmed_recovered_huf": 0,
+   "description": "Hegedűs Zsolt egészségügyi miniszter feljelentést tett ismeretlen tettes ellen hűtlen kezelés gyanújával a Borsod-Abaúj-Zemplén Vármegyei Központi Kórház és a panamai hátterű Medcenter Kft. közötti, az onkológiai osztály fejlesztésére és működtetésére 2007-ben kötött szerződés körüli, több éve húzódó jogvita ügyében.",
+   "ministry": "Egészségügyi Minisztérium",
+   "recovered_item_id": null,
+   "report_date": "2026-07-03",
+   "report_source": {
+    "name": "Kormány.hu – Feljelentett billiók",
+    "published_date": "2026-07-03",
+    "url": "https://atlathato.kormany.hu/feljelentes"
+   },
+   "status": "reported",
+   "subject": "Borsod-Abaúj-Zemplén Vármegyei Központi Kórház — Medcenter Kft. jogvitája",
+   "verification_notes": "ÚJ TÉTEL (2026-12-19-es futás, a kormany.hu hivatalos lista ellenőrzésekor azonosítva, korábban nem szerepelt az adattárban, bár a sajtóhír 2026 júliusi). Két független sajtóforrás megerősíti a feljelentés tényét, a nyomozás állásáról konkrét további adat nem ismert.",
+   "id": "reported-borsodi-korhaz-medcenter-2026-07",
+   "updated_at": "2026-12-19T11:05:30+00:00",
+   "first_seen_at": "2026-12-19T11:05:30+00:00"
   },
   {
    "additional_sources": [
@@ -3331,6 +3405,43 @@
   {
    "additional_sources": [
     {
+     "name": "Telex",
+     "published_date": "2026-07-20",
+     "url": "https://telex.hu/belfold/2026/07/20/vitezy-david-lazarinfo"
+    },
+    {
+     "name": "HVG",
+     "published_date": "2026-07-21",
+     "url": "https://hvg.hu/itthon/20260721_kozpenzbol-fizethettek-a-lazarinfok-koltsegeit-a-kampanyban"
+    },
+    {
+     "name": "444.hu",
+     "published_date": "2026-07-21",
+     "url": "https://444.hu/2026/07/21/allami-kisbuszt-es-technikat-hasznalhatott-lazar-janos-az-allitolag-sajat-zsebbol-fizetett-lazarinfok-kozvetitesehez"
+    }
+   ],
+   "alleged_amount_huf": null,
+   "alleged_amount_text": "Összeg nincs közölve; a minisztérium 2025-ben több mint 100 millió forint értékben vásárolt audiovizuális eszközöket, amelyek egy részét a Lázárinfó-közvetítésekhez használhatták; a közvetítésekhez használt kisbuszt a minisztérium egy fotósának adták személyes használatba.",
+   "confirmed_recovered_huf": 0,
+   "description": "A Közlekedési és Beruházási Minisztérium (Vitézy Dávid) belső ellenőrzést rendelt el annak kivizsgálására, hogy a Lázár János korábbi tárcavezető által tartott, úgynevezett Lázárinfó rendezvények közvetítéséhez a minisztérium eszközeit és költségvetését használták-e fel, annak ellenére, hogy a korábbi tárcavezetés állítása szerint a rendezvényeket saját forrásból finanszírozták.",
+   "ministry": "Közlekedési és Beruházási Minisztérium",
+   "recovered_item_id": null,
+   "report_date": "2026-10-22",
+   "report_source": {
+    "name": "Kormány.hu – Feljelentett billiók",
+    "published_date": "2026-10-22",
+    "url": "https://atlathato.kormany.hu/feljelentes"
+   },
+   "status": "reported",
+   "subject": "Lázárinfók — minisztériumi eszközök és kisbusz felhasználása",
+   "verification_notes": "ÚJ TÉTEL (2026-12-19-es futás). A kormany.hu hivatalos listáján 2026.10.22-i dátummal, összeg nélkül szerepel; a sajtó (mind 2026 júliusi) a megelőző belső ellenőrzésről számol be, de nem erősíti meg, hogy a 10.22-i bejegyzés idejére formális büntetőfeljelentés is megtörtént — ezért status='reported'.",
+   "id": "reported-lazarinfok-miniszteriumi-eszkozok-2026-10",
+   "updated_at": "2026-12-19T11:05:30+00:00",
+   "first_seen_at": "2026-12-19T11:05:30+00:00"
+  },
+  {
+   "additional_sources": [
+    {
      "name": "Világgazdaság",
      "published_date": "2026-10-27",
      "url": "https://www.vg.hu/kozelet/2026/10/nav-lelegeztetogep-koronavirus-jarvany-elfogatoparancs"
@@ -3517,6 +3628,27 @@
    "updated_at": "2026-12-08T05:04:57+00:00"
   },
   {
+   "additional_sources": [],
+   "alleged_amount_huf": 294300000,
+   "alleged_amount_text": "294,3 millió forint (hivatalos, kormany.hu szerint)",
+   "confirmed_recovered_huf": 0,
+   "description": "A Közlekedési és Beruházási Minisztérium feljelentést tett a Klaus Mangold vezette Mangold Consulting tanácsadói cégnek vasúti társaságokkal kötött szerződései ügyében.",
+   "ministry": "Közlekedési és Beruházási Minisztérium",
+   "recovered_item_id": null,
+   "report_date": "2026-11-30",
+   "report_source": {
+    "name": "Kormány.hu – Feljelentett billiók",
+    "published_date": "2026-11-30",
+    "url": "https://atlathato.kormany.hu/feljelentes"
+   },
+   "status": "reported",
+   "subject": "Mangold Consulting tanácsadói szerződések — feljelentés",
+   "verification_notes": "ÚJ TÉTEL (2026-12-19-es futás, hivatalos forrásból azonosítva). Független sajtóforrás ehhez a konkrét, 2026.11.30-i feljelentéshez egyelőre nem található; korábbi (2021-2022, 2025 júliusi) cikkek a Mangold Consulting korábbi, más jellegű megbízásairól (Ferihegy-visszavásárlási tanácsadás, MÁV-tanácsadás) számolnak be, pontos kapcsolatuk a mostani feljelentéssel nem tisztázott.",
+   "id": "reported-mangold-consulting-kbm-2026-11",
+   "updated_at": "2026-12-19T11:05:30+00:00",
+   "first_seen_at": "2026-12-19T11:05:30+00:00"
+  },
+  {
    "alleged_amount_huf": 1070000000,
    "alleged_amount_text": "1,07 milliárd forintos keretösszeg; a nyertes ajánlat egy 28 négyzetméteres utasváróért nettó 80 millió forint felett kért díjat (a MÁV beruházási főigazgatója szerint ez meghaladja a budapesti belvárosi lakások négyzetméterárát)",
    "confirmed_recovered_huf": 0,
@@ -3642,7 +3774,7 @@
    "description": "Az Egészségügyi Minisztérium 2026. december 15-én feljelentést tett Takács Péter volt egészségügyi államtitkár és ismeretlen tettes ellen, különösen nagy vagyoni hátrányt okozó hűtlen kezelés és költségvetési csalás gyanúja miatt. A Magyar Mentőszolgálat Alapítvány 2021-ben 200 millió forint támogatást kapott sürgős vérszállításra és egy mobil véradóállomás működtetésére. A minisztérium 2026 februári felülvizsgálata szerint az alapítvány 114 252 733 forint felhasználását nem tudta megfelelően igazolni: egyes tételeknél hiányoztak a számlák, másoknál nem volt bizonyítható, hogy a kifizetés a támogatott célt szolgálta. A sajtó szerint az elszámolásban egy Porsche személygépkocsi vásárlása és marketingköltségek is szerepeltek.",
    "ministry": "Egészségügyi Minisztérium",
    "recovered_item_id": null,
-   "report_date": "2026-12-15",
+   "report_date": "2026-11-16",
    "report_source": {
     "name": "Kormany.hu",
     "published_date": "2026-12-15",
@@ -3650,10 +3782,10 @@
    },
    "status": "reported",
    "subject": "Magyar Mentőszolgálat Alapítvány — vérszállítási támogatás elszámolása",
-   "verification_notes": "FRISSÍTVE 2026-12-18 05:55-ös futás: az Economx 2026-12-17-i cikke szerint a vizsgálat megállapítása alapján a 200 millió forintos vérszállítási támogatásból több mint 54 millió forint Pesty László és Huth Gergely üzleti érdekeltségeihez köthető kifizetésként került elszámolásra; Takács Péter volt egészségügyi államtitkár 2026. április 24-én, a választás után 12 nappal, 186 millió forint összegben fogadta el a beszámolót annak ellenére, hogy a tárca belső vizsgálata súlyos szabálytalanságokat talált. Hegedűs Zsolt egészségügyi miniszter Facebook-bejegyzésében fényképpel is alátámasztva megismételte, hogy a támogatásból egy magánszemélytől vásárolt Porsche Cayenne-t számoltak el, és cáfolta Takács korábbi, azt tagadó állítását. Takács Péter továbbra is vitatja a Porsche-vásárlást, állítása szerint a Porsche Hungária (a hivatalos márkaimportőr) cégtől Skoda típusú gépkocsikat vásároltak. A vita jelenleg nyitott, egyik fél állítását sem erősítette meg független (hatósági vagy dokumentumos) forrás; a Vérlovagok csoport felfüggeszti tevékenységét, az Országos Vérellátó Szolgálat vezetője lemondott. Az alleged_amount_huf (114 252 733 Ft) és a confirmed_recovered_huf (0) nem változott, a status (reported) is marad, mivel formális hatósági eljárás elrendeléséről továbbra sincs megerősített hír. (Korábbi megjegyzés megőrizve, l. előző verzió.)",
+   "verification_notes": "FRISSÍTVE 2026-12-19-es futás: a kormany.hu hivatalos feljelentés-összesítő szerint ez az ügy hivatalosan 2026.11.16-i feljelentési dátummal szerepel; a report_date ezért erre frissítve (korábban tévesen a 2026.12.15-i miniszteri bejelentés/sajtómegjelenés napja szerepelt). Az alleged_amount_huf (114 252 733 Ft) és a confirmed_recovered_huf (0) nem változott.\n\nFRISSÍTVE 2026-12-18 05:55-ös futás: az Economx 2026-12-17-i cikke szerint a vizsgálat megállapítása alapján a 200 millió forintos vérszállítási támogatásból több mint 54 millió forint Pesty László és Huth Gergely üzleti érdekeltségeihez köthető kifizetésként került elszámolásra; Takács Péter volt egészségügyi államtitkár 2026. április 24-én, a választás után 12 nappal, 186 millió forint összegben fogadta el a beszámolót annak ellenére, hogy a tárca belső vizsgálata súlyos szabálytalanságokat talált. Hegedűs Zsolt egészségügyi miniszter Facebook-bejegyzésében fényképpel is alátámasztva megismételte, hogy a támogatásból egy magánszemélytől vásárolt Porsche Cayenne-t számoltak el, és cáfolta Takács korábbi, azt tagadó állítását. Takács Péter továbbra is vitatja a Porsche-vásárlást, állítása szerint a Porsche Hungária (a hivatalos márkaimportőr) cégtől Skoda típusú gépkocsikat vásároltak. A vita jelenleg nyitott, egyik fél állítását sem erősítette meg független (hatósági vagy dokumentumos) forrás; a Vérlovagok csoport felfüggeszti tevékenységét, az Országos Vérellátó Szolgálat vezetője lemondott. Az alleged_amount_huf (114 252 733 Ft) és a confirmed_recovered_huf (0) nem változott, a status (reported) is marad, mivel formális hatósági eljárás elrendeléséről továbbra sincs megerősített hír. (Korábbi megjegyzés megőrizve, l. előző verzió.)",
    "id": "reported-mentoszolgalat-alapitvany-takacs-2026-12",
    "first_seen_at": "2026-12-18T05:05:55+00:00",
-   "updated_at": "2026-12-18T05:05:55+00:00"
+   "updated_at": "2026-12-19T11:05:30+00:00"
   },
   {
    "alleged_amount_huf": 600000000,
@@ -3988,6 +4120,27 @@
    "id": "reported-nagy-marton-luxusutazas-2026-10",
    "first_seen_at": "2026-11-23T05:01:40+00:00",
    "updated_at": "2026-11-23T05:01:40+00:00"
+  },
+  {
+   "additional_sources": [],
+   "alleged_amount_huf": 33900000,
+   "alleged_amount_text": "33,9 millió forint (hivatalos, kormany.hu szerint)",
+   "confirmed_recovered_huf": 0,
+   "description": "Feljelentés a Nemzeti Agrárgazdasági Kamara lapjának (NAK Lap) indokolatlan többletterjesztése ügyében, mintegy 33,9 millió forint értékben.",
+   "ministry": "Agrár- és Élelmiszergazdaságért Felelős Minisztérium (Nemzeti Agrárgazdasági Kamara)",
+   "recovered_item_id": null,
+   "report_date": "2026-12-07",
+   "report_source": {
+    "name": "Kormány.hu – Feljelentett billiók",
+    "published_date": "2026-12-07",
+    "url": "https://atlathato.kormany.hu/feljelentes"
+   },
+   "status": "reported",
+   "subject": "NAK Lap — többletterjesztési szerződés",
+   "verification_notes": "ÚJ TÉTEL (2026-12-19-es futás, hivatalos forrásból azonosítva, l. kapcsolódó agrárkamarai tételek ugyanazon a napon). Független sajtóforrás egyelőre nem található.",
+   "id": "reported-naklap-tobbletterjesztes-2026-12",
+   "updated_at": "2026-12-19T11:05:30+00:00",
+   "first_seen_at": "2026-12-19T11:05:30+00:00"
   },
   {
    "alleged_amount_huf": null,
@@ -4351,11 +4504,11 @@
    "updated_at": "2026-11-06T11:37:02+00:00"
   },
   {
-   "alleged_amount_huf": 4069000000000,
-   "alleged_amount_text": "4069 milliárd forint (hivatalos, kormany.hu szerinti állapot, 2026-12-02-i ellenőrzés; az oldal szerint 68 ügy, a listában 63 egyedi tétel szerepel; előző állapot 2026-11-13: 4007 Mrd Ft, 64 ügy)",
-   "case_count": 68,
+   "alleged_amount_huf": 4071000000000,
+   "alleged_amount_text": "4071 milliárd forint (hivatalos, kormany.hu szerinti állapot, 2026-12-17-i ellenőrzés; az oldal szerint 78 ügy, 14 tárca)",
+   "case_count": 78,
    "confirmed_recovered_huf": 74000000000,
-   "description": "A kormány hivatalos, folyamatosan bővülő listája (kormany.hu/atlathato/feljelentes) szerint 2026. december 2-i állapotban 68 ügyben tettek feljelentést, összesen kb. 4069 milliárd forint értékű közpénzt érintve (a listában egyedileg 63 tétel szerepel). A hivatalos oldal saját elszámolása szerint eddig összesen 74,0 milliárd forintot fizettek vissza, utaltak vissza vagy takarítottak meg (ebből 61,2 Mrd Ft visszafizetve/visszautalva, 12,8 Mrd Ft pedig meg nem valósult kiadás) — ez nem változott.",
+   "description": "A kormány hivatalos, folyamatosan bővülő listája (kormany.hu/atlathato/feljelentes, jelenleg atlathato.kormany.hu/feljelentes) szerint 2026. december 17-i állapotban 78 ügyben tettek feljelentést, összesen kb. 4071 milliárd forint értékű közpénzt érintve, 14 tárcánál/hatóságnál. A hivatalos oldal saját elszámolása szerint eddig összesen 74,0 milliárd forintot fizettek vissza, utaltak vissza vagy takarítottak meg (61,2 Mrd Ft visszafizetve/visszautalva, 12,8 Mrd Ft meg nem valósult kiadás); 35 ügyben indult nyomozás.",
    "history": [
     {
      "amount_huf": 2128000000000,
@@ -4406,6 +4559,11 @@
      "amount_huf": 4069000000000,
      "case_count": 68,
      "date": "2026-12-02"
+    },
+    {
+     "amount_huf": 4071000000000,
+     "case_count": 78,
+     "date": "2026-12-17"
     }
    ],
    "is_aggregate": true,
@@ -4419,10 +4577,10 @@
    },
    "status": "under_investigation",
    "subject": "Kormányzati feljelentések hivatalos összesítője (64 ügy, 13 minisztérium/hatóság)",
-   "verification_notes": "FRISSÍTVE 2026-12-02-es futás: a kormany.hu/atlathato/feljelentes oldal aktuális állapota 68 ügy, 14 tárca/hatóság, 4069 Mrd Ft összesített érintett közpénz (a visszafizetés/megtakarítás 74,0 Mrd Ft változatlan). A 64→68 ügyszám-növekedésből 3 új, egyedileg nevesített tételt (Dunaújvárosi Egyetem NAV-ügye nem ezen a listán, hanem önálló tételként; Magyar Posta átvilágítása, Agrárminisztérium médiamegbízásai/Nagy István-ügy, 'Alapellátás fejlesztése' EüM-közbeszerzés) sikerült beazonosítani és a megfelelő önálló/meglévő tételekhez kapcsolni; egy új tételt (Határtalanul a Magyar Fiatalokért Egyesület, MEH, 550 M Ft) önálló reported_cases dokumentumként vettünk fel. A lista és az összesítő közötti (68 vs 63) eltérés korábbi futásokban is fennállt, oka nem ismert (lehet, hogy néhány tétel a listán összevontan jelenik meg). (Korábbi megjegyzések megőrizve, l. előző verzió.)",
+   "verification_notes": "FRISSÍTVE 2026-12-19-es futás: a kormany.hu/atlathato/feljelentes oldal (jelenleg atlathato.kormany.hu/feljelentes alatt) 2026-12-17-i állapota szerint 78 ügy, 14 tárca/hatóság, 4071 Mrd Ft összesített érintett közpénz, a visszafizetés/megtakarítás összege változatlanul 74,0 Mrd Ft (61,2 Mrd Ft visszafizetve, 12,8 Mrd Ft meg nem valósult kiadás), 35 ügyben indult nyomozás. A 68→78 ügyszám-növekedésből 9 új, egyedileg nevesített, korábban az adattárban nem szereplő tételt sikerült beazonosítani és önálló reported_cases dokumentumként felvenni (Déli körvasút V-Híd 84,5 Mrd Ft, Veszprém-Balaton 2023 Zrt. 1,8 Mrd Ft, Borsodi kórház–Medcenter jogvita 330,7 M Ft, Mangold Consulting 294,3 M Ft, három agrárkamarai tétel összesen kb. 245,3 M Ft, szilvásváradi festmény 0,4 M Ft, Lázárinfók minisztériumi eszközei összeg nélkül); a 10. (68→78 közötti) eltérés oka nem ismert, lehet, hogy egy tétel a hivatalos oldalon összevontan jelenik meg vagy egy korábbi tétel törlődött. A Magyar Mentőszolgálat Alapítvány ügyének hivatalos feljelentési dátuma (2026.11.16) eltér a sajtóban korábban rögzített, a miniszteri bejelentés napjára (2026.12.15) állított report_date-től — a hivatalos dátum irányadó, az érintett tételnél (reported-mentoszolgalat-alapitvany-takacs-2026-12) ennek megfelelően frissítve.\n\nFRISSÍTVE 2026-12-02-es futás: a kormany.hu/atlathato/feljelentes oldal aktuális állapota 68 ügy, 14 tárca/hatóság, 4069 Mrd Ft összesített érintett közpénz (a visszafizetés/megtakarítás 74,0 Mrd Ft változatlan). A 64→68 ügyszám-növekedésből 3 új, egyedileg nevesített tételt (Dunaújvárosi Egyetem NAV-ügye nem ezen a listán, hanem önálló tételként; Magyar Posta átvilágítása, Agrárminisztérium médiamegbízásai/Nagy István-ügy, 'Alapellátás fejlesztése' EüM-közbeszerzés) sikerült beazonosítani és a megfelelő önálló/meglévő tételekhez kapcsolni; egy új tételt (Határtalanul a Magyar Fiatalokért Egyesület, MEH, 550 M Ft) önálló reported_cases dokumentumként vettünk fel. A lista és az összesítő közötti (68 vs 63) eltérés korábbi futásokban is fennállt, oka nem ismert (lehet, hogy néhány tétel a listán összevontan jelenik meg). (Korábbi megjegyzések megőrizve, l. előző verzió.)",
    "id": "reported-osszesito-2026-09",
    "first_seen_at": "2026-09-28T15:02:40+00:00",
-   "updated_at": "2026-12-03T11:01:59+00:00"
+   "updated_at": "2026-12-19T11:05:30+00:00"
   },
   {
    "additional_sources": [
@@ -5043,6 +5201,27 @@
    "updated_at": "2026-11-06T11:37:02+00:00"
   },
   {
+   "additional_sources": [],
+   "alleged_amount_huf": 400000,
+   "alleged_amount_text": "0,4 millió forint (hivatalos, kormany.hu szerint)",
+   "confirmed_recovered_huf": 0,
+   "description": "Feljelentés a szilvásváradi állami ménesgazdaság tulajdonában álló, mintegy 0,4 millió forint értékű festmény eltűnése ügyében.",
+   "ministry": "Agrár- és Élelmiszergazdaságért Felelős Minisztérium",
+   "recovered_item_id": null,
+   "report_date": "2026-12-02",
+   "report_source": {
+    "name": "Kormány.hu – Feljelentett billiók",
+    "published_date": "2026-12-02",
+    "url": "https://atlathato.kormany.hu/feljelentes"
+   },
+   "status": "reported",
+   "subject": "Szilvásváradi ménesgazdaság — eltűnt festmény",
+   "verification_notes": "ÚJ TÉTEL (2026-12-19-es futás, hivatalos forrásból azonosítva). Független sajtóforrás egyelőre nem található; kis összegű, egyedi tétel.",
+   "id": "reported-szilvasvarad-menesgazdasag-festmeny-2026-12",
+   "updated_at": "2026-12-19T11:05:30+00:00",
+   "first_seen_at": "2026-12-19T11:05:30+00:00"
+  },
+  {
    "additional_sources": [
     {
      "name": "HVG",
@@ -5378,7 +5557,7 @@
    "url": "https://magyarnemzet.hu/gazdasag/2026/09/allamadossag-novekedes"
   },
   "allamadossag_huf": 65716000000000,
-  "collected_at": "2026-12-19T05:55:00+01:00",
+  "collected_at": "2026-12-19T11:59:00+01:00",
   "elozo": {
    "allamadossag": {
     "period": null,
@@ -5487,8 +5666,8 @@
     "key": "eur_huf",
     "label_en": "Official EUR/HUF rate (MNB)",
     "label_hu": "Euró hivatalos árfolyama (MNB)",
-    "note_en": "Today's fixing was not yet published at the time of this early-morning run; the USD rate on 2026-12-18 was 341.18 Ft/USD.",
-    "note_hu": "A mai (2026-12-19) fixing e futás idején (kora reggel) még nem jelent meg; a dollár árfolyama 2026-12-18-án 341,18 Ft/USD volt.",
+    "note_en": "Today's (2026-12-19) fixing could not be reliably identified in this run either; the value shown is the latest known official rate (2026-12-18).",
+    "note_hu": "A mai (2026-12-19) napi fixinget ebben a futásban sem sikerült megbízhatóan azonosítani; az érték a legutóbbi (12-18-i) ismert hivatalos árfolyam.",
     "period": "2026-12-18",
     "prev_period": "2026-12-17",
     "prev_value": 366.2,
@@ -5602,48 +5781,80 @@
    "publish_date": "2026-09-22",
    "url": "https://www.portfolio.hu/gazdasag/20260922/itt-az-mnb-uj-elorejelzese-hiaba-a-nemzetkozi-kockazatok-mersekelt-marad-az-idei-inflacio-864484"
   },
-  "id": "2026-12-19T05-55"
+  "id": "2026-12-19T11-59"
  },
  "last_run": {
   "errors": [
-   "Ez a futás csak kb. 10 órával az előző (2026-12-18 15:55-ös) futás után indult, ezért a 3 napos figyelési ablakban alig volt új, még nem rögzített tény.",
-   "A Válasz Online állítólagos, 'újabb 1600 milliárd a NER magántőkealapjaiban' című elemzését (Forbes-átvétel alapján, hirkereso.hu-n látott cím) nem sikerült közvetlenül megtalálni/ellenőrizni ebben a futásban; a korábbi (2025 novemberi) Válasz-összesítés kb. 1100 Mrd Ft-ot talált azonos témában. Mivel az adattárban nincs önálló 'NER magántőkealapok összesített vagyona' tételtípus (ez nem egyedi megtakarítás/visszaszerzés/EU-forrás esemény, hanem egy folyamatosan frissülő becslés), nem került fel — egy következő futásban érdemes megerősített forrással újra megnézni.",
-   "A 'Dunaújváros 4,5 milliárd forintos átmeneti állami segélye' (Magyar Péter, 2026-12-18) és a hasonló aznapi 'Miskolc 7 milliárd forintos segélye' NEM megtakarítás/visszaszerzés/EU-forrás jellegű esemény (új állami kiadás/támogatás, nem visszaszerzés vagy megtakarítás), ezért nem került fel az items közé.",
-   "A kormany.hu/atlathato/feljelentes oldal hivatalos állapota (68 ügy, 4069 Mrd Ft, 74,0 Mrd Ft visszafizetve/megtakarítva) a 2026-12-02-i állapothoz képest ismét változatlan maradt; a reported-osszesito-2026-09 history tömbjéhez emiatt nem került új elem."
+   "Varga Mihály balatoni villa-ügy és a Matolcsy-körhöz köthető, kb. 1600 Mrd Ft-os magántőkealapos hír (hirkereso.hu lapszemléje nyomán) célzott kereséssel nem volt megerősíthető független elsődleges forrással ebben a futásban — nem került be az adattárba, érdemes következő futásban újra ellenőrizni.",
+   "Rogán Antal szankciós ügyének Nemzeti Nyomozó Irodához kerülése (hirkereso.hu nyomán, 2026-12-18) célzott kereséssel nem volt megerősíthető ebben a futásban.",
+   "A mai (2026-12-19) napi MNB EUR/HUF fixing nem volt azonosítható megbízható forrásból ebben a futásban; a legutóbbi (12-18-i) érték maradt a snapshotban."
   ],
   "eu_lost_items_new": 0,
-  "finished_at": "2026-12-19T06:45:00+01:00",
+  "finished_at": "2026-12-19T11:10:00+01:00",
   "items_duplicate": 0,
   "items_found_total": 0,
   "items_needs_review": 0,
   "items_new": 0,
-  "reported_cases_new": 0,
-  "reported_cases_updated": 0,
+  "reported_cases_new": 9,
+  "reported_cases_updated": 2,
   "sources_checked": [
-   "kormany.hu/atlathato/feljelentes (változatlan: 68 ügy / 4069 Mrd Ft / 74,0 Mrd Ft visszafizetve-megtakarítva, 2026-12-02-i állapot)",
-   "ugyeszseg.hu/category/hirek/kozponti-nyomozo-fougyeszseg (egyetlen friss tétel: reptéri vesztegetési ügy, nem közpénzt érint)",
-   "mnvvh.hu/hirek (legfrissebb bejegyzés 2026-12-12, csak már rögzített fejlemények: BV-rendelet, Tállai András kihallgatása, Seszták-ügy)",
-   "k-monitor.hu (WebSearch, nincs új, még nem rögzített releváns találat)",
-   "hirkereso.hu (Gazdaság rovat: Dunaújváros 4,5 Mrd Ft-os átmeneti állami segélye nem megtakarítás/visszaszerzés/EU-forrás jellegű, nem került fel; a 'Gigantikus korrupciógyanús ügy...ezer pályázat' cím egy brit kartellügyre vonatkozik, nem magyar)",
-   "mnb.hu/arfolyamok (EUR/HUF fixing még a 2026-12-18-i, 365,98 Ft/EUR, a mai napi fixing e kora reggeli futás idején még nem jelent meg)",
-   "telex.hu",
+   "kormany.hu/atlathato/feljelentes (atlathato.kormany.hu/feljelentes)",
+   "24.hu",
    "444.hu",
+   "168.hu",
+   "atlatszo.hu",
+   "demokrata.hu",
+   "direkt36.hu",
+   "economx.hu",
+   "es.hu",
+   "forbes.hu",
+   "g7.hu",
+   "hirtv.hu",
    "hvg.hu",
    "index.hu",
-   "origo.hu",
-   "portfolio.hu",
-   "economx.hu",
-   "penzcentrum.hu",
    "infostart.hu",
-   "privatbankar.hu",
-   "vg.hu",
+   "jelen.media",
+   "klubradio.hu",
+   "magyarhang.org",
+   "magyarhirlap.hu",
+   "magyarnemzet.hu",
+   "makronom.hu",
    "mandiner.hu",
-   "adozona.hu"
+   "media1.hu",
+   "mfor.hu",
+   "merce.hu",
+   "mti.hu",
+   "nepszava.hu",
+   "origo.hu",
+   "penzcentrum.hu",
+   "portfolio.hu",
+   "privatbankar.hu",
+   "szabadeuropa.hu",
+   "telex.hu",
+   "trendfm.hu",
+   "ujegyenloseg.hu",
+   "valaszonline.hu",
+   "vg.hu",
+   "partizan.hu",
+   "okoshir.hu",
+   "szmo.hu",
+   "k-monitor.hu (WebSearch)",
+   "hirkereso.hu",
+   "mnvvh.hu/hirek",
+   "ugyeszseg.hu/category/hirek/kozponti-nyomozo-fougyeszseg/"
   ],
-  "started_at": "2026-12-19T05:55:00+01:00",
-  "id": "2026-12-19T05-55"
+  "started_at": "2026-12-19T10:55:00Z",
+  "id": "2026-12-19T11-59"
  },
  "run_history": [
+  {
+   "finished_at": "2026-12-19T11:10:00+01:00",
+   "started_at": "2026-12-19T10:55:00Z",
+   "items_new": 0,
+   "reported_cases_new": 9,
+   "reported_cases_updated": 2,
+   "eu_lost_items_new": 0
+  },
   {
    "finished_at": "2026-12-19T06:45:00+01:00",
    "started_at": "2026-12-19T05:55:00+01:00",
@@ -6435,55 +6646,43 @@
    "reported_cases_new": 0,
    "reported_cases_updated": 0,
    "eu_lost_items_new": 0
-  },
-  {
-   "finished_at": "2026-11-16T06:10:00+01:00",
-   "started_at": "2026-11-16T05:55:00+01:00",
-   "items_new": 0,
-   "reported_cases_new": 0,
-   "reported_cases_updated": 0,
-   "eu_lost_items_new": 0
   }
  ],
  "run_summary": {
-  "run_id": "2026-12-19T05:00:32+00:00",
-  "new": 0,
+  "run_id": "2026-12-19T11:05:30+00:00",
+  "new": 7,
   "modified": 0,
-  "confirmed_only": 0,
-  "touched": 0,
+  "confirmed_only": 2,
+  "touched": 9,
   "pending_review": 4,
   "by_section": {
    "items": {
     "new": 0,
     "modified": 0,
-    "confirmed_only": 0
+    "confirmed_only": 1
    },
    "reported_cases": {
-    "new": 0,
+    "new": 7,
     "modified": 0,
-    "confirmed_only": 0
+    "confirmed_only": 1
    }
   },
-  "new_ids": [],
+  "new_ids": [
+   "r:reported-agrarkamara-ot-megbizasi-szerzodes-2026-12",
+   "r:reported-agrarkamara-videkfejlesztesi-tamogatok-2026-12",
+   "r:reported-borsodi-korhaz-medcenter-2026-07",
+   "r:reported-lazarinfok-miniszteriumi-eszkozok-2026-10",
+   "r:reported-mangold-consulting-kbm-2026-11",
+   "r:reported-naklap-tobbletterjesztes-2026-12",
+   "r:reported-szilvasvarad-menesgazdasag-festmeny-2026-12"
+  ],
   "modified_ids": [],
-  "confirmed_ids": []
+  "confirmed_ids": [
+   "i:eu-forras-megallapodas-2026-05",
+   "r:reported-mentoszolgalat-alapitvany-takacs-2026-12"
+  ]
  },
  "run_summary_history": [
-  {
-   "run_id": "2026-11-01T16:02:07+00:00",
-   "by_section": {
-    "items": {
-     "new": 0,
-     "modified": 0,
-     "confirmed_only": 0
-    },
-    "reported_cases": {
-     "new": 0,
-     "modified": 0,
-     "confirmed_only": 0
-    }
-   }
-  },
   {
    "run_id": "2026-11-02T05:01:58+00:00",
    "by_section": {
@@ -7966,6 +8165,21 @@
      "new": 0,
      "modified": 0,
      "confirmed_only": 0
+    }
+   }
+  },
+  {
+   "run_id": "2026-12-19T11:05:30+00:00",
+   "by_section": {
+    "items": {
+     "new": 0,
+     "modified": 0,
+     "confirmed_only": 1
+    },
+    "reported_cases": {
+     "new": 7,
+     "modified": 0,
+     "confirmed_only": 1
     }
    }
   }
