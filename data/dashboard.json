@@ -1,6 +1,6 @@
 {
  "schema_version": 1,
- "generated_at": "2026-12-20T11:03:49+00:00",
+ "generated_at": "2026-12-20T16:01:49+00:00",
  "summary": {
   "megtakaritas_verified_huf": 2996290700000,
   "visszaszerzes_verified_huf": 1676639300000,
@@ -3975,6 +3975,11 @@
      "name": "444.hu (Matolcsy Ádám háttere, oroszországi feltűnés)",
      "published_date": "2026-12-02",
      "url": "https://444.hu/2026/12/02/matolcsy-adam-az-elmult-evekben-sorozatosan-rossz-donteseket-hozott"
+    },
+    {
+     "name": "444.hu (Stofa György és Somlai Bálint cégeinél lefoglalt vagyon)",
+     "published_date": "2026-12-15",
+     "url": "https://444.hu/2026/12/15/stofa-gyorgy-es-somlai-balint-nyilvanos-dokumentumban-arultak-el-mit-foglalt-le-naluk-a-hatosag"
     }
    ],
    "alleged_amount_huf": 300000000000,
@@ -3991,10 +3996,10 @@
    },
    "status": "under_investigation",
    "subject": "MNB-alapítványok ügye (Matolcsy-kör, hűtlen kezelés gyanúja)",
-   "verification_notes": "FRISSÍTVE 2026-12-20 12:00-ás futás: 2026. december 17-én (csütörtökön) az Országgyűlés MNB-botrányt vizsgáló bizottsága a büntetés-végrehajtási intézet Venyige utcai létesítményében, személyesen hallgatta meg az előzetes letartóztatásban lévő Matolcsy György korábbi jegybankelnököt — ez az első eset, hogy magyar parlamenti vizsgálóbizottság börtönben tartott meghallgatást. Matolcsy egy tízoldalas nyilatkozattal készült, és a meghallgatáson azt állította, hogy az Állami Számvevőszéket az Orbán-kormány azért 'küldte rá', mert korábban nyilvánosan kritizálta az ország gazdaságpolitikáját; a vádakat tagadta, állítása szerint vagyonvesztés nem történt. Az eseményről egy nemzetközi hírügynökségi jelentés nyomán a Washington Post és az ABC News is beszámolt, 266 milliárd forintnyi érintett közvagyonként jellemezve az ügyet (ez egy, a nemzetközi sajtóban megjelent, a nyomozó hatóságok által vizsgált vagyonkört leíró szám, nem feltétlenül azonos a korábban rögzített, kb. 300 milliárd forintos becsléssel — a két szám pontos viszonya ebből a futásból nem tisztázható, ezért az alleged_amount_huf egyelőre változatlanul 300 Mrd Ft marad). Az alleged_amount_huf és a confirmed_recovered_huf (0) nem változott, a status (under_investigation) is marad. (Korábbi megjegyzések megőrizve, l. előző verziók.)\n\nFRISSÍTVE 2026-12-10 05:59-es futás: a nemzetközi elfogatóparancs nyomán 2026. december 9-én Moszkvában elfogták Stofa György üzletembert, az ügy egyik körözött gyanúsítottját; legalább három független sajtóforrás (444.hu, Portfolio.hu, Index.hu) egyezően számol be az elfogásról. (Korábbi megjegyzések megőrizve, l. előző verziók.)",
+   "verification_notes": "FRISSÍTVE 2026-12-20 16:55-ös futás (444.hu, 2026-12-15): a Stofa György és Somlai Bálint üzletemberekhez köthető négy cég (Somlai Invest Zrt., Safe Faktor Kft., Raw Development Kft., SRES Zrt.) 2025-ös, a szokásos határidőhöz (május vége) képest hónapokkal később benyújtott éves beszámolóinak mellékletéből derült ki, hogy a hatóság ezeknél a cégeknél is jelentős értékű vagyonelemeket (a cikk szerint minimum több tízmilliárd forintnyi vagyonról van szó, pontos, cégenkénti összeg a nyilvánosan elérhető részből nem állapítható meg) zárolt a nyomozás keretében. Ez megerősíti és részletezi a korábban (2026 májusa óta) már rögzített, kb. 91,8 milliárd forintos összesített lefoglalást, új önálló forintösszeget nem ad hozzá, ezért az alleged_amount_huf (300 Mrd Ft) és a confirmed_recovered_huf (0) változatlan marad. (Korábbi megjegyzések megőrizve, l. előző verziók.)\n\nFRISSÍTVE 2026-12-20 12:00-ás futás: 2026. december 17-én (csütörtökön) az Országgyűlés MNB-botrányt vizsgáló bizottsága a büntetés-végrehajtási intézet Venyige utcai létesítményében, személyesen hallgatta meg az előzetes letartóztatásban lévő Matolcsy György korábbi jegybankelnököt — ez az első eset, hogy magyar parlamenti vizsgálóbizottság börtönben tartott meghallgatást. Matolcsy egy tízoldalas nyilatkozattal készült, és a meghallgatáson azt állította, hogy az Állami Számvevőszéket az Orbán-kormány azért 'küldte rá', mert korábban nyilvánosan kritizálta az ország gazdaságpolitikáját; a vádakat tagadta, állítása szerint vagyonvesztés nem történt. Az eseményről egy nemzetközi hírügynökségi jelentés nyomán a Washington Post és az ABC News is beszámolt, 266 milliárd forintnyi érintett közvagyonként jellemezve az ügyet (ez egy, a nemzetközi sajtóban megjelent, a nyomozó hatóságok által vizsgált vagyonkört leíró szám, nem feltétlenül azonos a korábban rögzített, kb. 300 milliárd forintos becsléssel — a két szám pontos viszonya ebből a futásból nem tisztázható, ezért az alleged_amount_huf egyelőre változatlanul 300 Mrd Ft marad). Az alleged_amount_huf és a confirmed_recovered_huf (0) nem változott, a status (under_investigation) is marad. (Korábbi megjegyzések megőrizve, l. előző verziók.)\n\nFRISSÍTVE 2026-12-10 05:59-es futás: a nemzetközi elfogatóparancs nyomán 2026. december 9-én Moszkvában elfogták Stofa György üzletembert, az ügy egyik körözött gyanúsítottját; legalább három független sajtóforrás (444.hu, Portfolio.hu, Index.hu) egyezően számol be az elfogásról. (Korábbi megjegyzések megőrizve, l. előző verziók.)",
    "id": "reported-mnb-matolcsy-alapitvanyok-2026-09",
    "first_seen_at": "2026-09-28T15:02:40+00:00",
-   "updated_at": "2026-12-20T11:03:49+00:00"
+   "updated_at": "2026-12-20T16:01:49+00:00"
   },
   {
    "alleged_amount_huf": 11000000000,
@@ -5435,8 +5440,8 @@
    "subject": "Varga Mihály jegybankelnök balatoni villájának korábbi bérlése és megvásárlása",
    "verification_notes": "ÚJ TÉTEL (2026-12-20 12:00-ás futás). Az előző (2026-12-19 11:59-es) futás jegyzőkönyve szerint ezt az ügyet akkor még nem sikerült független elsődleges forrással megerősíteni; a mostani futásban a 444.hu (2026-12-18, Székely Sarolta) és az Átlátszó (2026-12-18) cikke is megerősíti. Az eredeti feljelentés pontos benyújtási dátuma nem ismert; a report_date a Kaposvári Regionális Nyomozó Ügyészség 2026.08.18-i elutasító határozatának napját jelzi, mivel ez az első dokumentált, pontos dátum az ügyben — a tényleges feljelentés ennél korábban történhetett. A háttér: Varga Mihály 2020-tól bérelte a villát a Gyenes Resort Kft.-től (eredeti tulajdonos: REC Immobilien Kft., mögötte Horváth László vezette L.A.C. Holding Zrt., amely 2021-ben 781 millió forintos, soha meg nem valósult varrodafejlesztési támogatást kapott, később kamatostul visszafizetve), majd 2022-ben feleségével megvásárolta az ingatlant 169 millió forintért a cég éves beszámolói szerint. A villa alacsony bérleti díját a 444.hu szerint Zele Sándor (Zele-Bau) cége biztosította. Varga Mihály Facebook-bejegyzésben 'álhírnek' nevezte a nyomozás elrendelésének alapját, állítása szerint piaci áron bérelt, mindent szerződésben és vagyonnyilatkozatában dokumentált, és együttműködik a hatóságokkal. Megkülönböztetendő a reported-mnb-ingatlan-tularazas-2026-09 tételtől (öt MNB-tulajdonú ingatlan korábbi túlárazott megvásárlása, intézményi/MNB-s feljelentés) — ez a mostani ügy Varga Mihály saját, magánjellegű balatoni ingatlanhasználatát érinti, más jogi szál (ügyészségi nyomozás, nem az MNB saját feljelentése).",
    "id": "reported-varga-mihaly-gyenesdiasi-villa-2026-12",
-   "updated_at": "2026-12-20T11:03:49+00:00",
-   "first_seen_at": "2026-12-20T11:03:49+00:00"
+   "first_seen_at": "2026-12-20T11:03:49+00:00",
+   "updated_at": "2026-12-20T11:03:49+00:00"
   },
   {
    "additional_sources": [
@@ -5605,7 +5610,7 @@
    "url": "https://magyarnemzet.hu/gazdasag/2026/09/allamadossag-novekedes"
   },
   "allamadossag_huf": 65716000000000,
-  "collected_at": "2026-12-20T12:00:00+01:00",
+  "collected_at": "2026-12-20T16:55:00+01:00",
   "elozo": {
    "allamadossag": {
     "period": null,
@@ -5645,14 +5650,14 @@
    {
     "key": "munkanelkulisegi_rata",
     "label_en": "Unemployment rate",
-    "label_hu": "Munkanélküliségi ráta",
+    "label_hu": "Munkanélküliégi ráta",
     "note_en": "November figure not yet published.",
     "note_hu": "A novemberi adat e futás idején sem jelent meg.",
     "period": "2026-10",
     "prev_period": "2026-09",
     "prev_value": 4.6,
     "source": {
-     "name": "Adozóna (KSH gyorstájékoztató)",
+     "name": "Adozona (KSH gyorstájékoztató)",
      "publish_date": "2026-11-27",
      "url": "https://adozona.hu/altalanos/KSH_foglalkoztatasi_rata_munkanelkuliseg_ga_QOLIA3"
     },
@@ -5669,7 +5674,7 @@
     "prev_period": "2026-09",
     "prev_value": 4661,
     "source": {
-     "name": "Adozóna (KSH gyorstájékoztató)",
+     "name": "Adozona (KSH gyorstájékoztató)",
      "publish_date": "2026-11-27",
      "url": "https://adozona.hu/altalanos/KSH_foglalkoztatasi_rata_munkanelkuliseg_ga_QOLIA3"
     },
@@ -5686,7 +5691,7 @@
     "prev_period": "2026 június–augusztus",
     "prev_value": 75.4,
     "source": {
-     "name": "Adozóna (KSH gyorstájékoztató)",
+     "name": "Adozona (KSH gyorstájékoztató)",
      "publish_date": "2026-10-27",
      "url": "https://adozona.hu/altalanos/foglalkoztatottak_munkanelkulisegi_rata_DDS7L5"
     },
@@ -5714,8 +5719,8 @@
     "key": "eur_huf",
     "label_en": "Official EUR/HUF rate (MNB)",
     "label_hu": "Euró hivatalos árfolyama (MNB)",
-    "note_en": "Today's (2026-12-20) fixing could not be reliably identified in this run either; USD rate on the same date was 341.18 Ft/USD. The value shown is the latest known official rate.",
-    "note_hu": "A mai (2026-12-20) napi fixinget ebben a futásban sem sikerült megbízhatóan azonosítani; dollár árfolyam ugyanekkor 341,18 Ft/USD. Az érték a legutóbbi ismert hivatalos árfolyam.",
+    "note_en": "Today's (2026-12-20) fixing could not be reliably identified in this run either. The value shown is the latest known official rate.",
+    "note_hu": "A mai (2026-12-20) napi fixinget ebben a futásban sem sikerült megbízhatóan azonosítani; az érték a legutóbbi ismert hivatalos árfolyam.",
     "period": "2026-12-18",
     "prev_period": "2026-12-17",
     "prev_value": 366.2,
@@ -5737,7 +5742,7 @@
     "prev_period": "2026-08",
     "prev_value": 740600,
     "source": {
-     "name": "Adozóna (KSH gyorstájékoztató)",
+     "name": "Adozona (KSH gyorstájékoztató)",
      "publish_date": "2026-11-18",
      "url": "https://adozona.hu/altalanos/KSH_atlagkereset_realkereset_gazdasagrss_0KGUPF"
     },
@@ -5754,7 +5759,7 @@
     "prev_period": "2026-08",
     "prev_value": 519900,
     "source": {
-     "name": "Adozóna (KSH gyorstájékoztató)",
+     "name": "Adozona (KSH gyorstájékoztató)",
      "publish_date": "2026-11-18",
      "url": "https://adozona.hu/altalanos/KSH_atlagkereset_realkereset_gazdasagrss_0KGUPF"
     },
@@ -5771,7 +5776,7 @@
     "prev_period": "2026-08",
     "prev_value": 8.6,
     "source": {
-     "name": "Adozóna (KSH gyorstájékoztató)",
+     "name": "Adozona (KSH gyorstájékoztató)",
      "publish_date": "2026-11-18",
      "url": "https://adozona.hu/altalanos/KSH_atlagkereset_realkereset_gazdasagrss_0KGUPF"
     },
@@ -5829,45 +5834,44 @@
    "publish_date": "2026-09-22",
    "url": "https://www.portfolio.hu/gazdasag/20260922/itt-az-mnb-uj-elorejelzese-hiaba-a-nemzetkozi-kockazatok-mersekelt-marad-az-idei-inflacio-864484"
   },
-  "id": "2026-12-20T12-00"
+  "id": "2026-12-20T16-55"
  },
  "last_run": {
   "errors": [
-   "hirkereso.hu/politika ebben a futásban sem volt elérhető (404), csak a gazdaság rovat volt nézhető",
-   "A mai (2026-12-20) napi MNB EUR/HUF fixing ebben a futásban sem volt azonosítható; a 2026-12-18-i hivatalos érték maradt érvényben",
-   "A Dolomit Kft (Orbán Győző bányacége) és a Tiborcz Istvánhoz köthető Apáthy-szikla melletti luxusvilla NAV-vizsgálata (2026 augusztusi, illetve novemberi ügyek) ebben a futásban azonosításra került, de mivel a legfrissebb fellelt fejlemény november közepénél régebbi és a Tiborcz-kapcsolatot a BDPST Csoport cáfolja, egyik sem került be új tételként ebben a futásban — érdemes egy következő futásban újra, célzottan ellenőrizni, van-e azóta fejlemény"
+   "hirkereso.hu/politika ismét 404-et adott, csak a gazdaság rovat volt nézhető",
+   "A mai (2026-12-20) MNB EUR/HUF fixing ebben a futásban sem volt azonosítható; a 2026-12-18-i hivatalos érték maradt érvényben",
+   "A kormany.hu hivatalos feljelentési oldala tartalmilag változatlan volt a mai, korábbi (11:55-12:05 CET) futáshoz képest"
   ],
   "eu_lost_items_new": 0,
-  "finished_at": "2026-12-20T12:05:00+01:00",
+  "finished_at": "2026-12-20T17:15:00+01:00",
   "items_duplicate": 0,
   "items_found_total": 0,
   "items_needs_review": 0,
   "items_new": 0,
-  "reported_cases_new": 1,
+  "reported_cases_new": 0,
   "reported_cases_updated": 1,
   "sources_checked": [
-   "atlathato.kormany.hu/feljelentes",
-   "mnvvh.hu/hirek",
-   "ugyeszseg.hu/kozponti-nyomozo-fougyeszseg",
+   "atlathato.kormany.hu/feljelentes (változatlan: 78 ügy, 4071 Mrd Ft, 74,0 Mrd Ft megtérült, 35 nyomozás, 2026-12-17-i állapot)",
+   "mnvvh.hu/hirek (legfrissebb bejegyzés 2026-12-12, nincs új vagyoni ügy)",
+   "ugyeszseg.hu/kozponti-nyomozo-fougyeszseg (2026-12-18-i hír, nem közpénz-ügy)",
    "hirkereso.hu/gazdasag",
-   "hirkereso.hu/politika (403/elérhetetlen)",
-   "mnb.hu/arfolyamok",
-   "444.hu",
-   "Átlátszó",
-   "Telex",
-   "HVG",
-   "Index",
-   "Economx",
-   "Portfolio.hu",
-   "Privátbankár.hu",
-   "Adózóna",
-   "Infostart.hu",
-   "WebSearch (12+ tematikus keresés: megtakarítás, vagyonvisszaszerzés, feljelentés, EU-forrás érkezés, EU-forrás elvesztés/RRF, visszafizetett összegek, adófizetők pénze, túlárazás, spórolt az állam, pénzszórás/pazarlás, K-Monitor, Dolomit Kft, Tiborcz luxusvilla, Matolcsy börtönbeli meghallgatás)"
+   "hirkereso.hu/politika (404, nem elérhető)",
+   "K-Monitor (WebSearch, site: szűrés nem működött megbízhatóan)",
+   "WebSearch (12 tematikus keresés: megtakarítás, vagyonvisszaszerzés, EU-forrás megérkezés, EU-forrás elvesztés/RRF, feljelentés közpénz, túlszárazás/közbeszerzés, spórolt az állam, adófizetők pénze/pazarlás, Mészáros/Tiborcz/Garancsi visszafizetés, NVVH vagyonzár, MNB euróárfolyam)",
+   "444.hu, Telex, Portfolio.hu, HVG, Index, Economx, Infostart, Adozona, Privatbankar, Penzcentrum, VG (WebSearch találatokon keresztül)"
   ],
-  "started_at": "2026-12-20T11:55:00+01:00",
-  "id": "2026-12-20T12-00"
+  "started_at": "2026-12-20T16:55:00+01:00",
+  "id": "2026-12-20T16-55"
  },
  "run_history": [
+  {
+   "finished_at": "2026-12-20T17:15:00+01:00",
+   "started_at": "2026-12-20T16:55:00+01:00",
+   "items_new": 0,
+   "reported_cases_new": 0,
+   "reported_cases_updated": 1,
+   "eu_lost_items_new": 0
+  },
   {
    "finished_at": "2026-12-20T12:05:00+01:00",
    "started_at": "2026-12-20T11:55:00+01:00",
@@ -6659,22 +6663,14 @@
    "reported_cases_new": 0,
    "reported_cases_updated": 0,
    "eu_lost_items_new": 0
-  },
-  {
-   "finished_at": "2026-11-17T12:20:00+01:00",
-   "started_at": "2026-11-17T11:58:00+01:00",
-   "items_new": 0,
-   "reported_cases_new": 0,
-   "reported_cases_updated": 1,
-   "eu_lost_items_new": 0
   }
  ],
  "run_summary": {
-  "run_id": "2026-12-20T11:03:49+00:00",
-  "new": 1,
+  "run_id": "2026-12-20T16:01:49+00:00",
+  "new": 0,
   "modified": 0,
   "confirmed_only": 1,
-  "touched": 2,
+  "touched": 1,
   "pending_review": 4,
   "by_section": {
    "items": {
@@ -6683,35 +6679,18 @@
     "confirmed_only": 0
    },
    "reported_cases": {
-    "new": 1,
+    "new": 0,
     "modified": 0,
     "confirmed_only": 1
    }
   },
-  "new_ids": [
-   "r:reported-varga-mihaly-gyenesdiasi-villa-2026-12"
-  ],
+  "new_ids": [],
   "modified_ids": [],
   "confirmed_ids": [
    "r:reported-mnb-matolcsy-alapitvanyok-2026-09"
   ]
  },
  "run_summary_history": [
-  {
-   "run_id": "2026-11-02T16:27:30+00:00",
-   "by_section": {
-    "items": {
-     "new": 0,
-     "modified": 0,
-     "confirmed_only": 0
-    },
-    "reported_cases": {
-     "new": 0,
-     "modified": 0,
-     "confirmed_only": 0
-    }
-   }
-  },
   {
    "run_id": "2026-11-03T05:01:37+00:00",
    "by_section": {
@@ -8192,6 +8171,21 @@
     },
     "reported_cases": {
      "new": 1,
+     "modified": 0,
+     "confirmed_only": 1
+    }
+   }
+  },
+  {
+   "run_id": "2026-12-20T16:01:49+00:00",
+   "by_section": {
+    "items": {
+     "new": 0,
+     "modified": 0,
+     "confirmed_only": 0
+    },
+    "reported_cases": {
+     "new": 0,
      "modified": 0,
      "confirmed_only": 1
     }
