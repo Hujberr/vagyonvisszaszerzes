@@ -1,6 +1,6 @@
 {
  "schema_version": 1,
- "generated_at": "2026-12-20T16:01:49+00:00",
+ "generated_at": "2026-12-21T04:59:03+00:00",
  "summary": {
   "megtakaritas_verified_huf": 2996290700000,
   "visszaszerzes_verified_huf": 1676639300000,
@@ -5610,7 +5610,7 @@
    "url": "https://magyarnemzet.hu/gazdasag/2026/09/allamadossag-novekedes"
   },
   "allamadossag_huf": 65716000000000,
-  "collected_at": "2026-12-20T16:55:00+01:00",
+  "collected_at": "2026-12-21T05:57:00+01:00",
   "elozo": {
    "allamadossag": {
     "period": null,
@@ -5650,7 +5650,7 @@
    {
     "key": "munkanelkulisegi_rata",
     "label_en": "Unemployment rate",
-    "label_hu": "Munkanélküliégi ráta",
+    "label_hu": "Munkanélküliségi ráta",
     "note_en": "November figure not yet published.",
     "note_hu": "A novemberi adat e futás idején sem jelent meg.",
     "period": "2026-10",
@@ -5719,8 +5719,8 @@
     "key": "eur_huf",
     "label_en": "Official EUR/HUF rate (MNB)",
     "label_hu": "Euró hivatalos árfolyama (MNB)",
-    "note_en": "Today's (2026-12-20) fixing could not be reliably identified in this run either. The value shown is the latest known official rate.",
-    "note_hu": "A mai (2026-12-20) napi fixinget ebben a futásban sem sikerült megbízhatóan azonosítani; az érték a legutóbbi ismert hivatalos árfolyam.",
+    "note_en": "Today's fixing could not be reliably identified in this run either. The value shown is the latest known official rate.",
+    "note_hu": "A mai napi fixinget ebben a futásban sem sikerült megbízhatóan azonosítani; az érték a legutóbbi ismert hivatalos árfolyam.",
     "period": "2026-12-18",
     "prev_period": "2026-12-17",
     "prev_value": 366.2,
@@ -5834,36 +5834,49 @@
    "publish_date": "2026-09-22",
    "url": "https://www.portfolio.hu/gazdasag/20260922/itt-az-mnb-uj-elorejelzese-hiaba-a-nemzetkozi-kockazatok-mersekelt-marad-az-idei-inflacio-864484"
   },
-  "id": "2026-12-20T16-55"
+  "id": "2026-12-21T05-57"
  },
  "last_run": {
   "errors": [
-   "hirkereso.hu/politika ismét 404-et adott, csak a gazdaság rovat volt nézhető",
-   "A mai (2026-12-20) MNB EUR/HUF fixing ebben a futásban sem volt azonosítható; a 2026-12-18-i hivatalos érték maradt érvényben",
-   "A kormany.hu hivatalos feljelentési oldala tartalmilag változatlan volt a mai, korábbi (11:55-12:05 CET) futáshoz képest"
+   "444.hu/kozpenz közvetlenül nem volt elérhető (404)",
+   "telex.hu/gazdasag közvetlen lekérése blokkolva volt (403) — helyette WebSearch-csel kerestünk"
   ],
   "eu_lost_items_new": 0,
-  "finished_at": "2026-12-20T17:15:00+01:00",
+  "finished_at": "2026-12-21T06:10:00+01:00",
   "items_duplicate": 0,
   "items_found_total": 0,
   "items_needs_review": 0,
   "items_new": 0,
   "reported_cases_new": 0,
-  "reported_cases_updated": 1,
+  "reported_cases_updated": 0,
   "sources_checked": [
-   "atlathato.kormany.hu/feljelentes (változatlan: 78 ügy, 4071 Mrd Ft, 74,0 Mrd Ft megtérült, 35 nyomozás, 2026-12-17-i állapot)",
-   "mnvvh.hu/hirek (legfrissebb bejegyzés 2026-12-12, nincs új vagyoni ügy)",
-   "ugyeszseg.hu/kozponti-nyomozo-fougyeszseg (2026-12-18-i hír, nem közpénz-ügy)",
-   "hirkereso.hu/gazdasag",
-   "hirkereso.hu/politika (404, nem elérhető)",
-   "K-Monitor (WebSearch, site: szűrés nem működött megbízhatóan)",
-   "WebSearch (12 tematikus keresés: megtakarítás, vagyonvisszaszerzés, EU-forrás megérkezés, EU-forrás elvesztés/RRF, feljelentés közpénz, túlszárazás/közbeszerzés, spórolt az állam, adófizetők pénze/pazarlás, Mészáros/Tiborcz/Garancsi visszafizetés, NVVH vagyonzár, MNB euróárfolyam)",
-   "444.hu, Telex, Portfolio.hu, HVG, Index, Economx, Infostart, Adozona, Privatbankar, Penzcentrum, VG (WebSearch találatokon keresztül)"
+   "kormany.hu/atlathato/feljelentes",
+   "mnvvh.hu/hirek",
+   "hirkereso.hu",
+   "WebSearch (megtakarítás, vagyonvisszaszerzés, feljelentés, EU-forrás, elveszett uniós forrás, túlárazás, adófizetők pénze, olcsóbban beszerzés kulcsszavak)",
+   "K-Monitor (WebSearch site:k-monitor.hu)",
+   "Telex",
+   "444.hu",
+   "HVG",
+   "Portfolio.hu",
+   "Index",
+   "Economx",
+   "Adozona",
+   "444.hu/kozpenz (404-es hiba, nem elérhető)",
+   "telex.hu/gazdasag (403-as hiba, nem elérhető közvetlenül)"
   ],
-  "started_at": "2026-12-20T16:55:00+01:00",
-  "id": "2026-12-20T16-55"
+  "started_at": "2026-12-21T05:55:00+01:00",
+  "id": "2026-12-21T05-57"
  },
  "run_history": [
+  {
+   "finished_at": "2026-12-21T06:10:00+01:00",
+   "started_at": "2026-12-21T05:55:00+01:00",
+   "items_new": 0,
+   "reported_cases_new": 0,
+   "reported_cases_updated": 0,
+   "eu_lost_items_new": 0
+  },
   {
    "finished_at": "2026-12-20T17:15:00+01:00",
    "started_at": "2026-12-20T16:55:00+01:00",
@@ -6655,22 +6668,14 @@
    "reported_cases_new": 0,
    "reported_cases_updated": 0,
    "eu_lost_items_new": 0
-  },
-  {
-   "finished_at": "2026-11-17T17:20:00+01:00",
-   "started_at": "2026-11-17T16:55:00+01:00",
-   "items_new": 0,
-   "reported_cases_new": 0,
-   "reported_cases_updated": 0,
-   "eu_lost_items_new": 0
   }
  ],
  "run_summary": {
-  "run_id": "2026-12-20T16:01:49+00:00",
+  "run_id": "2026-12-21T04:59:03+00:00",
   "new": 0,
   "modified": 0,
-  "confirmed_only": 1,
-  "touched": 1,
+  "confirmed_only": 0,
+  "touched": 0,
   "pending_review": 4,
   "by_section": {
    "items": {
@@ -6681,31 +6686,14 @@
    "reported_cases": {
     "new": 0,
     "modified": 0,
-    "confirmed_only": 1
+    "confirmed_only": 0
    }
   },
   "new_ids": [],
   "modified_ids": [],
-  "confirmed_ids": [
-   "r:reported-mnb-matolcsy-alapitvanyok-2026-09"
-  ]
+  "confirmed_ids": []
  },
  "run_summary_history": [
-  {
-   "run_id": "2026-11-03T05:01:37+00:00",
-   "by_section": {
-    "items": {
-     "new": 0,
-     "modified": 0,
-     "confirmed_only": 0
-    },
-    "reported_cases": {
-     "new": 0,
-     "modified": 0,
-     "confirmed_only": 0
-    }
-   }
-  },
   {
    "run_id": "2026-11-03T11:01:51+00:00",
    "by_section": {
@@ -8188,6 +8176,21 @@
      "new": 0,
      "modified": 0,
      "confirmed_only": 1
+    }
+   }
+  },
+  {
+   "run_id": "2026-12-21T04:59:03+00:00",
+   "by_section": {
+    "items": {
+     "new": 0,
+     "modified": 0,
+     "confirmed_only": 0
+    },
+    "reported_cases": {
+     "new": 0,
+     "modified": 0,
+     "confirmed_only": 0
     }
    }
   }
