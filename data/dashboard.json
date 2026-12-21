@@ -1,6 +1,6 @@
 {
  "schema_version": 1,
- "generated_at": "2026-12-20T16:01:49+00:00",
+ "generated_at": "2026-12-21T16:01:36+00:00",
  "summary": {
   "megtakaritas_verified_huf": 2996290700000,
   "visszaszerzes_verified_huf": 1676639300000,
@@ -3876,6 +3876,11 @@
      "name": "444.hu (a koncesszió megszüntetésének bejelentése)",
      "published_date": "2026-11-18",
      "url": "https://444.hu/2026/11/18/visszaveszik-az-autopalyakat-meszaros-lorincektol"
+    },
+    {
+     "name": "444.hu (végleges megszüntetési megállapodás aláírva)",
+     "published_date": "2026-12-18",
+     "url": "https://444.hu/2026/12/18/hivatalosan-is-elvette-a-kormany-meszarosektol-az-autopalyak-uzemelteteset"
     }
    ],
    "alleged_amount_huf": 1000000000000,
@@ -3892,10 +3897,10 @@
    },
    "status": "under_investigation",
    "subject": "Autópálya-koncesszió (MKIF, kb. az ország autópálya-hálózatának kétharmada) szerződésmódosítása",
-   "verification_notes": "FRISSÍTVE 2026-11-25 futás: a kormany.hu/atlathato/feljelentes 2026-11-13-i hivatalos állapota (64 ügy, 4007 Mrd Ft) ezen a tételen nem hozott változást. Kiegészítő sajtóinformáció (Adozona.hu, a 444.hu november 18-i bejelentésére visszavezetve): a koncesszió felbontásáról szóló kormánydöntés megjelent a Magyar Közlönyben; a jelenlegi koncesszortól 2027. április 1-jén az állami Magyar Közút veszi át az autópályák üzemeltetését. A Közlekedési és Beruházási Minisztérium állítása szerint ez – mivel a Magyar Közút kb. harmadáron biztosítaná ugyanazt a szolgáltatást – összesen 21 ezer milliárd forintos megtakarítást jelentene a szerződés hátralévő idejére; ugyanakkor a Világgazdaság kritikai elemzése szerint a miniszter bruttó (ÁFA-t is tartalmazó) kifizetésekkel számolt, miközben az MKIF nettó összegről beszélt, és nem tisztázott, hogy az állam azonnali szerződésfelmondása esetén honnan finanszírozná a szükséges beruházásokat. Ez egy TÖBB ÉVTIZEDES, vitatott, még nem realizált projekciós becslés, nem egyszeri, jelenleg realizált megtakarítás, ezért nem kerül fel önálló items-tételként; a confirmed_recovered_huf (0) és a status (under_investigation) változatlan. Az alleged_amount_huf (1000 Mrd Ft, hivatalos kormany.hu adat) nem változott. (Korábbi megjegyzések megőrizve, l. előző verzió.)",
+   "verification_notes": "FRISSÍTVE 2026-12-21-es futás: a 444.hu 2026-12-18-i cikke szerint a kormány pénteken (12.18.) rendelettel jóváhagyta a koncesszió közös megegyezéssel történő megszüntetéséről szóló tervezetet, majd Vitézy Dávid közlekedési és beruházási miniszter alá is írta a végleges megszüntetési megállapodást a nyolc magántőkealappal (THEMIS, KONZUM HIGHWAY, OPUS New Way, OPUS Bridge, CRONUS, VESTA, VIA, VESTA II) és az MKIF Zrt.-vel. A hálózat 2027. április 1-jétől kerül vissza a Magyar Közúthoz; a cikk szerint az M1-bővítés építési díja 120 milliárd forinttal csökken, a jövőbeli üzemeltetési kifizetések pedig a miniszteri becslés szerint 21,5 ezer milliárd forinttal (a korábbi, 23 ezer milliárdos teljes becsült szerződéses értékhez képest) csökkennek, mivel a Magyar Közút kb. 54%-kal olcsóbban nyújtaná ugyanazt a szolgáltatást. A cikk nem közli, hogy jár-e az államnak megszüntetési kompenzáció, és a 21,5 ezer milliárdos szám módszertana sem ismert — ez egy több évtizedes, vitatott, még nem realizált projekciós becslés marad, ezért (az előző futások döntésével összhangban) nem kerül fel önálló items-tételként; a confirmed_recovered_huf (0) és a status (under_investigation) változatlan. Az alleged_amount_huf (1000 Mrd Ft, hivatalos kormany.hu adat) nem változott. (Korábbi megjegyzések megőrizve, l. előző verzió.)",
    "id": "reported-mkif-autopalya-koncesszio-2026-09",
    "first_seen_at": "2026-09-28T15:02:40+00:00",
-   "updated_at": "2026-11-25T05:03:49+00:00"
+   "updated_at": "2026-12-21T16:01:36+00:00"
   },
   {
    "additional_sources": [
@@ -4876,6 +4881,11 @@
      "name": "Hírnavigátor",
      "published_date": "2026-12-04",
      "url": "https://hirnavigator.hu/hir/11106070-rogan-antal-kozpenzbol-fizetett-ugyvedi-koltsegei-miatt-tesznek-feljelentest"
+    },
+    {
+     "name": "444.hu (nyomozás elrendelve)",
+     "published_date": "2026-12-18",
+     "url": "https://444.hu/2026/12/18/velkey-nyomoznak-a-rogan-antal-amerikai-szankcios-ugyere-koltott-tobb-tizmillionyi-kozpenz-miatt"
     }
    ],
    "alleged_amount_huf": 53433853,
@@ -4890,12 +4900,12 @@
     "published_date": "2026-12-04",
     "url": "https://telex.hu/belfold/2026/12/04/velkey-feljelentes-rogan-szankcios-lista-ugyvedi-koltseg"
    },
-   "status": "reported",
+   "status": "under_investigation",
    "subject": "Rogán Antal amerikai szankciós listáról való levétele — ügyvédi díj közpénzből",
-   "verification_notes": "FRISSÍTVE 2026-12-05 11:55-ös futás: Velkey György külügyi államtitkár 2026. december 4-én bejelentette, hogy a Külügyminisztérium formálisan feljelentést tesz ismeretlen tettes ellen hűtlen kezelés gyanújával a 53 433 853 forintos ügyvédi kifizetés ügyében (korábban, a 2026-12-02-i állapot szerint a tárca csak vizsgálta a visszafizetés és a büntetőjogi felelősség lehetőségét, a formális feljelentés benyújtása akkor még nem volt megerősítve). Legalább hat független sajtóforrás (Telex, ATV, Magyar Hírlap, Contextus, Szegedi Nap, Hírnavigátor, az Index 12-02-i eredeti feltárása mellett) egyezően számol be. Havasi Bertalan korábbi miniszterelnökségi szóvivő a kormányzati oldal nevében ismét azzal védte a kifizetést, hogy egy magas rangú tisztségviselő szankciós listáról való levétele nemzetbiztonsági érdek. A report_date ezért a tényleges feljelentés bejelentésének napjára (2026-12-04) frissítve (korábban 2026-12-02, az átvilágítás nyilvánosságra kerülésének napja); az alleged_amount_huf (53 433 853 Ft) és a confirmed_recovered_huf (0) nem változott, a status (reported) is marad, mivel nyomozás elrendeléséről még nincs megerősített hír. (Korábbi megjegyzés megőrizve:) ÚJ TÉTEL (2026-12-03-as futás, hirkereso.hu lapszemléjén keresztül azonosítva).",
+   "verification_notes": "FRISSÍTVE 2026-12-21-es futás: a 444.hu 2026-12-18-i cikke (Velkey György László külügyi államtitkár Facebook-bejegyzésére hivatkozva) szerint a Nemzeti Nyomozó Iroda hűtlen kezelés gyanúja miatt nyomozást indított az ügyben — a korábbi (csak feljelentés benyújtását jelző) állapothoz képest ez előrelépés, ezért a status 'reported'-ról 'under_investigation'-ra frissült. Új, eltérő összeget a cikk nem közöl (az 53 433 853 forintos összeg változatlan). (Korábbi megjegyzések megőrizve:) FRISSÍTVE 2026-12-05 11:55-ös futás: Velkey György külügyi államtitkár 2026. december 4-én bejelentette, hogy a Külügyminisztérium formálisan feljelentést tesz ismeretlen tettes ellen hűtlen kezelés gyanújával a 53 433 853 forintos ügyvédi kifizetés ügyében. Legalább hat független sajtóforrás egyezően számol be. ÚJ TÉTEL (2026-12-03-as futás, hirkereso.hu lapszemléjén keresztül azonosítva).",
    "id": "reported-rogan-szankcio-levetel-kulugy-2026-12",
    "first_seen_at": "2026-12-03T11:01:59+00:00",
-   "updated_at": "2026-12-05T11:01:34+00:00"
+   "updated_at": "2026-12-21T16:01:36+00:00"
   },
   {
    "additional_sources": [
@@ -5610,7 +5620,7 @@
    "url": "https://magyarnemzet.hu/gazdasag/2026/09/allamadossag-novekedes"
   },
   "allamadossag_huf": 65716000000000,
-  "collected_at": "2026-12-20T16:55:00+01:00",
+  "collected_at": "2026-12-21T05:57:00+01:00",
   "elozo": {
    "allamadossag": {
     "period": null,
@@ -5650,7 +5660,7 @@
    {
     "key": "munkanelkulisegi_rata",
     "label_en": "Unemployment rate",
-    "label_hu": "Munkanélküliégi ráta",
+    "label_hu": "Munkanélküliségi ráta",
     "note_en": "November figure not yet published.",
     "note_hu": "A novemberi adat e futás idején sem jelent meg.",
     "period": "2026-10",
@@ -5719,8 +5729,8 @@
     "key": "eur_huf",
     "label_en": "Official EUR/HUF rate (MNB)",
     "label_hu": "Euró hivatalos árfolyama (MNB)",
-    "note_en": "Today's (2026-12-20) fixing could not be reliably identified in this run either. The value shown is the latest known official rate.",
-    "note_hu": "A mai (2026-12-20) napi fixinget ebben a futásban sem sikerült megbízhatóan azonosítani; az érték a legutóbbi ismert hivatalos árfolyam.",
+    "note_en": "Today's fixing could not be reliably identified in this run either. The value shown is the latest known official rate.",
+    "note_hu": "A mai napi fixinget ebben a futásban sem sikerült megbízhatóan azonosítani; az érték a legutóbbi ismert hivatalos árfolyam.",
     "period": "2026-12-18",
     "prev_period": "2026-12-17",
     "prev_value": 366.2,
@@ -5834,36 +5844,60 @@
    "publish_date": "2026-09-22",
    "url": "https://www.portfolio.hu/gazdasag/20260922/itt-az-mnb-uj-elorejelzese-hiaba-a-nemzetkozi-kockazatok-mersekelt-marad-az-idei-inflacio-864484"
   },
-  "id": "2026-12-20T16-55"
+  "id": "2026-12-21T05-57"
  },
  "last_run": {
   "errors": [
-   "hirkereso.hu/politika ismét 404-et adott, csak a gazdaság rovat volt nézhető",
-   "A mai (2026-12-20) MNB EUR/HUF fixing ebben a futásban sem volt azonosítható; a 2026-12-18-i hivatalos érték maradt érvényben",
-   "A kormany.hu hivatalos feljelentési oldala tartalmilag változatlan volt a mai, korábbi (11:55-12:05 CET) futáshoz képest"
+   "Az adozona.hu MKIF-cikkét (Visszakerul_az_allamhoz_az_autopalyak_uzeme) a WebFetch 403-mal elutasította, a tartalmat a 444.hu párhuzamos cikkéből és a WebSearch-összefoglalóból pótoltuk.",
+   "A mai (2026-12-21) MNB hivatalos EUR/HUF fixing nem volt megbízhatóan azonosítható; mivel egyik makromutatóban sem volt azonosítható új hivatalos KSH/MNB/PM publikáció a mai, 05:57-es pillanatkép óta, új macro_snapshots dokumentum ebben a futásban nem készült.",
+   "Két tétel frissült ebben a futásban, új items-tétel nem került fel: (1) reported-rogan-szankcio-levetel-kulugy-2026-12 — a 444.hu 2026-12-18-i cikke szerint a Nemzeti Nyomozó Iroda nyomozást indított (korábban csak feljelentés volt), a státusz 'reported'-ról 'under_investigation'-ra frissült. (2) reported-mkif-autopalya-koncesszio-2026-09 — a 444.hu 2026-12-18-i cikke szerint aláírták az MKIF-koncesszió végleges megszüntetési megállapodását (2027.04.01-i hatállyal, állítólagos 21,5 ezer Mrd Ft-os, több évtizedes, nem realizált, vitatott projekciós megtakarítással) — ez egy több évtizedes becslés, nem egyszeri realizált megtakarítás, ezért nem lett önálló items-tétel, csak a verification_notes frissült.",
+   "A kormany.hu hivatalos oldala és a 2026-12-17-i uniós csúcs utáni bejelentés szerint 2026.12.23-án kb. 10 Mrd euró RRF-forrás érkezhet Magyarországra — ez a jelen futás idején (12.21.) még be nem érkezett, jövőbeli esemény, ezért a received_huf mező (eu-forras-megallapodas-2026-05) változatlanul 0 marad; egy következő futásban (12.23. után) meg kell erősíteni, hogy ténylegesen megérkezett-e."
   ],
   "eu_lost_items_new": 0,
-  "finished_at": "2026-12-20T17:15:00+01:00",
+  "finished_at": "2026-12-21T17:15:00+01:00",
   "items_duplicate": 0,
-  "items_found_total": 0,
+  "items_found_total": 2,
   "items_needs_review": 0,
   "items_new": 0,
   "reported_cases_new": 0,
-  "reported_cases_updated": 1,
+  "reported_cases_updated": 2,
   "sources_checked": [
-   "atlathato.kormany.hu/feljelentes (változatlan: 78 ügy, 4071 Mrd Ft, 74,0 Mrd Ft megtérült, 35 nyomozás, 2026-12-17-i állapot)",
-   "mnvvh.hu/hirek (legfrissebb bejegyzés 2026-12-12, nincs új vagyoni ügy)",
-   "ugyeszseg.hu/kozponti-nyomozo-fougyeszseg (2026-12-18-i hír, nem közpénz-ügy)",
+   "atlathato.kormany.hu/feljelentes (változatlan: 78 ügy, 4071 Mrd Ft, 74,0 Mrd Ft megtérült, 35 nyomozás, 2026-12-17-i állapot — megegyezik a mai korábbi futásokkal)",
+   "mnvvh.hu/hirek (legfrissebb: Seszták-ügy eljárási fejleményei, dec. 1-10, nincs új forintosítható vagyonügy)",
    "hirkereso.hu/gazdasag",
-   "hirkereso.hu/politika (404, nem elérhető)",
-   "K-Monitor (WebSearch, site: szűrés nem működött megbízhatóan)",
-   "WebSearch (12 tematikus keresés: megtakarítás, vagyonvisszaszerzés, EU-forrás megérkezés, EU-forrás elvesztés/RRF, feljelentés közpénz, túlszárazás/közbeszerzés, spórolt az állam, adófizetők pénze/pazarlás, Mészáros/Tiborcz/Garancsi visszafizetés, NVVH vagyonzár, MNB euróárfolyam)",
-   "444.hu, Telex, Portfolio.hu, HVG, Index, Economx, Infostart, Adozona, Privatbankar, Penzcentrum, VG (WebSearch találatokon keresztül)"
+   "ugyeszseg.hu/kozponti-nyomozo-fougyeszseg (Matolcsy-ügy korábbi fejleményei, nincs új közpénzt érintő tétel)",
+   "K-Monitor (WebSearch, site: szűrés nem adott közvetlen domain-találatot)",
+   "WebSearch (megtakarítás, vagyonvisszaszerzés, feljelentés/nyomozás indult, elveszett EU-forrás/decommitment, EU-forrás megérkezés RRF/kohéziós, túlárazás/közbeszerzés, spórolt az állam/MKIF-autópálya, pénzszórás/túlárazták, Matolcsy/MNB, adófizetők pénze/pazarlás lapszemle)",
+   "444.hu, Telex, Portfolio.hu, HVG, Index, Economx, Infostart, Adozona, Forbes.hu, Mfor (WebSearch/WebFetch találatokon keresztül)"
   ],
-  "started_at": "2026-12-20T16:55:00+01:00",
-  "id": "2026-12-20T16-55"
+  "started_at": "2026-12-21T16:55:00+01:00",
+  "id": "2026-12-21T17-00"
  },
  "run_history": [
+  {
+   "finished_at": "2026-12-21T17:15:00+01:00",
+   "started_at": "2026-12-21T16:55:00+01:00",
+   "items_new": 0,
+   "reported_cases_new": 0,
+   "reported_cases_updated": 2,
+   "eu_lost_items_new": 0
+  },
+  {
+   "finished_at": "2026-12-21T12:15:00+01:00",
+   "started_at": "2026-12-21T11:55:00+01:00",
+   "items_new": 0,
+   "reported_cases_new": 0,
+   "reported_cases_updated": 0,
+   "eu_lost_items_new": 0
+  },
+  {
+   "finished_at": "2026-12-21T06:10:00+01:00",
+   "started_at": "2026-12-21T05:55:00+01:00",
+   "items_new": 0,
+   "reported_cases_new": 0,
+   "reported_cases_updated": 0,
+   "eu_lost_items_new": 0
+  },
   {
    "finished_at": "2026-12-20T17:15:00+01:00",
    "started_at": "2026-12-20T16:55:00+01:00",
@@ -6639,38 +6673,14 @@
    "reported_cases_new": 0,
    "reported_cases_updated": 1,
    "eu_lost_items_new": 0
-  },
-  {
-   "finished_at": "2026-11-18T12:05:00+01:00",
-   "started_at": "2026-11-18T11:56:00+01:00",
-   "items_new": 0,
-   "reported_cases_new": 0,
-   "reported_cases_updated": 0,
-   "eu_lost_items_new": 0
-  },
-  {
-   "finished_at": "2026-11-18T06:35:00+01:00",
-   "started_at": "2026-11-18T05:58:00+01:00",
-   "items_new": 0,
-   "reported_cases_new": 0,
-   "reported_cases_updated": 0,
-   "eu_lost_items_new": 0
-  },
-  {
-   "finished_at": "2026-11-17T17:20:00+01:00",
-   "started_at": "2026-11-17T16:55:00+01:00",
-   "items_new": 0,
-   "reported_cases_new": 0,
-   "reported_cases_updated": 0,
-   "eu_lost_items_new": 0
   }
  ],
  "run_summary": {
-  "run_id": "2026-12-20T16:01:49+00:00",
+  "run_id": "2026-12-21T16:01:36+00:00",
   "new": 0,
-  "modified": 0,
+  "modified": 1,
   "confirmed_only": 1,
-  "touched": 1,
+  "touched": 2,
   "pending_review": 4,
   "by_section": {
    "items": {
@@ -6680,32 +6690,19 @@
    },
    "reported_cases": {
     "new": 0,
-    "modified": 0,
+    "modified": 1,
     "confirmed_only": 1
    }
   },
   "new_ids": [],
-  "modified_ids": [],
+  "modified_ids": [
+   "r:reported-rogan-szankcio-levetel-kulugy-2026-12"
+  ],
   "confirmed_ids": [
-   "r:reported-mnb-matolcsy-alapitvanyok-2026-09"
+   "r:reported-mkif-autopalya-koncesszio-2026-09"
   ]
  },
  "run_summary_history": [
-  {
-   "run_id": "2026-11-03T05:01:37+00:00",
-   "by_section": {
-    "items": {
-     "new": 0,
-     "modified": 0,
-     "confirmed_only": 0
-    },
-    "reported_cases": {
-     "new": 0,
-     "modified": 0,
-     "confirmed_only": 0
-    }
-   }
-  },
   {
    "run_id": "2026-11-03T11:01:51+00:00",
    "by_section": {
@@ -8187,6 +8184,21 @@
     "reported_cases": {
      "new": 0,
      "modified": 0,
+     "confirmed_only": 1
+    }
+   }
+  },
+  {
+   "run_id": "2026-12-21T16:01:36+00:00",
+   "by_section": {
+    "items": {
+     "new": 0,
+     "modified": 0,
+     "confirmed_only": 0
+    },
+    "reported_cases": {
+     "new": 0,
+     "modified": 1,
      "confirmed_only": 1
     }
    }
