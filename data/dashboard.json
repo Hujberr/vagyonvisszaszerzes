@@ -1,6 +1,6 @@
 {
  "schema_version": 1,
- "generated_at": "2026-12-22T05:03:08+00:00",
+ "generated_at": "2026-12-22T11:00:18+00:00",
  "summary": {
   "megtakaritas_verified_huf": 2996290700000,
   "visszaszerzes_verified_huf": 1676639300000,
@@ -5848,21 +5848,30 @@
  },
  "last_run": {
   "errors": [
-   "KSH novemberi munkanélküliségi gyorstájékoztató ebben a futásban sem jelent meg még; a legutóbbi (októberi, 4,4%) adat maradt érvényben.",
-   "Az államadósság legfrissebb (2026 Q3/Q4) ÁKK-adatát nem sikerült megbízhatóan azonosítani; a 2026-07-31-i állapot (Magyar Nemzet/ÁKK) maradt érvényben.",
-   "A GDP-GDP-arányos államadósság (MNB pénzügyi számlák) 2026 Q3-as adata ebben a futásban sem jelent meg megbízhatóan azonosítható formában.",
-   "A k-monitor.hu oldal site: keresési szűrője ismét nem adott vissza k-monitor.hu találatokat (a keresőmotor más portálok cikkeit hozta vissza); a releváns K-Monitor-témák (NVVH, mentelmi jog) más lapok cikkei alapján lettek ellenőrizve."
+   "A mai, kb. 6 órával korábbi (2026-12-22 05:55-ös) futáshoz képest nem került elő új, az adattárból még hiányzó megtakarítási/visszaszerzési/EU-forrás/elveszett-forrás/feljelentett-ügy tétel.",
+   "A kormany.hu hivatalos feljelentés-oldal 2026-12-17-i állapota (78 ügy, 4071 Mrd Ft, 74,0 Mrd Ft megtérült, 35 nyomozás) ismét megegyezik a reported-osszesito-2026-09 dokumentum jelenlegi állapotával — nincs eltérés.",
+   "A Telex 2026-12-14-i KDNP-alapítvány/Dunakanyar cikke (nav-nyomozas-kdnp-alapitvany-dunakanyar) ugyanazt a zebegényi Dohánypavilon-ügyet írja le, amely már a reported-retvari-zebegeny-dohanypavilon-2026-12 tételben szerepel (ugyanez a forrás már additional_sources-ként rögzítve egy korábbi futásban) — nem hozott új adatot.",
+   "A hirkereso.hu-n talált 'Töredékáron venné meg az állam a Matolcsy-korszak balatoni luxusüdülőjét' című cikkre (2026-12-21) nem sikerült célzott kereséssel megtalálni az eredeti forrást/pontos tartalmat; a kapcsolódó MNB-ingatlanértékesítési program (Balatonakarattyai Oktatási- és Konferenciaközpont) már ismert (megtakaritas-mnb-vagyonmentesi-program-2026-10, reported-mnb-ingatlan-tularazas-2026-09), de az esetleges állami vásárlási szándék konkrét összege nem volt megerősíthető ebben a futásban — következő futásban érdemes közvetlenül az Mfor/hirkereso cikket megkeresni.",
+   "A 2026-12-23-ára ígért kb. 10 milliárd eurós RRF-kifizetés (Magyar Péter, Telex, 2026-12-17) ebben a futásban (2026-12-22) még nem érkezett meg a keresés szerint; az eu-forras-megallapodas-2026-05 received_huf mezője változatlanul 0 marad, a következő (12-23 utáni) futásban kell ellenőrizni.",
+   "A makró-pillanatkép (inflacio_eves 2,2%/2026-11, EUR/HUF 366,06/2026-12-21, egyéb mutatók) ebben a futásban nem változott a mai 06:01-es pillanatképhez képest — új macro_snapshots dokumentum nem készült, a legutóbbi (2026-12-22T06-01) marad érvényben.",
+   "A KSH novemberi munkanélküliségi gyorstájékoztató ebben a futásban sem jelent meg még (várhatóan 2027 januárban); a legutóbbi (októberi, 4,4%) adat maradt érvényben."
   ],
   "eu_lost_items_new": 0,
-  "finished_at": "2026-12-22T06:35:00+01:00",
+  "finished_at": "2026-12-22T12:35:00+01:00",
   "items_duplicate": 0,
   "items_found_total": 0,
   "items_needs_review": 0,
   "items_new": 0,
-  "notes": "Alapos (18+ célzott keresés, kiegészítő források mind ellenőrizve) futás, amely nem talált új, az adattárból még hiányzó megtakarítási/visszaszerzési/EU-forrás/feljelentett-ügy tételt. A kormany.hu hivatalos feljelentés-oldal 2026-12-17-i állapota (78 ügy, 4071 Mrd Ft, 74,0 Mrd Ft megtérült, 35 nyomozás) pontosan megegyezik a reported-osszesito-2026-09 dokumentum jelenlegi, egy korábbi futásban már frissített állapotával — nincs eltérés, nincs új sor. A 73 egyedileg felsorolt hivatalos ügy mindegyike azonosítható volt vagy önálló reported_cases tételként, vagy a reported-egyeb-miniszteriumi-18ugy-2026 gyűjtőtételben. A Varga Mihály-villa ügy (444.hu/Átlátszó, 2026-12-18) már egy korábbi (2026-12-20-i) futásban felvételre került, ezért ez a futás nem duplikálta. A Stofa György/Somlai Bálint kötvény-lefoglalási részletek (444.hu, 2026-12-15) már szerepeltek a reported-mnb-matolcsy-alapitvanyok-2026-09 additional_sources listájában egy korábbi futásból. A bejelentett, 2026.12.23-ára ígért kb. 10 milliárd eurós RRF-kifizetés (Magyar Péter, Telex, 2026-12-17) a mai nap (2026-12-22) állapotában még nem érkezett meg, ezért az eu-forras-megallapodas-2026-05 received_huf mezője változatlanul 0 maradt; ezt egy következő (2026-12-23 utáni) futásban kell ellenőrizni. A macro_snapshots frissült (EUR/HUF: 366,06 Ft, 2026-12-21-i MNB-adat), a többi makromutató változatlan maradt, mert nem jelent meg újabb hivatalos publikáció.",
   "reported_cases_new": 0,
   "reported_cases_updated": 0,
   "sources_checked": [
+   "atlathato.kormany.hu/feljelentes (változatlan: 78 ügy, 4071 Mrd Ft, 74,0 Mrd Ft megtérült, 35 nyomozás, 2026-12-17-i állapot — megegyezik a mai, 05:55-ös futással)",
+   "hirkereso.hu/gazdasag",
+   "mnvvh.hu/hirek (legfrissebb bejegyzés 2026-12-12, nincs új ügyadat)",
+   "ugyeszseg.hu/kozponti-nyomozo-fougyeszseg (2026-12-18-i vesztegetési ügy, nem új közpénz-tétel)",
+   "k-monitor.hu (WebSearch site: szűrés, nem adott közvetlen találatot)",
+   "mnb.hu/arfolyamok",
+   "ksh.hu (sajtón keresztül)",
    "24.hu",
    "444.hu",
    "168.hu",
@@ -5901,18 +5910,20 @@
    "vg.hu",
    "partizan.hu",
    "okoshir.hu",
-   "szmo.hu",
-   "kormany.hu/atlathato/feljelentes (atlathato.kormany.hu/feljelentes)",
-   "k-monitor.hu (WebSearch site: query)",
-   "hirkereso.hu",
-   "mnvvh.hu/hirek",
-   "ugyeszseg.hu/category/hirek/kozponti-nyomozo-fougyeszseg",
-   "mnb.hu/arfolyamok"
+   "szmo.hu"
   ],
-  "started_at": "2026-12-22T05:55:00+01:00",
-  "id": "2026-12-22T06-01"
+  "started_at": "2026-12-22T11:55:00+01:00",
+  "id": "2026-12-22T10-55"
  },
  "run_history": [
+  {
+   "finished_at": "2026-12-22T12:35:00+01:00",
+   "started_at": "2026-12-22T11:55:00+01:00",
+   "items_new": 0,
+   "reported_cases_new": 0,
+   "reported_cases_updated": 0,
+   "eu_lost_items_new": 0
+  },
   {
    "finished_at": "2026-12-22T06:35:00+01:00",
    "started_at": "2026-12-22T05:55:00+01:00",
@@ -6704,22 +6715,14 @@
    "reported_cases_new": 1,
    "reported_cases_updated": 2,
    "eu_lost_items_new": 0
-  },
-  {
-   "finished_at": "2026-11-19T06:40:00+01:00",
-   "started_at": "2026-11-19T06:00:00+01:00",
-   "items_new": 0,
-   "reported_cases_new": 1,
-   "reported_cases_updated": 0,
-   "eu_lost_items_new": 0
   }
  ],
  "run_summary": {
-  "run_id": "2026-12-22T05:03:08+00:00",
+  "run_id": "2026-12-22T11:00:18+00:00",
   "new": 0,
-  "modified": 1,
-  "confirmed_only": 1,
-  "touched": 2,
+  "modified": 0,
+  "confirmed_only": 0,
+  "touched": 0,
   "pending_review": 4,
   "by_section": {
    "items": {
@@ -6729,34 +6732,15 @@
    },
    "reported_cases": {
     "new": 0,
-    "modified": 1,
-    "confirmed_only": 1
+    "modified": 0,
+    "confirmed_only": 0
    }
   },
   "new_ids": [],
-  "modified_ids": [
-   "r:reported-rogan-szankcio-levetel-kulugy-2026-12"
-  ],
-  "confirmed_ids": [
-   "r:reported-mkif-autopalya-koncesszio-2026-09"
-  ]
+  "modified_ids": [],
+  "confirmed_ids": []
  },
  "run_summary_history": [
-  {
-   "run_id": "2026-11-03T11:01:51+00:00",
-   "by_section": {
-    "items": {
-     "new": 0,
-     "modified": 0,
-     "confirmed_only": 0
-    },
-    "reported_cases": {
-     "new": 0,
-     "modified": 1,
-     "confirmed_only": 0
-    }
-   }
-  },
   {
    "run_id": "2026-11-03T15:59:07+00:00",
    "by_section": {
@@ -8239,6 +8223,21 @@
      "new": 0,
      "modified": 1,
      "confirmed_only": 1
+    }
+   }
+  },
+  {
+   "run_id": "2026-12-22T11:00:18+00:00",
+   "by_section": {
+    "items": {
+     "new": 0,
+     "modified": 0,
+     "confirmed_only": 0
+    },
+    "reported_cases": {
+     "new": 0,
+     "modified": 0,
+     "confirmed_only": 0
     }
    }
   }
