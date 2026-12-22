@@ -1,13 +1,13 @@
 {
  "schema_version": 1,
- "generated_at": "2026-12-22T05:03:08+00:00",
+ "generated_at": "2026-12-22T16:01:48+00:00",
  "summary": {
   "megtakaritas_verified_huf": 2996290700000,
   "visszaszerzes_verified_huf": 1676639300000,
   "eu_forras_verified_huf": 8253210000000,
   "eu_forras_lost_huf": 730000000000,
   "items_count": 47,
-  "reported_cases_count": 117
+  "reported_cases_count": 118
  },
  "items": [
   {
@@ -4421,6 +4421,27 @@
    "updated_at": "2026-11-09T05:02:58+00:00"
   },
   {
+   "additional_sources": [],
+   "alleged_amount_huf": 28000000,
+   "alleged_amount_text": "28 millió forint (az oldal összesítő száma); a leírás szerint a ténylegesen kiszámlázott nettó díj 13,8 millió forint volt (10 millió forint bérleti díj és 3,8 millió forint kártalanítási díj)",
+   "confirmed_recovered_huf": 0,
+   "description": "A Miniszterelnökség feljelentést tett ismeretlen tettes ellen hűtlen kezelés gyanújával az Operaház egyik termének korábbi, kedvezményes bérbeadása ügyében, amelyet egy politikai rendezvény, az I. Patrióta Nagygyűlés gálavacsorájának megtartására használtak fel.",
+   "ministry": "Miniszterelnökség",
+   "recovered_item_id": null,
+   "report_date": "2026-12-22",
+   "report_source": {
+    "name": "Kormany.hu – Feljelentett billiók",
+    "published_date": "2026-12-22",
+    "url": "https://atlathato.kormany.hu/feljelentes"
+   },
+   "status": "reported",
+   "subject": "Operaház kedvezményes bérbeadása az I. Patrióta Nagygyűlés gálavacsorájára",
+   "verification_notes": "ÚJ TÉTEL (2026-12-22 15:55-ös, harmadik napi futás). Kizárólag hivatalos forrásból (kormany.hu) ismert, pontos számokkal. A hirkereso.hu aznapi (2026-12-22) lapszemléje szerint az Mfor, a Forbes és a Piac és Profit is beszámolt az ügyről, és azt írták, hogy Ókovács Szilveszter (az Operaház korábbi főigazgatója) SMS-ben egyezett bele egy tízmilliós nagyságrendű kedvezménybe, a terem végül a listaár kb. negyedéért lett kiadva — ezeket a cikkeket ebben a futásban nem sikerült közvetlenül, pontos linkkel azonosítani, ezért nem kerültek az additional_sources mezőbe; egy következő futásban érdemes megkeresni és hozzáadni az eredeti cikkeket. Kapcsolódik, de ELKÜLÖNÜL a reported-operahaz-okovacs-2026-11 tételtől (Ókovács menesztése jóváhagyás nélküli juttatások és bizonylat nélküli szerződések miatt, 2026-11-02) — ez egy új, külön esemény és feljelentés.",
+   "id": "reported-operahaz-patriota-nagygyules-berlet-2026-12",
+   "updated_at": "2026-12-22T16:01:48+00:00",
+   "first_seen_at": "2026-12-22T16:01:48+00:00"
+  },
+  {
    "additional_sources": [
     {
      "name": "Telex",
@@ -4535,11 +4556,11 @@
    "updated_at": "2026-11-06T11:37:02+00:00"
   },
   {
-   "alleged_amount_huf": 4071000000000,
-   "alleged_amount_text": "4071 milliárd forint (hivatalos, kormany.hu szerinti állapot, 2026-12-17-i ellenőrzés; az oldal szerint 78 ügy, 14 tárca)",
-   "case_count": 78,
+   "alleged_amount_huf": 4081000000000,
+   "alleged_amount_text": "4081 milliárd forint (hivatalos, kormany.hu szerinti állapot, 2026-12-22-i ellenőrzés; az oldal szerint 93 ügy)",
+   "case_count": 93,
    "confirmed_recovered_huf": 74000000000,
-   "description": "A kormány hivatalos, folyamatosan bővülő listája (kormany.hu/atlathato/feljelentes, jelenleg atlathato.kormany.hu/feljelentes) szerint 2026. december 17-i állapotban 78 ügyben tettek feljelentést, összesen kb. 4071 milliárd forint értékű közpénzt érintve, 14 tárcánál/hatóságnál. A hivatalos oldal saját elszámolása szerint eddig összesen 74,0 milliárd forintot fizettek vissza, utaltak vissza vagy takarítottak meg (61,2 Mrd Ft visszafizetve/visszautalva, 12,8 Mrd Ft meg nem valósult kiadás); 35 ügyben indult nyomozás.",
+   "description": "A kormány hivatalos, folyamatosan bővülő listája (atlathato.kormany.hu/feljelentes) szerint 2026. december 22-i állapotban 93 ügyben tettek feljelentést, összesen kb. 4081 milliárd forint értékű közpénzt érintve. A hivatalos oldal saját elszámolása szerint eddig összesen 74,0 milliárd forintot fizettek vissza, utaltak vissza vagy takarítottak meg (61,2 Mrd Ft visszafizetve/visszautalva, 12,8 Mrd Ft meg nem valósult kiadás); 36 ügyben indult nyomozás.",
    "history": [
     {
      "amount_huf": 2128000000000,
@@ -4595,6 +4616,11 @@
      "amount_huf": 4071000000000,
      "case_count": 78,
      "date": "2026-12-17"
+    },
+    {
+     "amount_huf": 4081000000000,
+     "case_count": 93,
+     "date": "2026-12-22"
     }
    ],
    "is_aggregate": true,
@@ -4603,15 +4629,15 @@
    "report_date": "2026-09-02",
    "report_source": {
     "name": "Kormany.hu – Feljelentett billiók",
-    "published_date": "2026-11-09",
-    "url": "https://kormany.hu/atlathato/feljelentes"
+    "published_date": "2026-12-22",
+    "url": "https://atlathato.kormany.hu/feljelentes"
    },
    "status": "under_investigation",
-   "subject": "Kormányzati feljelentések hivatalos összesítője (64 ügy, 13 minisztérium/hatóság)",
-   "verification_notes": "FRISSÍTVE 2026-12-19-es, második napi futás (kb. 15:55 UTC): a hivatalos oldal 73 egyedileg felsorolt ügyéből hat további, korábban az adattárban egyáltalán nem szereplő (sem önálló tételként, sem a gyűjtőben nevesítve) tételt sikerült beazonosítani és önálló reported_cases dokumentumként felvenni: DATRAK–Sagemcom informatikai szerződések (12 Mrd Ft, TTM, 2026.10.09), NISZ–Areus ESR-112 rendszer (3,724 Mrd Ft, TTM, 2026.10.09), DATRAK–YAZOO szerződések (2,867 Mrd Ft, TTM, 2026.10.09), Pro-M–4iG szerződések (1,507 Mrd Ft, TTM, 2026.10.09), Metropol Irodaház – MÁV-bérlet (1 Mrd Ft, KBM, 2026.09.16), DKÜ Zrt. megbízási szerződése (156 M Ft, TTM, 2026.10.09) — mindegyik kizárólag hivatalos forrásból ismert, független sajtóforrás egyelőre egyikhez sem található. A korábban (a mai, 11:00 körüli futásban) már felvett 9 tétel (Déli körvasút V-Híd, Veszprém-Balaton 2023 Zrt., Borsodi kórház–Medcenter, Mangold Consulting, 3 agrárkamarai tétel, szilvásvárad, Lázárinfók) és a Tempus Közalapítvány, illetve a Waberer's tétel is változatlanul megvan. A hivatalos oldal tartalma (78 ügy, 4071 Mrd Ft, 74,0 Mrd Ft visszafizetve/megtakarítva, 35 ügyben nyomozás) e két futás között nem változott — FRISSÍTVE jelzés csak az adattár teljesebbé tétele miatt, nem a hivatalos oldal tartalmának változása miatt.\n\n(Korábbi megjegyzések megőrizve, l. előző verzió.)",
+   "subject": "Kormányzati feljelentések hivatalos összesítője (93 ügy)",
+   "verification_notes": "FRISSÍTVE 2026-12-22 15:55-ös, harmadik napi futás: a hivatalos oldal ügyszáma 78-ról 93-ra, az összesített összeg 4071-ről 4081 Mrd Ft-ra, a nyomozásban lévő ügyek száma 35-ről 36-ra nőtt. A különbség egy része azonosítható: egy teljesen új, 2026-12-22-i dátumú ügy került fel (Operaház kedvezményes bérbeadása, Miniszterelnökség, l. önálló tétel: reported-operahaz-patriota-nagygyules-berlet-2026-12), és a Szerencsejáték Zrt.-ügy (korábban csak sajtóból ismert, önálló, nem-kormányzati feljelentésként rögzítve) is megjelent a hivatalos listán 2026.12.15-i dátummal, 14 önálló tételben, kb. 10 Mrd Ft összegben — ez utóbbi az adattárban már external (nem kormányzati) tételként szerepelt (l. reported-szerencsejatek-zrt-orban-csalad-2026-12), most frissítve a hivatalos összeggel. A fennmaradó eltérés (a 78→93 ügyszám közötti 15, illetve a nyomozásszám +1) valószínűleg abból adódik, hogy a hivatalos oldal egyes, korábban gyűjtőtételben vagy egyetlen sorban szereplő ügyeket (pl. a 2026.12.07-i három agrárkamarai tétel, vagy a Szerencsejáték 14 sora) immár egyenként számol a összesítőben, miközben az adattárban ezek már korábban, részben vagy egészben rögzítve voltak — pontos, tételes megfeleltetés ebben a futásban időkorlát miatt nem készült el, egy következő futásban érdemes részletesebben összevetni a teljes listát. (Korábbi megjegyzések megőrizve, l. előző verzió.)",
    "id": "reported-osszesito-2026-09",
    "first_seen_at": "2026-09-28T15:02:40+00:00",
-   "updated_at": "2026-12-19T16:03:52+00:00"
+   "updated_at": "2026-12-22T16:01:48+00:00"
   },
   {
    "additional_sources": [
@@ -5175,24 +5201,24 @@
      "url": "https://www.atv.hu/belfold/20261216/zsolti-bacsi-uggyel-orban-viktor"
     }
    ],
-   "alleged_amount_huf": null,
-   "alleged_amount_text": "A Szerencsejáték Service Nonprofit Kft. éves támogatási/szponzorációs kerete korábban 2–4 milliárd forint volt, 2025-ben közel 12 milliárd forintra nőtt, a 2026 áprilisi választást megelőző három hónapban pedig meghaladta a 8,2 milliárd forintot. A feljelentés több mint egy tucat szerződést érint; egyedi példák: a Magyar Turisztikai Szövetség Alapítvány választás előtti, 709 millió forintos (ki nem fizetett) támogatása, és a Szövetség a Nemzetért Alapítvány 80 millió forintos szponzorációja.",
+   "alleged_amount_huf": 10000000000,
+   "alleged_amount_text": "kb. 10 milliárd forint (hivatalos, kormany.hu szerint, 14 önálló tételben: 5 szponzorációs, 4 határon átnyúló támogatási, 4 adományozási és 1 belföldi támogatási ügy, 2026.12.15-i feljelentési dátummal). A Szerencsejáték Service Nonprofit Kft. éves támogatási/szponzorációs kerete korábban 2–4 milliárd forint volt, 2025-ben közel 12 milliárd forintra nőtt, a 2026 áprilisi választást megelőző három hónapban pedig meghaladta a 8,2 milliárd forintot.",
    "confirmed_recovered_huf": 0,
    "description": "A Szerencsejáték Zrt. új vezetése 2026. december 16-án feljelentést tett ismeretlen tettes ellen hűtlen kezelés gyanújával a társaság és leányvállalata, a Szerencsejáték Service Nonprofit Kft. egyes szponzorációs és támogatási szerződései ügyében. A megbízott külső auditor előzetes megállapítása szerint a támogatási kérelmeket egy ötfős, az előző kormány alatt politikai alapon kinevezett testület szakmai indokok nélkül, politikai szempontok szerint bírálta el. Az érintett szervezetek között szerepel az Orbán Ráhelhez köthető Magyar Turisztikai Szövetség Alapítvány és a Szövetség a Nemzetért Alapítvány.",
    "ministry": "Szerencsejáték Zrt. és leányvállalata, a Szerencsejáték Service Nonprofit Kft. (állami tulajdonú gazdasági társaság saját feljelentése, nem kormányzati/minisztériumi feljelentés)",
    "recovered_item_id": null,
    "report_date": "2026-12-16",
    "report_source": {
-    "name": "HVG",
-    "published_date": "2026-12-16",
-    "url": "https://hvg.hu/kkv/20261216_szerencsejatek-zrt-atvilagitas-feljelentes-hutlen-kezeles"
+    "name": "Kormany.hu – Feljelentett billiók",
+    "published_date": "2026-12-15",
+    "url": "https://atlathato.kormany.hu/feljelentes"
    },
    "status": "reported",
    "subject": "Szerencsejáték Zrt. — Orbán Ráhelhez köthető és más Fidesz-közeli szervezetek szponzorációs támogatásai",
-   "verification_notes": "ÚJ TÉTEL (2026-12-18 05:55-ös futás, hirkereso.hu lapszemléjén keresztül azonosítva). Legalább négy független sajtóforrás (HVG, Kontroll.hu, Contextus.hu, Pécsi STOP) egyezően számol be a 2026-12-16-i bejelentésről. Ez egy állami tulajdonú gazdasági társaság (Szerencsejáték Zrt.) saját, belső átvilágítás nyomán tett feljelentése, nem kormányzati/minisztériumi feljelentés, ezért nem szerepel a kormany.hu/atlathato/feljelentes hivatalos listáján. Az auditor megállapításai előzetesek, konkrét összesített kárösszeg nincs közölve, ezért alleged_amount_huf null; a vizsgált keretösszegeket és egyedi szerződéses tételeket az alleged_amount_text tartalmazza. Orbán Viktor titkársága korábban azt közölte, hogy a cég szabályszerűen és átláthatóan működött.",
+   "verification_notes": "FRISSÍTVE 2026-12-22 15:55-ös, harmadik napi futás: korábban (2026-12-18-i futás) tévesen azt rögzítettük, hogy ez az ügy NEM szerepel a kormany.hu hivatalos listáján — időközben megjelent ott, 2026.12.15-i dátummal, 14 önálló tételben, összesen kb. 10 milliárd forint összeggel. A forrás-hitelességi szabály szerint ez a hivatalos összeg irányadó, ezért az alleged_amount_huf null-ról 10 milliárd forintra frissítve, a report_source a kormany.hu oldalra váltva (a korábbi HVG-forrás az additional_sources-ban marad). (Korábbi megjegyzés megőrizve, l. előző verzió.)",
    "id": "reported-szerencsejatek-zrt-orban-csalad-2026-12",
    "first_seen_at": "2026-12-18T05:05:55+00:00",
-   "updated_at": "2026-12-18T05:05:55+00:00"
+   "updated_at": "2026-12-22T16:01:48+00:00"
   },
   {
    "additional_sources": [
@@ -5848,71 +5874,61 @@
  },
  "last_run": {
   "errors": [
-   "KSH novemberi munkanélküliségi gyorstájékoztató ebben a futásban sem jelent meg még; a legutóbbi (októberi, 4,4%) adat maradt érvényben.",
-   "Az államadósság legfrissebb (2026 Q3/Q4) ÁKK-adatát nem sikerült megbízhatóan azonosítani; a 2026-07-31-i állapot (Magyar Nemzet/ÁKK) maradt érvényben.",
-   "A GDP-GDP-arányos államadósság (MNB pénzügyi számlák) 2026 Q3-as adata ebben a futásban sem jelent meg megbízhatóan azonosítható formában.",
-   "A k-monitor.hu oldal site: keresési szűrője ismét nem adott vissza k-monitor.hu találatokat (a keresőmotor más portálok cikkeit hozta vissza); a releváns K-Monitor-témák (NVVH, mentelmi jog) más lapok cikkei alapján lettek ellenőrizve."
+   "A kormany.hu hivatalos oldal ügyszáma 2026-12-17 óta 78-ról 93-ra, az összeg 4071-ről 4081 Mrd Ft-ra nőtt; a növekedés nagy részét (Szerencsejáték Zrt. 14 tétele, új Operaház-ügy) azonosítani és rögzíteni sikerült, de a teljes, tételes megfeleltetés (minden új hivatalos sorra) időkorlát miatt nem készült el — következő futásban érdemes részletesebben átnézni.",
+   "Az Operaház-ügyről (Mfor, Forbes, Piac és Profit, mind 2026-12-22) csak a hirkereso.hu lapszemléjén keresztül volt ismeret, az eredeti cikkeket közvetlen WebSearch-csel nem sikerült megtalálni/azonosítani.",
+   "A 2026-12-23-ára ígért kb. 10 milliárd eurós RRF-kifizetés (Magyar Péter, Telex, 2026-12-17) ebben a futásban (2026-12-22, a bejelentett átutalás napja előtt) még nem erősíthető meg; az eu-forras-megallapodas-2026-05 received_huf mezője változatlanul 0 marad, következő (12-23 utáni) futásban kell ellenőrizni.",
+   "A mai napi hivatalos MNB EUR/HUF fixing nem volt megbízhatóan azonosítható WebSearch-csel; mivel más makromutatóban sem volt azonosítható új hivatalos publikáció a mai, 06:01-es pillanatkép óta, új macro_snapshots dokumentum ebben a futásban nem készült, a legutóbbi (2026-12-22T06-01) marad érvényben.",
+   "A MediaPiac (2026-12-22) 'Nemzeti Nyomozó Iroda vizsgálja, hova lett 4 milliárd forint Orbán Facebook-működéséhez köthetően' című híre azonosítható volt a már korábban rögzített Triton Communications/Kaminski Fanny üggyel (l. reported-egyeb-miniszteriumi-18ugy-2026 gyűjtőtétel, 4,2 Mrd Ft) — nem új tényként, csak eljárási frissítésként kezelendő, de ebben a futásban nem sikerült megerősíteni eredeti cikkel, ezért a gyűjtőtétel verification_notes-át nem módosítottuk."
   ],
   "eu_lost_items_new": 0,
-  "finished_at": "2026-12-22T06:35:00+01:00",
+  "finished_at": "2026-12-22T17:35:00+01:00",
   "items_duplicate": 0,
   "items_found_total": 0,
   "items_needs_review": 0,
   "items_new": 0,
-  "notes": "Alapos (18+ célzott keresés, kiegészítő források mind ellenőrizve) futás, amely nem talált új, az adattárból még hiányzó megtakarítási/visszaszerzési/EU-forrás/feljelentett-ügy tételt. A kormany.hu hivatalos feljelentés-oldal 2026-12-17-i állapota (78 ügy, 4071 Mrd Ft, 74,0 Mrd Ft megtérült, 35 nyomozás) pontosan megegyezik a reported-osszesito-2026-09 dokumentum jelenlegi, egy korábbi futásban már frissített állapotával — nincs eltérés, nincs új sor. A 73 egyedileg felsorolt hivatalos ügy mindegyike azonosítható volt vagy önálló reported_cases tételként, vagy a reported-egyeb-miniszteriumi-18ugy-2026 gyűjtőtételben. A Varga Mihály-villa ügy (444.hu/Átlátszó, 2026-12-18) már egy korábbi (2026-12-20-i) futásban felvételre került, ezért ez a futás nem duplikálta. A Stofa György/Somlai Bálint kötvény-lefoglalási részletek (444.hu, 2026-12-15) már szerepeltek a reported-mnb-matolcsy-alapitvanyok-2026-09 additional_sources listájában egy korábbi futásból. A bejelentett, 2026.12.23-ára ígért kb. 10 milliárd eurós RRF-kifizetés (Magyar Péter, Telex, 2026-12-17) a mai nap (2026-12-22) állapotában még nem érkezett meg, ezért az eu-forras-megallapodas-2026-05 received_huf mezője változatlanul 0 maradt; ezt egy következő (2026-12-23 utáni) futásban kell ellenőrizni. A macro_snapshots frissült (EUR/HUF: 366,06 Ft, 2026-12-21-i MNB-adat), a többi makromutató változatlan maradt, mert nem jelent meg újabb hivatalos publikáció.",
-  "reported_cases_new": 0,
-  "reported_cases_updated": 0,
+  "reported_cases_new": 1,
+  "reported_cases_updated": 2,
   "sources_checked": [
-   "24.hu",
+   "atlathato.kormany.hu/feljelentes (frissítve: 78→93 ügy, 4071→4081 Mrd Ft, 35→36 nyomozás, 2026-12-22-i állapot)",
+   "hirkereso.hu/gazdasag",
+   "mnvvh.hu/hirek (legfrissebb bejegyzés 2026-12-12, nincs új ügyadat)",
+   "k-monitor.hu (WebSearch site: szűrés ismét nem adott közvetlen domain-találatot)",
+   "mnb.hu/arfolyamok (a mai napi fixing nem volt azonosítható)",
    "444.hu",
-   "168.hu",
-   "atlatszo.hu",
-   "demokrata.hu",
-   "direkt36.hu",
-   "economx.hu",
-   "es.hu",
-   "forbes.hu",
-   "g7.hu",
-   "hirtv.hu",
+   "telex.hu",
    "hvg.hu",
    "index.hu",
-   "infostart.hu",
-   "jelen.media",
-   "klubradio.hu",
-   "magyarhang.org",
-   "magyarhirlap.hu",
-   "magyarnemzet.hu",
-   "makronom.hu",
-   "mandiner.hu",
-   "media1.hu",
-   "mfor.hu",
-   "merce.hu",
-   "mti.hu",
-   "nepszava.hu",
-   "origo.hu",
-   "penzcentrum.hu",
    "portfolio.hu",
-   "privatbankar.hu",
-   "szabadeuropa.hu",
-   "telex.hu",
-   "trendfm.hu",
-   "ujegyenloseg.hu",
-   "valaszonline.hu",
+   "economx.hu",
+   "infostart.hu",
+   "origo.hu",
    "vg.hu",
-   "partizan.hu",
-   "okoshir.hu",
-   "szmo.hu",
-   "kormany.hu/atlathato/feljelentes (atlathato.kormany.hu/feljelentes)",
-   "k-monitor.hu (WebSearch site: query)",
-   "hirkereso.hu",
-   "mnvvh.hu/hirek",
-   "ugyeszseg.hu/category/hirek/kozponti-nyomozo-fougyeszseg",
-   "mnb.hu/arfolyamok"
+   "mfor.hu",
+   "penzcentrum.hu",
+   "privatbankar.hu",
+   "euronews.hu",
+   "dailynewshungary.com"
   ],
-  "started_at": "2026-12-22T05:55:00+01:00",
-  "id": "2026-12-22T06-01"
+  "started_at": "2026-12-22T16:55:00+01:00",
+  "id": "2026-12-22T16-55"
  },
  "run_history": [
+  {
+   "finished_at": "2026-12-22T17:35:00+01:00",
+   "started_at": "2026-12-22T16:55:00+01:00",
+   "items_new": 0,
+   "reported_cases_new": 1,
+   "reported_cases_updated": 2,
+   "eu_lost_items_new": 0
+  },
+  {
+   "finished_at": "2026-12-22T12:35:00+01:00",
+   "started_at": "2026-12-22T11:55:00+01:00",
+   "items_new": 0,
+   "reported_cases_new": 0,
+   "reported_cases_updated": 0,
+   "eu_lost_items_new": 0
+  },
   {
    "finished_at": "2026-12-22T06:35:00+01:00",
    "started_at": "2026-12-22T05:55:00+01:00",
@@ -6696,29 +6712,13 @@
    "reported_cases_new": 2,
    "reported_cases_updated": 1,
    "eu_lost_items_new": 0
-  },
-  {
-   "finished_at": "2026-11-19T12:10:00+01:00",
-   "started_at": "2026-11-19T11:00:00+01:00",
-   "items_new": 0,
-   "reported_cases_new": 1,
-   "reported_cases_updated": 2,
-   "eu_lost_items_new": 0
-  },
-  {
-   "finished_at": "2026-11-19T06:40:00+01:00",
-   "started_at": "2026-11-19T06:00:00+01:00",
-   "items_new": 0,
-   "reported_cases_new": 1,
-   "reported_cases_updated": 0,
-   "eu_lost_items_new": 0
   }
  ],
  "run_summary": {
-  "run_id": "2026-12-22T05:03:08+00:00",
-  "new": 0,
+  "run_id": "2026-12-22T16:01:48+00:00",
+  "new": 1,
   "modified": 1,
-  "confirmed_only": 1,
+  "confirmed_only": 0,
   "touched": 2,
   "pending_review": 4,
   "by_section": {
@@ -6728,35 +6728,20 @@
     "confirmed_only": 0
    },
    "reported_cases": {
-    "new": 0,
+    "new": 1,
     "modified": 1,
-    "confirmed_only": 1
+    "confirmed_only": 0
    }
   },
-  "new_ids": [],
-  "modified_ids": [
-   "r:reported-rogan-szankcio-levetel-kulugy-2026-12"
+  "new_ids": [
+   "r:reported-operahaz-patriota-nagygyules-berlet-2026-12"
   ],
-  "confirmed_ids": [
-   "r:reported-mkif-autopalya-koncesszio-2026-09"
-  ]
+  "modified_ids": [
+   "r:reported-szerencsejatek-zrt-orban-csalad-2026-12"
+  ],
+  "confirmed_ids": []
  },
  "run_summary_history": [
-  {
-   "run_id": "2026-11-03T11:01:51+00:00",
-   "by_section": {
-    "items": {
-     "new": 0,
-     "modified": 0,
-     "confirmed_only": 0
-    },
-    "reported_cases": {
-     "new": 0,
-     "modified": 1,
-     "confirmed_only": 0
-    }
-   }
-  },
   {
    "run_id": "2026-11-03T15:59:07+00:00",
    "by_section": {
@@ -8239,6 +8224,21 @@
      "new": 0,
      "modified": 1,
      "confirmed_only": 1
+    }
+   }
+  },
+  {
+   "run_id": "2026-12-22T16:01:48+00:00",
+   "by_section": {
+    "items": {
+     "new": 0,
+     "modified": 0,
+     "confirmed_only": 0
+    },
+    "reported_cases": {
+     "new": 1,
+     "modified": 1,
+     "confirmed_only": 0
     }
    }
   }
