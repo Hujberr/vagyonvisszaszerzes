@@ -1,6 +1,6 @@
 {
  "schema_version": 1,
- "generated_at": "2026-12-24T10:59:54+00:00",
+ "generated_at": "2026-12-24T16:00:08+00:00",
  "summary": {
   "megtakaritas_verified_huf": 2996290700000,
   "visszaszerzes_verified_huf": 1676639300000,
@@ -5954,12 +5954,11 @@
  },
  "last_run": {
   "errors": [
-   "Egy HVG 2026-12-22-i cikk (\"A rituálék menthetik meg a karácsonyt\") szerint Magyar Péter miniszterelnök parlamenti felszólalásában összehasonlításként említette, hogy Tuzson Bence korábbi igazságügyi miniszter tavalyi karácsonyi rendezvénye állítólag 89 millió forintba került a minisztériumnak; ez egy politikai összehasonlítás/említés, nem önálló feljelentés vagy hatósági vizsgálat, és a pontos összeg sem minisztériumi, sem hatósági forrásból nem megerősíthető ebben a futásban — ezért nem került be sem az items, sem a reported_cases kollekcióba; egy következő futásban érdemes figyelni, nem lesz-e belőle formális feljelentés vagy ÁSZ-vizsgálat.",
-   "Az RRF-kifizetés (9,08 Mrd EUR, eu-forras-megallapodas-2026-05) és a hozzá kapcsolódó, egy feltétel részleges teljesítése miatt visszatartott kb. 0,92 Mrd EUR-os különbség már az előző (2026-12-23 délutáni) futásban rögzítésre került; ebben a futásban nem történt ezzel kapcsolatban új fejlemény.",
-   "2026-12-24 munkaszüneti nap (karácsony előtti nap): új KSH/MNB havi/negyedéves gyorstájékoztató nem jelent meg, az MNB hivatalos EUR/HUF és USD/HUF árfolyama is a 2026-12-23-i állapotot mutatja változatlanul — ezért ebben a futásban nem készült új macro_snapshots dokumentum, a legutóbbi (2026-12-24T05-55) marad érvényben."
+   "2026-12-24 Szenteste (munkaszüneti nap): új KSH/MNB/ÁKK makrogazdasági publikáció nem jelent meg, a legutóbbi (2026-12-24T05-55) macro_snapshots dokumentum marad érvényben, új pillanatkép ebben a futásban nem készült.",
+   "A mai napon ez már a HARMADIK futás (előzmények: 2026-12-24 05:55 és 2026-12-24 11:55), mindkettő szintén nem talált új tételt; ez a mintázat a karácsonyi ünnepi napnak és a sajtó alacsony aktivitásának tulajdonítható. Minden 10-12 tematikus keresési irányt (megtakarítás, visszaszerzés, EU-forrás, elveszett uniós forrás, feljelentés, túlárazás stb.) lefedtünk, érdemi új találat nem került elő."
   ],
   "eu_lost_items_new": 0,
-  "finished_at": "2026-12-24T12:00:00+01:00",
+  "finished_at": "2026-12-24T16:40:00+01:00",
   "items_duplicate": 0,
   "items_found_total": 0,
   "items_needs_review": 0,
@@ -5967,12 +5966,11 @@
   "reported_cases_new": 0,
   "reported_cases_updated": 0,
   "sources_checked": [
-   "kormany.hu/atlathato/feljelentes (hivatalos, WebFetch-csel ellenőrizve: 93 ügy, 4081 Mrd Ft, 36 vizsgálat, 74,0 Mrd Ft visszafizetve/megtakarítva — változatlan a 2026-12-22-i állapothoz és az előző (06:35-ös) futáshoz képest)",
-   "mnvvh.hu/hirek (ellenőrizve, legfrissebb tétel 2026-12-12, csak már ismert Seszták/Tállai/Matolcsy/BV-ügyi tételek, új önálló ügy nincs)",
-   "ugyeszseg.hu/category/hirek/kozponti-nyomozo-fougyeszseg (ellenőrizve, legfrissebb tétel 2026-12-18, külföldi állampolgár repülőtéri vesztegetési ügye, nem magyar közpénzügyi vonatkozású)",
+   "kormany.hu/atlathato/feljelentes (hivatalos, WebFetch-csel teljes táblázattal ellenőrizve: 93 ügy, 4081 Mrd Ft, 36 vizsgálat, 74,0 Mrd Ft visszafizetve/megtakarítva — minden egyes sor egyenként összevetve az adattárral, eltérés nem található, változatlan a 2026-12-24 11:55-ös futáshoz képest)",
+   "mnvvh.hu/hirek (legfrissebb tétel 2026-12-12, csak már ismert Seszták/Tállai/Stofa ügyek, új önálló ügy nincs)",
+   "ugyeszseg.hu/category/hirek/kozponti-nyomozo-fougyeszseg (legfrissebb tétel 2026-12-18, külföldi állampolgár repülőtéri vesztegetési ügye, nem magyar közpénzügyi vonatkozású)",
    "k-monitor.hu (WebSearch, nincs új, még nem rögzített találat)",
-   "hirkereso.hu (WebFetch, áttekintve; egy bizonytalan/nem megerősíthető tétel — l. errors)",
-   "mnb.hu/arfolyamok (EUR/HUF 366,98, 2026-12-23-i állapot, változatlan az előző macro_snapshothoz képest)",
+   "hirkereso.hu",
    "444.hu",
    "telex.hu",
    "hvg.hu",
@@ -5984,12 +5982,30 @@
    "penzcentrum.hu",
    "privatbankar.hu",
    "vg.hu",
-   "adozona.hu"
+   "adozona.hu",
+   "24.hu",
+   "168.hu",
+   "atlatszo.hu",
+   "es.hu",
+   "forbes.hu",
+   "g7.hu",
+   "magyarhirlap.hu",
+   "mandiner.hu",
+   "mfor.hu",
+   "nepszava.hu"
   ],
-  "started_at": "2026-12-24T11:55:00+01:00",
-  "id": "2026-12-24T11-55"
+  "started_at": "2026-12-24T15:55:00+01:00",
+  "id": "2026-12-24T15-55"
  },
  "run_history": [
+  {
+   "finished_at": "2026-12-24T16:40:00+01:00",
+   "started_at": "2026-12-24T15:55:00+01:00",
+   "items_new": 0,
+   "reported_cases_new": 0,
+   "reported_cases_updated": 0,
+   "eu_lost_items_new": 0
+  },
   {
    "finished_at": "2026-12-24T12:00:00+01:00",
    "started_at": "2026-12-24T11:55:00+01:00",
@@ -6781,18 +6797,10 @@
    "reported_cases_new": 0,
    "reported_cases_updated": 2,
    "eu_lost_items_new": 0
-  },
-  {
-   "finished_at": "2026-11-21T12:25:00+01:00",
-   "started_at": "2026-11-21T11:56:00+01:00",
-   "items_new": 0,
-   "reported_cases_new": 1,
-   "reported_cases_updated": 0,
-   "eu_lost_items_new": 0
   }
  ],
  "run_summary": {
-  "run_id": "2026-12-24T10:59:54+00:00",
+  "run_id": "2026-12-24T16:00:08+00:00",
   "new": 0,
   "modified": 0,
   "confirmed_only": 0,
@@ -6815,21 +6823,6 @@
   "confirmed_ids": []
  },
  "run_summary_history": [
-  {
-   "run_id": "2026-11-04T16:07:11+00:00",
-   "by_section": {
-    "items": {
-     "new": 0,
-     "modified": 0,
-     "confirmed_only": 0
-    },
-    "reported_cases": {
-     "new": 1,
-     "modified": 0,
-     "confirmed_only": 0
-    }
-   }
-  },
   {
    "run_id": "2026-11-05T05:22:07+00:00",
    "by_section": {
@@ -8302,6 +8295,21 @@
   },
   {
    "run_id": "2026-12-24T10:59:54+00:00",
+   "by_section": {
+    "items": {
+     "new": 0,
+     "modified": 0,
+     "confirmed_only": 0
+    },
+    "reported_cases": {
+     "new": 0,
+     "modified": 0,
+     "confirmed_only": 0
+    }
+   }
+  },
+  {
+   "run_id": "2026-12-24T16:00:08+00:00",
    "by_section": {
     "items": {
      "new": 0,
