@@ -1,6 +1,6 @@
 {
  "schema_version": 1,
- "generated_at": "2026-12-25T11:03:01+00:00",
+ "generated_at": "2026-12-25T16:00:57+00:00",
  "summary": {
   "megtakaritas_verified_huf": 2996290700000,
   "visszaszerzes_verified_huf": 1677694300000,
@@ -5778,7 +5778,7 @@
    "url": "https://magyarnemzet.hu/gazdasag/2026/09/allamadossag-novekedes"
   },
   "allamadossag_huf": 65716000000000,
-  "collected_at": "2026-12-25T04:55:00+01:00",
+  "collected_at": "2026-12-25T15:55:00+01:00",
   "elozo": {
    "allamadossag": {
     "period": null,
@@ -5887,8 +5887,8 @@
     "key": "eur_huf",
     "label_en": "Official EUR/HUF rate (MNB)",
     "label_hu": "Euró hivatalos árfolyama (MNB)",
-    "note_en": "The official MNB USD rate on the same day was 343.45 HUF.",
-    "note_hu": "A dollár (USD) hivatalos MNB-árfolyama ugyanekkor 343,45 Ft.",
+    "note_en": "No new MNB rate published during the Christmas holiday as of this run.",
+    "note_hu": "Karácsonyi munkaszüneti napok miatt e futás idején (dec. 25.) nem jelent meg újabb MNB-árfolyam; a dollár (USD) hivatalos MNB-árfolyama ugyanekkor 343,45 Ft.",
     "period": "2026-12-23",
     "prev_period": "2026-12-22",
     "prev_value": 365.55,
@@ -6002,48 +6002,67 @@
    "publish_date": "2026-09-22",
    "url": "https://www.portfolio.hu/gazdasag/20260922/itt-az-mnb-uj-elorejelzese-hiaba-a-nemzetkozi-kockazatok-mersekelt-marad-az-idei-inflacio-864484"
   },
-  "id": "2026-12-25T04-55"
+  "id": "2026-12-25T15-55"
  },
  "last_run": {
-  "started_at": "2026-12-25T11:55:00+01:00",
-  "finished_at": "2026-12-25T13:10:00+01:00",
-  "items_found_total": 0,
-  "items_new": 0,
+  "errors": [
+   "K-Monitor site:k-monitor.hu kereses nem adott tartalmat erre a futasra (a kereso nem indexeli kozvetlenul a domaint ebben az ablakban)",
+   "A kormany.hu/atlathato/feljelentes oldal 2026-12-22 ota nem valtozott (93 ugy, 4081 Mrd Ft) - ebben a 12 oras futasi ablakban nem volt uj hivatalos adat"
+  ],
+  "eu_lost_items_new": 0,
+  "finished_at": "2026-12-25T17:10:00+01:00",
   "items_duplicate": 0,
+  "items_found_total": 0,
   "items_needs_review": 0,
+  "items_new": 0,
+  "note": "Masodik napi futas (az elozo futas ugyanezen a napon 2026-12-25T04:55-kor zajlott le, kb. 11 oraval korabban). A 3 napos figyelesi ablakban (dec. 22-25, karacsonyi unnepnapok) tobb mint 10 tematikus kereses tortent (megtakaritas, visszaszerzes, EU-forras, elveszett unios forras, feljelentes/nyomozas, pazarlas/tularazas), de erdemi, meg nem rogzitett uj tetelt egyik kategoriaban sem talaltunk. Az osszes ellenorzott, relevansnak tuno friss hir (pl. BM feljelentes a titkosszolgalatoknal dec. 23, Stofa Gyorgy moszkvai elozetes letartoztatasa es fellebbezese dec. 15/19, Operahaz-berbeadas feljelentes dec. 22) mar szerepelt a legutobbi (04:55-os) futas altal rogzitett adatokban. Egy kritikus/leleplezo cikk (Telex/HVG/444, 2026-12-23: Igazsagugyi Miniszterium 2025-os, 89 millio Ft-os karacsonyi bulija es a Tuzson Bence-fele ugyvedi irodanak adott megbizasok) azonositva, de mivel nincs hozza kapcsolodo feljelentes/vizsgalat, a felhasznaloi szuresi szabaly szerint nem kerult fel sem az items, sem a reported_cases kollekcioba. Csak egy uj macro_snapshot keszult (az elozo futaséval azonos ertekekkel, mert a karacsonyi munkaszuneti napok miatt sem a KSH, sem az MNB, sem a Penzugyminiszterium nem publikalt uj adatot).",
   "reported_cases_new": 0,
   "reported_cases_updated": 0,
-  "eu_lost_items_new": 0,
   "sources_checked": [
    "kormany.hu/atlathato/feljelentes",
    "mnvvh.hu/hirek",
-   "ugyeszseg.hu",
-   "k-monitor.hu",
+   "ugyeszseg.hu (Kozponti Nyomozo Fougyeszseg)",
    "hirkereso.hu",
+   "K-Monitor (WebSearch)",
+   "24.hu",
    "444.hu",
-   "telex.hu",
-   "hvg.hu",
-   "index.hu",
-   "economx.hu",
-   "portfolio.hu",
-   "origo.hu",
-   "infostart.hu",
-   "penzcentrum.hu",
-   "privatbankar.hu",
-   "vg.hu",
-   "adozona.hu",
-   "mfor.hu",
-   "kontroll.hu",
-   "klubradio.hu"
+   "168.hu",
+   "Atlatszo",
+   "Direkt36",
+   "Economx",
+   "G7",
+   "HVG",
+   "Index",
+   "Infostart",
+   "Magyar Hirlap",
+   "Magyar Nemzet",
+   "Mandiner",
+   "Mfor",
+   "MTI",
+   "Nepszava",
+   "Origo",
+   "Penzcentrum",
+   "Portfolio",
+   "Privatbankar",
+   "Telex",
+   "Vilaggazdasag",
+   "Daily News Hungary",
+   "OCCRP",
+   "Euronews",
+   "Euobserver"
   ],
-  "errors": [
-   "Masodik futas ma; nem talaltunk erdemi uj tetelt.",
-   "Tiborcz Peter NAV-Microsoft, IM karacsonyi parti, Havasi Bertalan ugyek megvizsgalva, nem feleltek meg a felveteli kuszobnek.",
-   "Nincs uj macro_snapshot, a 04:55-os futas adatai ervenyesek."
-  ],
-  "id": "2026-12-25T11-55"
+  "started_at": "2026-12-25T15:55:00+01:00",
+  "id": "2026-12-25T15-55"
  },
  "run_history": [
+  {
+   "finished_at": "2026-12-25T17:10:00+01:00",
+   "started_at": "2026-12-25T15:55:00+01:00",
+   "items_new": 0,
+   "reported_cases_new": 0,
+   "reported_cases_updated": 0,
+   "eu_lost_items_new": 0
+  },
   {
    "finished_at": "2026-12-25T13:10:00+01:00",
    "started_at": "2026-12-25T11:55:00+01:00",
@@ -6835,18 +6854,10 @@
    "reported_cases_new": 0,
    "reported_cases_updated": 0,
    "eu_lost_items_new": 0
-  },
-  {
-   "finished_at": "2026-11-22T14:10:00+01:00",
-   "started_at": "2026-11-22T13:30:00+01:00",
-   "items_new": 0,
-   "reported_cases_new": 0,
-   "reported_cases_updated": 2,
-   "eu_lost_items_new": 0
   }
  ],
  "run_summary": {
-  "run_id": "2026-12-25T11:03:01+00:00",
+  "run_id": "2026-12-25T16:00:57+00:00",
   "new": 0,
   "modified": 0,
   "confirmed_only": 0,
@@ -6869,21 +6880,6 @@
   "confirmed_ids": []
  },
  "run_summary_history": [
-  {
-   "run_id": "2026-11-05T16:28:50+00:00",
-   "by_section": {
-    "items": {
-     "new": 0,
-     "modified": 0,
-     "confirmed_only": 36
-    },
-    "reported_cases": {
-     "new": 0,
-     "modified": 1,
-     "confirmed_only": 58
-    }
-   }
-  },
   {
    "run_id": "2026-11-06T05:37:58+00:00",
    "by_section": {
@@ -8356,6 +8352,21 @@
   },
   {
    "run_id": "2026-12-25T11:03:01+00:00",
+   "by_section": {
+    "items": {
+     "new": 0,
+     "modified": 0,
+     "confirmed_only": 0
+    },
+    "reported_cases": {
+     "new": 0,
+     "modified": 0,
+     "confirmed_only": 0
+    }
+   }
+  },
+  {
+   "run_id": "2026-12-25T16:00:57+00:00",
    "by_section": {
     "items": {
      "new": 0,
