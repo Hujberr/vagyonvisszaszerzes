@@ -1,13 +1,13 @@
 {
  "schema_version": 1,
- "generated_at": "2026-12-24T16:00:08+00:00",
+ "generated_at": "2026-12-25T05:03:23+00:00",
  "summary": {
   "megtakaritas_verified_huf": 2996290700000,
-  "visszaszerzes_verified_huf": 1676639300000,
+  "visszaszerzes_verified_huf": 1677694300000,
   "eu_forras_verified_huf": 8253210000000,
   "eu_forras_lost_huf": 730000000000,
   "items_count": 47,
-  "reported_cases_count": 120
+  "reported_cases_count": 122
  },
  "items": [
   {
@@ -1651,15 +1651,20 @@
      "name": "Contextus.hu",
      "published_date": "2026-08-19",
      "url": "https://contextus.hu/nka-tamogatasok-visszafizetes-kis-grofo-varosliget/"
+    },
+    {
+     "name": "mfor.hu (a Társadalmi Kapcsolatokért és Kultúráért Felelős Minisztérium közlése alapján)",
+     "published_date": "2026-12-23",
+     "url": "https://mfor.hu/cikkek/kozelet/maris-visszakapott-51-milliardot-hanko-balazsek-penzebol-a-tisza-kormany.html"
     }
    ],
-   "amount_huf": 4045000000,
-   "amount_text": "4,045 milliárd forint (136 tétel, hivatalos kormany.hu szerint, 2026-10-14-i állapot)",
+   "amount_huf": 5100000000,
+   "amount_text": "több mint 5,1 milliárd forint (2026.12.17-i állapot, minisztériumi közlés szerint)",
    "category": "visszaszerzes",
    "collected_at": "2026-10-05T06:00:00+02:00",
    "currency_note": null,
    "dedup_key": "visszaszerzes|nka ideiglenes kollegium onkentes visszafizetes|4000000000",
-   "description": "A kulturális tárca felhívására, miután megkérdőjeleződött egyes NKA-támogatások jogszerűsége, a kedvezményezettek 2026 augusztus közepéig önkéntesen összesen legalább 4 milliárd forintot fizettek vissza az államnak, 170 egyedi tranzakcióban.",
+   "description": "A kulturális tárca felhívására, miután megkérdőjeleződött egyes NKA-támogatások jogszerűsége, a kedvezményezettek önkéntesen fizettek vissza támogatásokat az államnak a Kiemelt Kulturális Programok Ideiglenes Kollégiumához kapcsolódóan. A Társadalmi Kapcsolatokért és Kultúráért Felelős Minisztérium 2026. december 23-i közlése szerint 2026. december 17-ig összesen több mint 5,1 milliárd forint érkezett vissza a tőke és a kamatok együtteseként.",
    "duplicate_of": null,
    "event_date": "2026-08-19",
    "from_whom": "A Nemzeti Kulturális Alap (NKA) ideiglenes kollégiumától a 2026-os választások előtt kulturális célra támogatást kapott szervezetek és magánszemélyek",
@@ -1668,10 +1673,10 @@
    "source_url": "https://telex.hu/belfold/2026/07/31/tarr-zoltan-nemzeti-kulturalis-alap-tamogatas-visszafizetes-3-3-milliard-forint",
    "status": "verified",
    "subject": "Nemzeti Kulturális Alap ideiglenes kollégiumának támogatásai — önkéntes visszafizetések",
-   "verification_notes": "FRISSÍTVE 2026-10-15 05:59-es futás: a kormany.hu hivatalos 'Visszafizetve' listája 'NKA-visszautalások' néven 136 tételben összesen 4,045 milliárd forintot közöl (korábban a Contextus.hu 170 tranzakcióban 4 milliárd forintot írt) — a forrás-hitelességi szabály szerint a hivatalos összeg az irányadó; a tranzakciószám-eltérés (136 vs 170) oka nem ismert, esetleg eltérő elszámolási időpont vagy módszertan. A kapcsolódó reported_cases/reported-hanko-balazs-nka-sikkasztas-2026-09 tétel confirmed_recovered_huf mezője ugyanerre az összegre frissítve. (Korábbi megjegyzések megőrizve, l. előző verzió.)",
+   "verification_notes": "FRISSÍTVE 2026-12-25 04:55-ös futás: a Társadalmi Kapcsolatokért és Kultúráért Felelős Minisztérium 2026-12-23-i Facebook-közlése (mfor.hu közvetítésével) szerint 2026.12.17-ig több mint 5,1 milliárd forint érkezett vissza az NKA-hoz (tőke+kamat) — ez hivatalos (minisztériumi) forrásból származó, a korábban rögzített 4,045 Mrd Ft-nál (kormany.hu 'Visszafizetve' lista, 2026-10-14-i állapot) frissebb adat. A kormany.hu/atlathato/feljelentes oldalt ebben a futásban is ellenőriztük (2026-12-22-i állapot): az NKA-tételre nem közölt ennél frissebb összeget, ezért a minisztériumi közlés az irányadó. A kapcsolódó reported_cases/reported-hanko-balazs-nka-sikkasztas-2026-09 tétel confirmed_recovered_huf mezője ugyanerre az összegre frissítve. (Korábbi megjegyzések megőrizve, l. előző verzió.)",
    "id": "visszaszerzes-nka-hanko-onkentes-visszafizetes-2026-07",
    "first_seen_at": "2026-09-28T15:02:40+00:00",
-   "updated_at": "2026-11-05T16:28:50+00:00"
+   "updated_at": "2026-12-25T05:03:23+00:00"
   },
   {
    "additional_sources": [
@@ -3020,7 +3025,7 @@
    ],
    "alleged_amount_huf": 17300000000,
    "alleged_amount_text": "17,3 milliárd forint (1079 pályázat/támogatás keretében)",
-   "confirmed_recovered_huf": 4045000000,
+   "confirmed_recovered_huf": 5100000000,
    "description": "A Legfőbb Ügyészség 2026.09.22-én indítványozta Hankó Balázs korábbi kulturális és innovációs miniszter mentelmi jogának felfüggesztését, különösen jelentős vagyoni hátrányt okozó hűtlen kezelés gyanúja miatt. A gyanú szerint a Nemzeti Kulturális Alap (NKA) forrásait — 1079 pályázat/támogatás keretében, összesen 17,3 milliárd forint értékben — a törvényes kulturális célok helyett a 2026-os választási kampány finanszírozására fordította, megkerülve a rendes döntéshozatali eljárásokat. Az Országgyűlés 2026. szeptember 28-án 139 igen szavazattal, ellenszavazat és tartózkodás nélkül felfüggesztette mentelmi jogát.",
    "ministry": "Legfőbb Ügyészség (büntetőeljárás) — érintett korábbi tárca: Kulturális és Innovációs Minisztérium / Nemzeti Kulturális Alap",
    "recovered_item_id": "visszaszerzes-nka-hanko-onkentes-visszafizetes-2026-07",
@@ -3032,10 +3037,10 @@
    },
    "status": "partially_recovered",
    "subject": "Hankó Balázs korábbi kulturális miniszter — Nemzeti Kulturális Alap (NKA) forrásainak választási kampányra fordítása",
-   "verification_notes": "FRISSÍTVE 2026-11-22-es futás: a Kecskeméti Járásbíróság 2026. november 21-én (szombaton) megszüntette Bús Balázs (az NKA-ügy és az óbudai korrupciós ügy gyanúsítottja) letartóztatását, és négy hónapra bűnügyi felügyelet alá helyezte (nem hagyhatja el Komárom-Esztergom vármegyét, hetente kétszer rendőrségen kell jelentkeznie); az ügyészség maga támogatta a védelem indítványát, ezért a bíróságnak nem volt mérlegelési lehetősége. Legalább hat független sajtóforrás (Telex, Index, Origo, 444.hu, Economx, Kemma/Bama/Feol) egyezően számol be 2026-11-21/22-i dátummal. Ez eljárási fejlemény (öt hónap előzetes letartóztatás után), nem érinti az alleged_amount_huf (17,3 Mrd Ft) vagy a confirmed_recovered_huf (4,045 Mrd Ft) mezőket, a status (partially_recovered) nem változik. (Korábbi megjegyzések megőrizve, l. előző verzió.)\n\nFRISSÍTVE 2026-10-31 16:56-os futás: a Kecskeméti Járásbíróság nyomozási bírája 2026. október 28-án további három hónappal, 2027. február 1-jéig meghosszabbította Hankó Balázs ÉS Varga-Bajusz Veronika előzetes letartóztatását is, a bizonyítékok befolyásolásának és a jelenlét biztosításának szükségességére hivatkozva (eduline.hu, 2026-10-28). A döntés egyikük esetében sem jogerős. Ez eljárási fejlemény, az alleged_amount_huf (17,3 Mrd Ft) és a confirmed_recovered_huf (4,045 Mrd Ft) nem változott. (Korábbi megjegyzések megőrizve, l. előző verzió.)",
+   "verification_notes": "FRISSÍTVE 2026-12-25 04:55-ös futás: a kulturális tárca 2026-12-23-i közlése szerint 2026.12.17-ig több mint 5,1 milliárd forint érkezett vissza az NKA-hoz (l. items/visszaszerzes-nka-hanko-onkentes-visszafizetes-2026-07) — a confirmed_recovered_huf ennek megfelelően 4,045 Mrd Ft-ról 5,1 Mrd Ft-ra frissítve. Az alleged_amount_huf (17,3 Mrd Ft) és a status (partially_recovered) nem változott. (Korábbi megjegyzések megőrizve, l. előző verzió.)\n\nFRISSÍTVE 2026-11-22-es futás: a Kecskeméti Járásbíróság 2026. november 21-én (szombaton) megszüntette Bús Balázs (az NKA-ügy és az óbudai korrupciós ügy gyanúsítottja) letartóztatását, és négy hónapra bűnügyi felügyelet alá helyezte (nem hagyhatja el Komárom-Esztergom vármegyét, hetente kétszer rendőrségen kell jelentkeznie); az ügyészség maga támogatta a védelem indítványát, ezért a bíróságnak nem volt mérlegelési lehetősége. Legalább hat független sajtóforrás (Telex, Index, Origo, 444.hu, Economx, Kemma/Bama/Feol) egyezően számol be 2026-11-21/22-i dátummal. (Korábbi megjegyzések megőrizve, l. előző verzió.)",
    "id": "reported-hanko-balazs-nka-sikkasztas-2026-09",
    "first_seen_at": "2026-09-28T15:02:40+00:00",
-   "updated_at": "2026-11-22T11:00:46+00:00"
+   "updated_at": "2026-12-25T05:03:23+00:00"
   },
   {
    "alleged_amount_huf": 550000000,
@@ -4182,6 +4187,33 @@
    "id": "reported-naklap-tobbletterjesztes-2026-12",
    "first_seen_at": "2026-12-19T11:05:30+00:00",
    "updated_at": "2026-12-19T11:05:30+00:00"
+  },
+  {
+   "additional_sources": [
+    {
+     "name": "Médiapiac.com",
+     "published_date": "2026-12-24",
+     "url": "https://mediapiac.com/2026/12/24/figyelhetett-titkosszolgalat-media"
+    }
+   ],
+   "alleged_amount_huf": null,
+   "alleged_amount_text": "A Nemzetbiztonsági Szakszolgálatnál a tárca szerint több milliárd forintos vagyoni hátrány keletkezett, pontos összeg nincs közölve; az Alkotmányvédelmi Hivatalnál konkrét összeg nincs megjelölve.",
+   "confirmed_recovered_huf": 0,
+   "description": "A Belügyminisztérium Nemzetbiztonsági Helyettes Államtitkársága 2026. december 23-án a Központi Nyomozó Főügyészségen feljelentést tett két nemzetbiztonsági szolgálat működése ügyében. A Nemzetbiztonsági Szakszolgálatnál (2023–2026 közötti időszak) a gyanú szerint az operatív technikai képességfejlesztésre és a szolgáltatás-hatékonyság javítására szánt közpénzt szabálytalanul használták fel, több milliárd forintos vagyoni hátrányt okozva. Az Alkotmányvédelmi Hivatalnál (2022–2026 közötti működés) ismeretlen tettes ellen jogosulatlan titkos információgyűjtés, minősített adattal visszaélés és hivatali visszaélés gyanújával tettek feljelentést.",
+   "ministry": "Belügyminisztérium (Nemzetbiztonsági Helyettes Államtitkárság)",
+   "recovered_item_id": null,
+   "report_date": "2026-12-23",
+   "report_source": {
+    "name": "Portfolio.hu (Telex nyomán)",
+    "published_date": "2026-12-23",
+    "url": "https://www.portfolio.hu/gazdasag/20261223/sulyos-gyanu-a-magyar-titkosszolgalatoknal-az-ugyeszseghez-fordult-a-belugyminiszterium-885425"
+   },
+   "status": "reported",
+   "subject": "Nemzetbiztonsági Szakszolgálat és Alkotmányvédelmi Hivatal működése — a Belügyminisztérium feljelentése",
+   "verification_notes": "ÚJ TÉTEL (2026-12-25 04:55-ös futás, hirkereso.hu lapszemléjén keresztül azonosítva). Két független forrás (Portfolio.hu/Telex, Médiapiac.com — utóbbi a 2026-12-10-én nyilvánosságra hozott titkosszolgálati átvilágítási jelentés hátterét részletezi) egyezően számol be a 2026-12-23-i feljelentésről. Nem szerepel a kormany.hu/atlathato/feljelentes hivatalos listáján (2026-12-22-i ellenőrzés szerint, az oldal ekkor még nem tartalmazta, mivel a feljelentés később, december 23-án történt) — egy következő futásban ellenőrizendő, hogy felkerül-e a hivatalos listára. Rogán Antal korábbi miniszter nyilvánosan reagált, állítása szerint valaki félrevezette a szolgálatokat vagy a jelentés szerzőit.",
+   "id": "reported-nemzetbiztonsagi-szolgalatok-feljelentes-2026-12",
+   "updated_at": "2026-12-25T05:03:23+00:00",
+   "first_seen_at": "2026-12-25T05:03:23+00:00"
   },
   {
    "alleged_amount_huf": null,
@@ -5560,6 +5592,26 @@
    "updated_at": "2026-12-20T11:03:49+00:00"
   },
   {
+   "alleged_amount_huf": null,
+   "alleged_amount_text": "Pontos kárösszeg nincs közölve; a cikk 'jelentős vagyonvesztésről' ír a két ingatlan 2021 őszi értékesítése kapcsán.",
+   "confirmed_recovered_huf": 0,
+   "description": "A Magyar Bírósági Végrehajtói Kar 2021 őszén két budapesti ingatlanát adta el saját cégein keresztül; az egyiket a Rogán Antal akkori kabinetfőnöke, Nagy Ádám tulajdonában álló Nadan Property Kft. vásárolta meg. A rendőrség a nyomozást korábban kétszer is megszüntette. Fejes Péter legfőbb ügyész 2026 decemberében egy országgyűlési képviselő kérelmére jelezte, hogy az ügy folytatható; a tényleges folytatásról a rendőrség dönthet.",
+   "ministry": "Legfőbb Ügyészség / rendőrség — egy országgyűlési képviselő kérelmére; nem kormányzati/minisztériumi feljelentés",
+   "recovered_item_id": null,
+   "report_date": "2026-12-22",
+   "report_source": {
+    "name": "HVG",
+    "published_date": "2026-12-22",
+    "url": "https://hvg.hu/itthon/20261222_nagy-adam-rogan-antal-ingatlanvasarlas-nyomozas-fejes-peter-legfobb-ugyesz"
+   },
+   "status": "reported",
+   "subject": "Végrehajtói kar ingatlanértékesítései — Nagy Ádám (Rogán Antal volt kabinetfőnöke)",
+   "verification_notes": "ÚJ TÉTEL (2026-12-25 04:55-ös futás, hirkereso.hu lapszemléjén keresztül azonosítva). Egyetlen közvetlen forrásból (HVG, 2026-12-22) ismert eddig; az ügyet korábban (2023-ban és 2026 szeptemberében) a rendőrség már kétszer megszüntette, formális újraindítás e futás idején még nem történt meg — a legfőbb ügyész csak azt jelezte, hogy nincs akadálya a folytatásnak, a kérelmet a rendőrség illetékes szervéhez továbbította. Nagy Ádámot 2026.12.09-én az országgyűlési vizsgálóbizottság meghallgatta. Nem szerepel a kormany.hu/atlathato/feljelentes hivatalos listáján, mivel ez képviselői kezdeményezésre, ügyészségi/rendőrségi útra terelt ügy, nem kormányzati/minisztériumi feljelentés. Egyetlen forrás és a nyomozás bizonytalan státusza miatt a következő futásban ellenőrizendő/megerősítendő.",
+   "id": "reported-vegrehajtoi-kar-ingatlan-nagyadam-2026-12",
+   "updated_at": "2026-12-25T05:03:23+00:00",
+   "first_seen_at": "2026-12-25T05:03:23+00:00"
+  },
+  {
    "additional_sources": [
     {
      "name": "Piac és Profit",
@@ -5726,7 +5778,7 @@
    "url": "https://magyarnemzet.hu/gazdasag/2026/09/allamadossag-novekedes"
   },
   "allamadossag_huf": 65716000000000,
-  "collected_at": "2026-12-24T05:55:00+01:00",
+  "collected_at": "2026-12-25T04:55:00+01:00",
   "elozo": {
    "allamadossag": {
     "period": null,
@@ -5903,18 +5955,18 @@
     "key": "kozponti_alrendszer_hiany",
     "label_en": "Central government deficit (year to date)",
     "label_hu": "Központi alrendszer hiánya (év eleje óta)",
-    "note_en": null,
-    "note_hu": "A novemberi gyorsjelentés e futás idején sem jelent meg.",
-    "period": "2026 január–október",
-    "prev_period": "2026 január–szeptember",
-    "prev_value": 5261.9,
+    "note_en": "November's standalone deficit was HUF 672.9 billion, up HUF 270.1 billion year-on-year.",
+    "note_hu": "A novemberi hiány önmagában 672,9 Mrd Ft volt, 270,1 Mrd Ft-tal magasabb az egy évvel korábbinál.",
+    "period": "2026 január–november",
+    "prev_period": "2026 január–október",
+    "prev_value": 5462.5,
     "source": {
-     "name": "HVG (Pénzügyminisztérium gyorsjelentése)",
-     "publish_date": "2026-11-04",
-     "url": "https://hvg.hu/gazdasag/20261104_koltsegvetes-allamhaztartas-hiany-oktober"
+     "name": "Infostart.hu (Pénzügyminisztérium gyorsjelentése)",
+     "publish_date": "2026-12-22",
+     "url": "https://infostart.hu/belfold/2026/12/22/november-vegere-6135-milliard-forintra-nott-a-koltsegvetesi-hiany"
     },
     "unit": "Mrd Ft",
-    "value": 5462.5
+    "value": 6135.4
    },
    {
     "key": "allamadossag_gdp_arany",
@@ -5950,54 +6002,84 @@
    "publish_date": "2026-09-22",
    "url": "https://www.portfolio.hu/gazdasag/20260922/itt-az-mnb-uj-elorejelzese-hiaba-a-nemzetkozi-kockazatok-mersekelt-marad-az-idei-inflacio-864484"
   },
-  "id": "2026-12-24T05-55"
+  "id": "2026-12-25T04-55"
  },
  "last_run": {
   "errors": [
-   "2026-12-24 Szenteste (munkaszüneti nap): új KSH/MNB/ÁKK makrogazdasági publikáció nem jelent meg, a legutóbbi (2026-12-24T05-55) macro_snapshots dokumentum marad érvényben, új pillanatkép ebben a futásban nem készült.",
-   "A mai napon ez már a HARMADIK futás (előzmények: 2026-12-24 05:55 és 2026-12-24 11:55), mindkettő szintén nem talált új tételt; ez a mintázat a karácsonyi ünnepi napnak és a sajtó alacsony aktivitásának tulajdonítható. Minden 10-12 tematikus keresési irányt (megtakarítás, visszaszerzés, EU-forrás, elveszett uniós forrás, feljelentés, túlárazás stb.) lefedtünk, érdemi új találat nem került elő."
+   "Az ÁKK hivatalos statisztikai oldala (akk.hu) ebben a futásban sem volt közvetlenül lekérhető; az államadósság értéke változatlanul a 2026-07-31-i (Magyar Nemzet/ÁKK-adatra hivatkozó) állapotot tükrözi.",
+   "A KSH novemberi munkanélküliségi gyorstájékoztatója e futás idején még nem jelent meg; az októberi (4,4%) adat maradt érvényben.",
+   "A Magyar Péter által bejelentett, december 23-ra várt további 6,4 milliárd eurós uniós (2021–2027-es költségvetési) kifizetést ebben a futásban sem sikerült tényleges, megtartértént átutalásként megerősíteni (csak bejelentés szintjén ismert); az eu-forras-megallapodas-2026-05 tétel received_huf mezője ezen a címen nem változott.",
+   "A 'Több mint 5 milliárd forintnyi Hankó-kori kulturális támogatás már visszafizetve' (Forbes.hu, dec. 23) című hirkereso.hu-s találat eredeti Forbes-cikkét nem sikerült közvetlenül lekérni; helyette az mfor.hu azonos tartalmú, ugyanazon minisztériumi közlésre hivatkozó cikkét használtuk forrásként.",
+   "A 'Minisztériumi karácsonyi parti Balásy-céggel' (Forbes.hu, dec. 23) és az 'NVM-vezérigazgató menesztése luxusvacsora miatt' (PiacProfit, dec. 23) cikkek nem tartalmaznak konkrét állami kárösszeget vagy hatósági feljelentést, ezért nem kerültek be az adattárba.",
+   "A 230 milliárd forintos MFB tőkeemelés (24.hu, dec. 23) állami tőkejuttatás/kiadás, nem megtakarítás vagy visszaszerzés, ezért nem került be az items kollekcióba."
   ],
   "eu_lost_items_new": 0,
-  "finished_at": "2026-12-24T16:40:00+01:00",
+  "finished_at": "2026-12-25T06:40:00+01:00",
   "items_duplicate": 0,
-  "items_found_total": 0,
+  "items_found_total": 3,
   "items_needs_review": 0,
   "items_new": 0,
-  "reported_cases_new": 0,
-  "reported_cases_updated": 0,
+  "reported_cases_new": 2,
+  "reported_cases_updated": 1,
   "sources_checked": [
-   "kormany.hu/atlathato/feljelentes (hivatalos, WebFetch-csel teljes táblázattal ellenőrizve: 93 ügy, 4081 Mrd Ft, 36 vizsgálat, 74,0 Mrd Ft visszafizetve/megtakarítva — minden egyes sor egyenként összevetve az adattárral, eltérés nem található, változatlan a 2026-12-24 11:55-ös futáshoz képest)",
-   "mnvvh.hu/hirek (legfrissebb tétel 2026-12-12, csak már ismert Seszták/Tállai/Stofa ügyek, új önálló ügy nincs)",
-   "ugyeszseg.hu/category/hirek/kozponti-nyomozo-fougyeszseg (legfrissebb tétel 2026-12-18, külföldi állampolgár repülőtéri vesztegetési ügye, nem magyar közpénzügyi vonatkozású)",
-   "k-monitor.hu (WebSearch, nincs új, még nem rögzített találat)",
-   "hirkereso.hu",
-   "444.hu",
-   "telex.hu",
-   "hvg.hu",
-   "index.hu",
-   "economx.hu",
-   "portfolio.hu",
-   "origo.hu",
-   "infostart.hu",
-   "penzcentrum.hu",
-   "privatbankar.hu",
-   "vg.hu",
-   "adozona.hu",
+   "kormany.hu/atlathato/feljelentes (hivatalos, teljes összesítő ellenőrizve: 93 ügy, 4081 Mrd Ft, 74,0 Mrd Ft visszafizetve/megtakarítva, 36 nyomozás — 2026-12-22-i állapot, megegyezik a reported-osszesito-2026-09 tétellel, nem volt szükség frissítésre)",
+   "mnvvh.hu/hirek (legfrissebb érdemi tételek már korábbi futásokban rögzítve: Sesztak/Tallai/Stofa, NVVH-jogszabályi frissítés, BV-főtisztek közbeszerzése)",
+   "ugyeszseg.hu/category/hirek/kozponti-nyomozo-fougyeszseg (elérhető, legfrissebb közpénzügyi tétel 2026-12-18, már rögzítve)",
+   "k-monitor.hu (WebSearch, site: operátor nem adott közvetlen domain-találatot)",
+   "hirkereso.hu/gazdasag/friss (lapszemle, innen azonosítva a nemzetbiztonsági és a Rogán/Nagy Ádám-ügy)",
    "24.hu",
+   "444.hu",
    "168.hu",
-   "atlatszo.hu",
-   "es.hu",
-   "forbes.hu",
-   "g7.hu",
-   "magyarhirlap.hu",
-   "mandiner.hu",
-   "mfor.hu",
-   "nepszava.hu"
+   "Demokrata",
+   "Direkt36",
+   "Economx",
+   "Élet és Irodalom",
+   "Forbes Magyarország",
+   "G7",
+   "Hír TV Online",
+   "HVG",
+   "Index",
+   "InfoStart",
+   "Jelen",
+   "Klubrádió",
+   "Magyar Hang",
+   "Magyar Hírlap",
+   "Magyar Nemzet",
+   "Makronóm",
+   "Mandiner",
+   "Media1",
+   "Mfor",
+   "Mérce",
+   "MTI",
+   "Népszava",
+   "Origó",
+   "Pénzcentrum",
+   "Portfolio",
+   "Privátbankár",
+   "Szabad Európa",
+   "Telex",
+   "Trend FM",
+   "Új Egyenlőség",
+   "Válasz Online",
+   "Világgazdaság",
+   "Partizán",
+   "Okoshír",
+   "Szeretlek Magyarország",
+   "MNB (árfolyamok)",
+   "KSH/Pénzügyminisztérium (Infostart, novemberi hiányadat)"
   ],
-  "started_at": "2026-12-24T15:55:00+01:00",
-  "id": "2026-12-24T15-55"
+  "started_at": "2026-12-25T04:55:00+01:00",
+  "id": "2026-12-25T04-55"
  },
  "run_history": [
+  {
+   "finished_at": "2026-12-25T06:40:00+01:00",
+   "started_at": "2026-12-25T04:55:00+01:00",
+   "items_new": 0,
+   "reported_cases_new": 2,
+   "reported_cases_updated": 1,
+   "eu_lost_items_new": 0
+  },
   {
    "finished_at": "2026-12-24T16:40:00+01:00",
    "started_at": "2026-12-24T15:55:00+01:00",
@@ -6789,55 +6871,38 @@
    "reported_cases_new": 0,
    "reported_cases_updated": 0,
    "eu_lost_items_new": 0
-  },
-  {
-   "finished_at": "2026-11-21T17:40:00+01:00",
-   "started_at": "2026-11-21T16:55:00+01:00",
-   "items_new": 0,
-   "reported_cases_new": 0,
-   "reported_cases_updated": 2,
-   "eu_lost_items_new": 0
   }
  ],
  "run_summary": {
-  "run_id": "2026-12-24T16:00:08+00:00",
-  "new": 0,
-  "modified": 0,
+  "run_id": "2026-12-25T05:03:23+00:00",
+  "new": 2,
+  "modified": 2,
   "confirmed_only": 0,
-  "touched": 0,
+  "touched": 4,
   "pending_review": 4,
   "by_section": {
    "items": {
     "new": 0,
-    "modified": 0,
+    "modified": 1,
     "confirmed_only": 0
    },
    "reported_cases": {
-    "new": 0,
-    "modified": 0,
+    "new": 2,
+    "modified": 1,
     "confirmed_only": 0
    }
   },
-  "new_ids": [],
-  "modified_ids": [],
+  "new_ids": [
+   "r:reported-nemzetbiztonsagi-szolgalatok-feljelentes-2026-12",
+   "r:reported-vegrehajtoi-kar-ingatlan-nagyadam-2026-12"
+  ],
+  "modified_ids": [
+   "i:visszaszerzes-nka-hanko-onkentes-visszafizetes-2026-07",
+   "r:reported-hanko-balazs-nka-sikkasztas-2026-09"
+  ],
   "confirmed_ids": []
  },
  "run_summary_history": [
-  {
-   "run_id": "2026-11-05T05:22:07+00:00",
-   "by_section": {
-    "items": {
-     "new": 0,
-     "modified": 0,
-     "confirmed_only": 36
-    },
-    "reported_cases": {
-     "new": 0,
-     "modified": 1,
-     "confirmed_only": 58
-    }
-   }
-  },
   {
    "run_id": "2026-11-05T11:22:02+00:00",
    "by_section": {
@@ -8319,6 +8384,21 @@
     "reported_cases": {
      "new": 0,
      "modified": 0,
+     "confirmed_only": 0
+    }
+   }
+  },
+  {
+   "run_id": "2026-12-25T05:03:23+00:00",
+   "by_section": {
+    "items": {
+     "new": 0,
+     "modified": 1,
+     "confirmed_only": 0
+    },
+    "reported_cases": {
+     "new": 2,
+     "modified": 1,
      "confirmed_only": 0
     }
    }
