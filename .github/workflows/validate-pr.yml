@@ -1,0 +1,26 @@
+name: PR adat-ellenőrzés
+
+on:
+  pull_request:
+    branches: [main]
+
+permissions:
+  contents: read
+
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: data/dashboard.json érvényesség
+        run: |
+          python3 -c "
+          import json
+          d = json.load(open('data/dashboard.json'))
+          assert isinstance(d.get('items'), list) and d['items'], 'items üres vagy hiányzik'
+          assert isinstance(d.get('reported_cases'), list), 'reported_cases hiányzik'
+          print('OK: items =', len(d['items']), '· reported_cases =', len(d['reported_cases']))
+          "
