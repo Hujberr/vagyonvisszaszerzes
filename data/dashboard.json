@@ -1,6 +1,6 @@
 {
  "schema_version": 1,
- "generated_at": "2026-12-25T05:03:23+00:00",
+ "generated_at": "2026-12-25T11:03:01+00:00",
  "summary": {
   "megtakaritas_verified_huf": 2996290700000,
   "visszaszerzes_verified_huf": 1677694300000,
@@ -4212,8 +4212,8 @@
    "subject": "Nemzetbiztonsági Szakszolgálat és Alkotmányvédelmi Hivatal működése — a Belügyminisztérium feljelentése",
    "verification_notes": "ÚJ TÉTEL (2026-12-25 04:55-ös futás, hirkereso.hu lapszemléjén keresztül azonosítva). Két független forrás (Portfolio.hu/Telex, Médiapiac.com — utóbbi a 2026-12-10-én nyilvánosságra hozott titkosszolgálati átvilágítási jelentés hátterét részletezi) egyezően számol be a 2026-12-23-i feljelentésről. Nem szerepel a kormany.hu/atlathato/feljelentes hivatalos listáján (2026-12-22-i ellenőrzés szerint, az oldal ekkor még nem tartalmazta, mivel a feljelentés később, december 23-án történt) — egy következő futásban ellenőrizendő, hogy felkerül-e a hivatalos listára. Rogán Antal korábbi miniszter nyilvánosan reagált, állítása szerint valaki félrevezette a szolgálatokat vagy a jelentés szerzőit.",
    "id": "reported-nemzetbiztonsagi-szolgalatok-feljelentes-2026-12",
-   "updated_at": "2026-12-25T05:03:23+00:00",
-   "first_seen_at": "2026-12-25T05:03:23+00:00"
+   "first_seen_at": "2026-12-25T05:03:23+00:00",
+   "updated_at": "2026-12-25T05:03:23+00:00"
   },
   {
    "alleged_amount_huf": null,
@@ -5608,8 +5608,8 @@
    "subject": "Végrehajtói kar ingatlanértékesítései — Nagy Ádám (Rogán Antal volt kabinetfőnöke)",
    "verification_notes": "ÚJ TÉTEL (2026-12-25 04:55-ös futás, hirkereso.hu lapszemléjén keresztül azonosítva). Egyetlen közvetlen forrásból (HVG, 2026-12-22) ismert eddig; az ügyet korábban (2023-ban és 2026 szeptemberében) a rendőrség már kétszer megszüntette, formális újraindítás e futás idején még nem történt meg — a legfőbb ügyész csak azt jelezte, hogy nincs akadálya a folytatásnak, a kérelmet a rendőrség illetékes szervéhez továbbította. Nagy Ádámot 2026.12.09-én az országgyűlési vizsgálóbizottság meghallgatta. Nem szerepel a kormany.hu/atlathato/feljelentes hivatalos listáján, mivel ez képviselői kezdeményezésre, ügyészségi/rendőrségi útra terelt ügy, nem kormányzati/minisztériumi feljelentés. Egyetlen forrás és a nyomozás bizonytalan státusza miatt a következő futásban ellenőrizendő/megerősítendő.",
    "id": "reported-vegrehajtoi-kar-ingatlan-nagyadam-2026-12",
-   "updated_at": "2026-12-25T05:03:23+00:00",
-   "first_seen_at": "2026-12-25T05:03:23+00:00"
+   "first_seen_at": "2026-12-25T05:03:23+00:00",
+   "updated_at": "2026-12-25T05:03:23+00:00"
   },
   {
    "additional_sources": [
@@ -6005,73 +6005,53 @@
   "id": "2026-12-25T04-55"
  },
  "last_run": {
-  "errors": [
-   "Az ÁKK hivatalos statisztikai oldala (akk.hu) ebben a futásban sem volt közvetlenül lekérhető; az államadósság értéke változatlanul a 2026-07-31-i (Magyar Nemzet/ÁKK-adatra hivatkozó) állapotot tükrözi.",
-   "A KSH novemberi munkanélküliségi gyorstájékoztatója e futás idején még nem jelent meg; az októberi (4,4%) adat maradt érvényben.",
-   "A Magyar Péter által bejelentett, december 23-ra várt további 6,4 milliárd eurós uniós (2021–2027-es költségvetési) kifizetést ebben a futásban sem sikerült tényleges, megtartértént átutalásként megerősíteni (csak bejelentés szintjén ismert); az eu-forras-megallapodas-2026-05 tétel received_huf mezője ezen a címen nem változott.",
-   "A 'Több mint 5 milliárd forintnyi Hankó-kori kulturális támogatás már visszafizetve' (Forbes.hu, dec. 23) című hirkereso.hu-s találat eredeti Forbes-cikkét nem sikerült közvetlenül lekérni; helyette az mfor.hu azonos tartalmú, ugyanazon minisztériumi közlésre hivatkozó cikkét használtuk forrásként.",
-   "A 'Minisztériumi karácsonyi parti Balásy-céggel' (Forbes.hu, dec. 23) és az 'NVM-vezérigazgató menesztése luxusvacsora miatt' (PiacProfit, dec. 23) cikkek nem tartalmaznak konkrét állami kárösszeget vagy hatósági feljelentést, ezért nem kerültek be az adattárba.",
-   "A 230 milliárd forintos MFB tőkeemelés (24.hu, dec. 23) állami tőkejuttatás/kiadás, nem megtakarítás vagy visszaszerzés, ezért nem került be az items kollekcióba."
-  ],
-  "eu_lost_items_new": 0,
-  "finished_at": "2026-12-25T06:40:00+01:00",
-  "items_duplicate": 0,
-  "items_found_total": 3,
-  "items_needs_review": 0,
+  "started_at": "2026-12-25T11:55:00+01:00",
+  "finished_at": "2026-12-25T13:10:00+01:00",
+  "items_found_total": 0,
   "items_new": 0,
-  "reported_cases_new": 2,
-  "reported_cases_updated": 1,
+  "items_duplicate": 0,
+  "items_needs_review": 0,
+  "reported_cases_new": 0,
+  "reported_cases_updated": 0,
+  "eu_lost_items_new": 0,
   "sources_checked": [
-   "kormany.hu/atlathato/feljelentes (hivatalos, teljes összesítő ellenőrizve: 93 ügy, 4081 Mrd Ft, 74,0 Mrd Ft visszafizetve/megtakarítva, 36 nyomozás — 2026-12-22-i állapot, megegyezik a reported-osszesito-2026-09 tétellel, nem volt szükség frissítésre)",
-   "mnvvh.hu/hirek (legfrissebb érdemi tételek már korábbi futásokban rögzítve: Sesztak/Tallai/Stofa, NVVH-jogszabályi frissítés, BV-főtisztek közbeszerzése)",
-   "ugyeszseg.hu/category/hirek/kozponti-nyomozo-fougyeszseg (elérhető, legfrissebb közpénzügyi tétel 2026-12-18, már rögzítve)",
-   "k-monitor.hu (WebSearch, site: operátor nem adott közvetlen domain-találatot)",
-   "hirkereso.hu/gazdasag/friss (lapszemle, innen azonosítva a nemzetbiztonsági és a Rogán/Nagy Ádám-ügy)",
-   "24.hu",
+   "kormany.hu/atlathato/feljelentes",
+   "mnvvh.hu/hirek",
+   "ugyeszseg.hu",
+   "k-monitor.hu",
+   "hirkereso.hu",
    "444.hu",
-   "168.hu",
-   "Demokrata",
-   "Direkt36",
-   "Economx",
-   "Élet és Irodalom",
-   "Forbes Magyarország",
-   "G7",
-   "Hír TV Online",
-   "HVG",
-   "Index",
-   "InfoStart",
-   "Jelen",
-   "Klubrádió",
-   "Magyar Hang",
-   "Magyar Hírlap",
-   "Magyar Nemzet",
-   "Makronóm",
-   "Mandiner",
-   "Media1",
-   "Mfor",
-   "Mérce",
-   "MTI",
-   "Népszava",
-   "Origó",
-   "Pénzcentrum",
-   "Portfolio",
-   "Privátbankár",
-   "Szabad Európa",
-   "Telex",
-   "Trend FM",
-   "Új Egyenlőség",
-   "Válasz Online",
-   "Világgazdaság",
-   "Partizán",
-   "Okoshír",
-   "Szeretlek Magyarország",
-   "MNB (árfolyamok)",
-   "KSH/Pénzügyminisztérium (Infostart, novemberi hiányadat)"
+   "telex.hu",
+   "hvg.hu",
+   "index.hu",
+   "economx.hu",
+   "portfolio.hu",
+   "origo.hu",
+   "infostart.hu",
+   "penzcentrum.hu",
+   "privatbankar.hu",
+   "vg.hu",
+   "adozona.hu",
+   "mfor.hu",
+   "kontroll.hu",
+   "klubradio.hu"
   ],
-  "started_at": "2026-12-25T04:55:00+01:00",
-  "id": "2026-12-25T04-55"
+  "errors": [
+   "Masodik futas ma; nem talaltunk erdemi uj tetelt.",
+   "Tiborcz Peter NAV-Microsoft, IM karacsonyi parti, Havasi Bertalan ugyek megvizsgalva, nem feleltek meg a felveteli kuszobnek.",
+   "Nincs uj macro_snapshot, a 04:55-os futas adatai ervenyesek."
+  ],
+  "id": "2026-12-25T11-55"
  },
  "run_history": [
+  {
+   "finished_at": "2026-12-25T13:10:00+01:00",
+   "started_at": "2026-12-25T11:55:00+01:00",
+   "items_new": 0,
+   "reported_cases_new": 0,
+   "reported_cases_updated": 0,
+   "eu_lost_items_new": 0
+  },
   {
    "finished_at": "2026-12-25T06:40:00+01:00",
    "started_at": "2026-12-25T04:55:00+01:00",
@@ -6863,61 +6843,32 @@
    "reported_cases_new": 0,
    "reported_cases_updated": 2,
    "eu_lost_items_new": 0
-  },
-  {
-   "finished_at": "2026-11-22T06:45:00+01:00",
-   "started_at": "2026-11-22T06:00:00+01:00",
-   "items_new": 0,
-   "reported_cases_new": 0,
-   "reported_cases_updated": 0,
-   "eu_lost_items_new": 0
   }
  ],
  "run_summary": {
-  "run_id": "2026-12-25T05:03:23+00:00",
-  "new": 2,
-  "modified": 2,
+  "run_id": "2026-12-25T11:03:01+00:00",
+  "new": 0,
+  "modified": 0,
   "confirmed_only": 0,
-  "touched": 4,
+  "touched": 0,
   "pending_review": 4,
   "by_section": {
    "items": {
     "new": 0,
-    "modified": 1,
+    "modified": 0,
     "confirmed_only": 0
    },
    "reported_cases": {
-    "new": 2,
-    "modified": 1,
+    "new": 0,
+    "modified": 0,
     "confirmed_only": 0
    }
   },
-  "new_ids": [
-   "r:reported-nemzetbiztonsagi-szolgalatok-feljelentes-2026-12",
-   "r:reported-vegrehajtoi-kar-ingatlan-nagyadam-2026-12"
-  ],
-  "modified_ids": [
-   "i:visszaszerzes-nka-hanko-onkentes-visszafizetes-2026-07",
-   "r:reported-hanko-balazs-nka-sikkasztas-2026-09"
-  ],
+  "new_ids": [],
+  "modified_ids": [],
   "confirmed_ids": []
  },
  "run_summary_history": [
-  {
-   "run_id": "2026-11-05T11:22:02+00:00",
-   "by_section": {
-    "items": {
-     "new": 0,
-     "modified": 0,
-     "confirmed_only": 0
-    },
-    "reported_cases": {
-     "new": 0,
-     "modified": 0,
-     "confirmed_only": 1
-    }
-   }
-  },
   {
    "run_id": "2026-11-05T16:28:50+00:00",
    "by_section": {
@@ -8399,6 +8350,21 @@
     "reported_cases": {
      "new": 2,
      "modified": 1,
+     "confirmed_only": 0
+    }
+   }
+  },
+  {
+   "run_id": "2026-12-25T11:03:01+00:00",
+   "by_section": {
+    "items": {
+     "new": 0,
+     "modified": 0,
+     "confirmed_only": 0
+    },
+    "reported_cases": {
+     "new": 0,
+     "modified": 0,
      "confirmed_only": 0
     }
    }
