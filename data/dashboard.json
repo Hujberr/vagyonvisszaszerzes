@@ -1,9 +1,9 @@
 {
  "schema_version": 1,
- "generated_at": "2026-12-25T16:00:57+00:00",
+ "generated_at": "2026-12-26T05:01:57+00:00",
  "summary": {
   "megtakaritas_verified_huf": 2996290700000,
-  "visszaszerzes_verified_huf": 1677694300000,
+  "visszaszerzes_verified_huf": 1687584300000,
   "eu_forras_verified_huf": 8253210000000,
   "eu_forras_lost_huf": 730000000000,
   "items_count": 47,
@@ -1419,7 +1419,13 @@
    "updated_at": "2026-12-08T05:04:57+00:00"
   },
   {
-   "additional_sources": [],
+   "additional_sources": [
+    {
+     "name": "444.hu",
+     "published_date": "2026-10-28",
+     "url": "https://444.hu/2026/10/28/tiborcz-istvan-eltunt-a-magantokealapokbol-matolcsy-adamot-viszont-hat-mogott-is-megtalaltak-szazmilliardos-vagyon-rejtozik-ezekben"
+    }
+   ],
    "amount_huf": 9890000000,
    "amount_text": "közel 10 milliárd forint hozam (az 50 milliárd forintos állami befektetés 59,89 milliárd forintként térült meg)",
    "category": "visszaszerzes",
@@ -1433,12 +1439,12 @@
    "source_name": "Index (az Economx MFB-nek és a Gránit Alapkezelőnek tett megkeresése alapján)",
    "source_published_date": "2026-10-07",
    "source_url": "https://index.hu/gazdasag/2026/10/07/tiborcz-istvan-gordiusz-magantokealap-mfb-zrt-befektetes/",
-   "status": "needs_review",
+   "status": "verified",
    "subject": "Gordiusz Magántőkealap — állami krízis tőkebefektetés lezárása",
-   "verification_notes": "ÚJ TÉTEL (2026-10-08 12:00-ás futás). Egyetlen közvetlen sajtóforrásból (Index, 2026-10-07) ismert, amely az Economx MFB-nek és a Gránit Alapkezelőnek tett megkeresésén és az MFB megerősítésén alapul; önálló második, független sajtóforrás egyelőre nem található, ezért needs_review. Megjegyzendő, hogy ez NEM visszaélésből/túlárazásból eredő vagyon-visszaszerzés, hanem egy 2021-es állami krízis-tőkebefektetés (Krízis Tőkeprogram) sikeres, nyereséges lezárása egy Tiborcz István-érdekeltségű alapnál — politikai jelentősége a Tiborcz-kapcsolat miatt van, a tétel emiatt került az adattárba. Különbözik a reported_cases/reported-baross-gabor-tokeprogram-281-milliard-feljelentes-2026-07 tételtől (az egy másik, Baross Gábor Tőkeprogram nevű konstrukció, amelyben a TI feljelentést tett 281 milliárd forint nyomon nem követhető állami forrás miatt).",
+   "verification_notes": "FRISSÍTVE 2026-12-26 04:55-ös futás: második, független sajtóforrás (444.hu, 2026-10-28) is megerősíti ugyanazt a tényállást (az MFB 50 milliárd forintot fektetett a Gordiusz Magántőkealapba, 2026 márciusában 59,9 milliárd forintot kapott vissza) — a felhasználói szabály szerint (második független sajtóforrás megerősítése) a tétel needs_review-ból verified-re váltva. (Korábbi megjegyzés megőrizve:) ÚJ TÉTEL (2026-10-08 12:00-ás futás). Egyetlen közvetlen sajtóforrásból (Index, 2026-10-07) ismert, amely az Economx MFB-nek és a Gránit Alapkezelőnek tett megkeresésén és az MFB megerősítésén alapul. Megjegyzendő, hogy ez NEM visszaélésből/túlárazásból eredő vagyon-visszaszerzés, hanem egy 2021-es állami krízis-tőkebefektetés (Krízis Tőkeprogram) sikeres, nyereséges lezárása egy Tiborcz István-érdekeltségű alapnál — politikai jelentősége a Tiborcz-kapcsolat miatt van, a tétel emiatt került az adattárba. Különbözik a reported_cases/reported-baross-gabor-tokeprogram-281-milliard-feljelentes-2026-07 tételtől.",
    "id": "visszaszerzes-gordiusz-tiborcz-2026-10",
    "first_seen_at": "2026-10-08T10:02:23+00:00",
-   "updated_at": "2026-11-05T16:28:50+00:00"
+   "updated_at": "2026-12-26T05:01:57+00:00"
   },
   {
    "additional_sources": [
@@ -5778,7 +5784,7 @@
    "url": "https://magyarnemzet.hu/gazdasag/2026/09/allamadossag-novekedes"
   },
   "allamadossag_huf": 65716000000000,
-  "collected_at": "2026-12-25T15:55:00+01:00",
+  "collected_at": "2026-12-26T05:55:00+01:00",
   "elozo": {
    "allamadossag": {
     "period": null,
@@ -5887,8 +5893,8 @@
     "key": "eur_huf",
     "label_en": "Official EUR/HUF rate (MNB)",
     "label_hu": "Euró hivatalos árfolyama (MNB)",
-    "note_en": "No new MNB rate published during the Christmas holiday as of this run.",
-    "note_hu": "Karácsonyi munkaszüneti napok miatt e futás idején (dec. 25.) nem jelent meg újabb MNB-árfolyam; a dollár (USD) hivatalos MNB-árfolyama ugyanekkor 343,45 Ft.",
+    "note_en": "No new MNB rate published during the Christmas holiday as of this run; Dec 23 remains the latest.",
+    "note_hu": "Karácsonyi munkaszüneti napok miatt e futás idején (dec. 26.) sem jelent meg újabb MNB-árfolyam; a dec. 23-i érték az utolsó publikált. A dollár (USD) hivatalos MNB-árfolyama ugyanekkor 343,45 Ft.",
     "period": "2026-12-23",
     "prev_period": "2026-12-22",
     "prev_value": 365.55,
@@ -6002,59 +6008,50 @@
    "publish_date": "2026-09-22",
    "url": "https://www.portfolio.hu/gazdasag/20260922/itt-az-mnb-uj-elorejelzese-hiaba-a-nemzetkozi-kockazatok-mersekelt-marad-az-idei-inflacio-864484"
   },
-  "id": "2026-12-25T15-55"
+  "id": "2026-12-26T05-55"
  },
  "last_run": {
   "errors": [
-   "K-Monitor site:k-monitor.hu kereses nem adott tartalmat erre a futasra (a kereso nem indexeli kozvetlenul a domaint ebben az ablakban)",
-   "A kormany.hu/atlathato/feljelentes oldal 2026-12-22 ota nem valtozott (93 ugy, 4081 Mrd Ft) - ebben a 12 oras futasi ablakban nem volt uj hivatalos adat"
+   "A kormany.hu/atlathato/feljelentes 2026-12-22-i állapota (93 ügy, 4081 Mrd Ft) megegyezik a meglévő reported-osszesito-2026-09 tétellel, nem volt újabb publikált frissítés ebben a futásban.",
+   "Az MNB nem publikált új árfolyamot a karácsonyi munkaszüneti napok miatt (utolsó: 2026-12-23).",
+   "Nem találtunk december 24-26 közötti, a figyelt szempontoknak (megtakarítás/visszaszerzés/EU-forrás/új feljelentés) megfelelő, még nem rögzített tényt; az egyetlen érdemi találat (Gordiusz-alap második forrása) egy meglévő tétel megerősítése volt."
   ],
   "eu_lost_items_new": 0,
-  "finished_at": "2026-12-25T17:10:00+01:00",
+  "finished_at": "2026-12-26T06:40:00+01:00",
   "items_duplicate": 0,
-  "items_found_total": 0,
+  "items_found_total": 1,
   "items_needs_review": 0,
   "items_new": 0,
-  "note": "Masodik napi futas (az elozo futas ugyanezen a napon 2026-12-25T04:55-kor zajlott le, kb. 11 oraval korabban). A 3 napos figyelesi ablakban (dec. 22-25, karacsonyi unnepnapok) tobb mint 10 tematikus kereses tortent (megtakaritas, visszaszerzes, EU-forras, elveszett unios forras, feljelentes/nyomozas, pazarlas/tularazas), de erdemi, meg nem rogzitett uj tetelt egyik kategoriaban sem talaltunk. Az osszes ellenorzott, relevansnak tuno friss hir (pl. BM feljelentes a titkosszolgalatoknal dec. 23, Stofa Gyorgy moszkvai elozetes letartoztatasa es fellebbezese dec. 15/19, Operahaz-berbeadas feljelentes dec. 22) mar szerepelt a legutobbi (04:55-os) futas altal rogzitett adatokban. Egy kritikus/leleplezo cikk (Telex/HVG/444, 2026-12-23: Igazsagugyi Miniszterium 2025-os, 89 millio Ft-os karacsonyi bulija es a Tuzson Bence-fele ugyvedi irodanak adott megbizasok) azonositva, de mivel nincs hozza kapcsolodo feljelentes/vizsgalat, a felhasznaloi szuresi szabaly szerint nem kerult fel sem az items, sem a reported_cases kollekcioba. Csak egy uj macro_snapshot keszult (az elozo futaséval azonos ertekekkel, mert a karacsonyi munkaszuneti napok miatt sem a KSH, sem az MNB, sem a Penzugyminiszterium nem publikalt uj adatot).",
   "reported_cases_new": 0,
   "reported_cases_updated": 0,
   "sources_checked": [
    "kormany.hu/atlathato/feljelentes",
    "mnvvh.hu/hirek",
-   "ugyeszseg.hu (Kozponti Nyomozo Fougyeszseg)",
+   "ugyeszseg.hu (Központi Nyomozó Főügyészség)",
    "hirkereso.hu",
-   "K-Monitor (WebSearch)",
-   "24.hu",
+   "MNB árfolyamok",
+   "KSH/Adózona gyorstájékoztatók",
+   "Telex",
    "444.hu",
-   "168.hu",
-   "Atlatszo",
-   "Direkt36",
-   "Economx",
-   "G7",
    "HVG",
    "Index",
    "Infostart",
-   "Magyar Hirlap",
-   "Magyar Nemzet",
-   "Mandiner",
-   "Mfor",
-   "MTI",
-   "Nepszava",
-   "Origo",
-   "Penzcentrum",
-   "Portfolio",
-   "Privatbankar",
-   "Telex",
-   "Vilaggazdasag",
-   "Daily News Hungary",
-   "OCCRP",
-   "Euronews",
-   "Euobserver"
+   "Portfolio.hu",
+   "Economx",
+   "WebSearch (K-Monitor site-kereséssel)"
   ],
-  "started_at": "2026-12-25T15:55:00+01:00",
-  "id": "2026-12-25T15-55"
+  "started_at": "2026-12-26T05:55:00+01:00",
+  "id": "2026-12-26T05-55"
  },
  "run_history": [
+  {
+   "finished_at": "2026-12-26T06:40:00+01:00",
+   "started_at": "2026-12-26T05:55:00+01:00",
+   "items_new": 0,
+   "reported_cases_new": 0,
+   "reported_cases_updated": 0,
+   "eu_lost_items_new": 0
+  },
   {
    "finished_at": "2026-12-25T17:10:00+01:00",
    "started_at": "2026-12-25T15:55:00+01:00",
@@ -6846,27 +6843,19 @@
    "reported_cases_new": 1,
    "reported_cases_updated": 0,
    "eu_lost_items_new": 0
-  },
-  {
-   "finished_at": "2026-11-22T17:01:28+01:00",
-   "started_at": "2026-11-22T16:30:00+01:00",
-   "items_new": 1,
-   "reported_cases_new": 0,
-   "reported_cases_updated": 0,
-   "eu_lost_items_new": 0
   }
  ],
  "run_summary": {
-  "run_id": "2026-12-25T16:00:57+00:00",
+  "run_id": "2026-12-26T05:01:57+00:00",
   "new": 0,
-  "modified": 0,
+  "modified": 1,
   "confirmed_only": 0,
-  "touched": 0,
-  "pending_review": 4,
+  "touched": 1,
+  "pending_review": 3,
   "by_section": {
    "items": {
     "new": 0,
-    "modified": 0,
+    "modified": 1,
     "confirmed_only": 0
    },
    "reported_cases": {
@@ -6876,25 +6865,12 @@
    }
   },
   "new_ids": [],
-  "modified_ids": [],
+  "modified_ids": [
+   "i:visszaszerzes-gordiusz-tiborcz-2026-10"
+  ],
   "confirmed_ids": []
  },
  "run_summary_history": [
-  {
-   "run_id": "2026-11-06T05:37:58+00:00",
-   "by_section": {
-    "items": {
-     "new": 0,
-     "modified": 0,
-     "confirmed_only": 1
-    },
-    "reported_cases": {
-     "new": 0,
-     "modified": 0,
-     "confirmed_only": 59
-    }
-   }
-  },
   {
    "run_id": "2026-11-06T11:37:02+00:00",
    "by_section": {
@@ -8371,6 +8347,21 @@
     "items": {
      "new": 0,
      "modified": 0,
+     "confirmed_only": 0
+    },
+    "reported_cases": {
+     "new": 0,
+     "modified": 0,
+     "confirmed_only": 0
+    }
+   }
+  },
+  {
+   "run_id": "2026-12-26T05:01:57+00:00",
+   "by_section": {
+    "items": {
+     "new": 0,
+     "modified": 1,
      "confirmed_only": 0
     },
     "reported_cases": {
