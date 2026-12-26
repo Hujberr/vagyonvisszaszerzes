@@ -1,6 +1,6 @@
 {
  "schema_version": 1,
- "generated_at": "2026-12-26T05:01:57+00:00",
+ "generated_at": "2026-12-26T11:00:44+00:00",
  "summary": {
   "megtakaritas_verified_huf": 2996290700000,
   "visszaszerzes_verified_huf": 1687584300000,
@@ -5784,7 +5784,7 @@
    "url": "https://magyarnemzet.hu/gazdasag/2026/09/allamadossag-novekedes"
   },
   "allamadossag_huf": 65716000000000,
-  "collected_at": "2026-12-26T05:55:00+01:00",
+  "collected_at": "2026-12-26T11:55:00+01:00",
   "elozo": {
    "allamadossag": {
     "period": null,
@@ -5825,8 +5825,8 @@
     "key": "munkanelkulisegi_rata",
     "label_en": "Unemployment rate",
     "label_hu": "Munkanélküliségi ráta",
-    "note_en": "November figure not yet published.",
-    "note_hu": "A novemberi adat e futás idején sem jelent meg.",
+    "note_en": "November figure not yet published (expected early January 2027).",
+    "note_hu": "A novemberi adat e futás idején sem jelent meg (KSH-publikáció várhatóan 2027 január elején).",
     "period": "2026-10",
     "prev_period": "2026-09",
     "prev_value": 4.6,
@@ -5893,8 +5893,8 @@
     "key": "eur_huf",
     "label_en": "Official EUR/HUF rate (MNB)",
     "label_hu": "Euró hivatalos árfolyama (MNB)",
-    "note_en": "No new MNB rate published during the Christmas holiday as of this run; Dec 23 remains the latest.",
-    "note_hu": "Karácsonyi munkaszüneti napok miatt e futás idején (dec. 26.) sem jelent meg újabb MNB-árfolyam; a dec. 23-i érték az utolsó publikált. A dollár (USD) hivatalos MNB-árfolyama ugyanekkor 343,45 Ft.",
+    "note_en": "No new MNB rate published during the Christmas holiday period as of this run; Dec 23 remains the latest.",
+    "note_hu": "Karácsonyi munkaszüneti napok miatt e futás idején (dec. 26. délelőtt) sem jelent meg újabb MNB-árfolyam; a dec. 23-i érték az utolsó publikált. A dollár (USD) hivatalos MNB-árfolyama ugyanekkor 343,45 Ft.",
     "period": "2026-12-23",
     "prev_period": "2026-12-22",
     "prev_value": 365.55,
@@ -6008,18 +6008,19 @@
    "publish_date": "2026-09-22",
    "url": "https://www.portfolio.hu/gazdasag/20260922/itt-az-mnb-uj-elorejelzese-hiaba-a-nemzetkozi-kockazatok-mersekelt-marad-az-idei-inflacio-864484"
   },
-  "id": "2026-12-26T05-55"
+  "id": "2026-12-26T11-55"
  },
  "last_run": {
   "errors": [
-   "A kormany.hu/atlathato/feljelentes 2026-12-22-i állapota (93 ügy, 4081 Mrd Ft) megegyezik a meglévő reported-osszesito-2026-09 tétellel, nem volt újabb publikált frissítés ebben a futásban.",
-   "Az MNB nem publikált új árfolyamot a karácsonyi munkaszüneti napok miatt (utolsó: 2026-12-23).",
-   "Nem találtunk december 24-26 közötti, a figyelt szempontoknak (megtakarítás/visszaszerzés/EU-forrás/új feljelentés) megfelelő, még nem rögzített tényt; az egyetlen érdemi találat (Gordiusz-alap második forrása) egy meglévő tétel megerősítése volt."
+   "kormany.hu valtozatlan 2026-12-22 ota (93 ugy, 4081 Mrd Ft).",
+   "KSH novemberi munkanelkulisegi adat meg nem jelent meg.",
+   "MNB nem publikalt uj arfolyamot az unnepek miatt.",
+   "Nem talaltunk uj, meg nem rogzitett tetelt ebben a futasban; ez a mai nap masodik futasa."
   ],
   "eu_lost_items_new": 0,
-  "finished_at": "2026-12-26T06:40:00+01:00",
+  "finished_at": "2026-12-26T12:40:00+01:00",
   "items_duplicate": 0,
-  "items_found_total": 1,
+  "items_found_total": 0,
   "items_needs_review": 0,
   "items_new": 0,
   "reported_cases_new": 0,
@@ -6027,23 +6028,36 @@
   "sources_checked": [
    "kormany.hu/atlathato/feljelentes",
    "mnvvh.hu/hirek",
-   "ugyeszseg.hu (Központi Nyomozó Főügyészség)",
+   "ugyeszseg.hu",
    "hirkereso.hu",
-   "MNB árfolyamok",
-   "KSH/Adózona gyorstájékoztatók",
-   "Telex",
+   "k-monitor.hu",
+   "atlatszo.hu",
+   "KSH/Adozona",
+   "MNB",
    "444.hu",
-   "HVG",
-   "Index",
-   "Infostart",
-   "Portfolio.hu",
-   "Economx",
-   "WebSearch (K-Monitor site-kereséssel)"
+   "telex.hu",
+   "hvg.hu",
+   "index.hu",
+   "economx.hu",
+   "portfolio.hu",
+   "origo.hu",
+   "infostart.hu",
+   "penzcentrum.hu",
+   "privatbankar.hu",
+   "vg.hu"
   ],
-  "started_at": "2026-12-26T05:55:00+01:00",
-  "id": "2026-12-26T05-55"
+  "started_at": "2026-12-26T11:55:00+01:00",
+  "id": "2026-12-26T11-55"
  },
  "run_history": [
+  {
+   "finished_at": "2026-12-26T12:40:00+01:00",
+   "started_at": "2026-12-26T11:55:00+01:00",
+   "items_new": 0,
+   "reported_cases_new": 0,
+   "reported_cases_updated": 0,
+   "eu_lost_items_new": 0
+  },
   {
    "finished_at": "2026-12-26T06:40:00+01:00",
    "started_at": "2026-12-26T05:55:00+01:00",
@@ -6835,27 +6849,19 @@
    "reported_cases_new": 0,
    "reported_cases_updated": 0,
    "eu_lost_items_new": 0
-  },
-  {
-   "finished_at": "2026-11-23T06:10:00+01:00",
-   "started_at": "2026-11-23T05:30:00+01:00",
-   "items_new": 0,
-   "reported_cases_new": 1,
-   "reported_cases_updated": 0,
-   "eu_lost_items_new": 0
   }
  ],
  "run_summary": {
-  "run_id": "2026-12-26T05:01:57+00:00",
+  "run_id": "2026-12-26T11:00:44+00:00",
   "new": 0,
-  "modified": 1,
+  "modified": 0,
   "confirmed_only": 0,
-  "touched": 1,
+  "touched": 0,
   "pending_review": 3,
   "by_section": {
    "items": {
     "new": 0,
-    "modified": 1,
+    "modified": 0,
     "confirmed_only": 0
    },
    "reported_cases": {
@@ -6865,27 +6871,10 @@
    }
   },
   "new_ids": [],
-  "modified_ids": [
-   "i:visszaszerzes-gordiusz-tiborcz-2026-10"
-  ],
+  "modified_ids": [],
   "confirmed_ids": []
  },
  "run_summary_history": [
-  {
-   "run_id": "2026-11-06T11:37:02+00:00",
-   "by_section": {
-    "items": {
-     "new": 0,
-     "modified": 1,
-     "confirmed_only": 1
-    },
-    "reported_cases": {
-     "new": 0,
-     "modified": 1,
-     "confirmed_only": 58
-    }
-   }
-  },
   {
    "run_id": "2026-11-06T16:06:22+00:00",
    "by_section": {
@@ -8362,6 +8351,21 @@
     "items": {
      "new": 0,
      "modified": 1,
+     "confirmed_only": 0
+    },
+    "reported_cases": {
+     "new": 0,
+     "modified": 0,
+     "confirmed_only": 0
+    }
+   }
+  },
+  {
+   "run_id": "2026-12-26T11:00:44+00:00",
+   "by_section": {
+    "items": {
+     "new": 0,
+     "modified": 0,
      "confirmed_only": 0
     },
     "reported_cases": {
