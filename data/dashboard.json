@@ -1,6 +1,6 @@
 {
  "schema_version": 1,
- "generated_at": "2026-12-26T11:00:44+00:00",
+ "generated_at": "2026-12-26T15:58:23+00:00",
  "summary": {
   "megtakaritas_verified_huf": 2996290700000,
   "visszaszerzes_verified_huf": 1687584300000,
@@ -6012,13 +6012,13 @@
  },
  "last_run": {
   "errors": [
-   "kormany.hu valtozatlan 2026-12-22 ota (93 ugy, 4081 Mrd Ft).",
-   "KSH novemberi munkanelkulisegi adat meg nem jelent meg.",
-   "MNB nem publikalt uj arfolyamot az unnepek miatt.",
-   "Nem talaltunk uj, meg nem rogzitett tetelt ebben a futasban; ez a mai nap masodik futasa."
+   "Ez a mai nap harmadik futasa (elozo futasok: 2026-12-26T05:55 es 2026-12-26T11:55). A kormany.hu/atlathato/feljelentes oldal valtozatlan 2026-12-22 ota (93 ugy, 4081 Mrd Ft, 74,0 Mrd Ft visszafizetve/megtakaritva, 36 nyomozas) - megegyezik a reported-osszesito-2026-09 tetellel.",
+   "Az mnvvh.hu/hirek legfrissebb erdemi tetele valtozatlanul 2026-12-12 (NVVH jogszabalyi rendelet), az ugyeszseg.hu legfrissebb kozpenzuggyel kapcsolatos tetele valtozatlanul 2026-12-18 - mindketto mar korabbi futasban rogzitve.",
+   "Az MNB hivatalos EUR/HUF fixing-je az unnepek miatt nem publikalt ujabb erteket december 23 ota; a piaci (nem hivatalos) arfolyam december 24-en kb. 366 Ft/EUR korul mozgott, lenyegeben megegyezoen a rogzitett 366,98 Ft/EUR ertekkel, ezert uj macro_snapshots dokumentum nem keszult.",
+   "Legalabb 10 temati­kus WebSearch-keresest vegeztunk (megtakaritas, visszaszerzes, EU-forras, elveszett unios forras, feljelentes/nyomozas, korrupcio, december 26-i friss hirek), de erdemi, meg nem rogzitett uj tetelt egyikben sem talaltunk - minden relevans friss hir (NKA 5,1 Mrd Ft, BM titkosszolgalati feljelentes, Operahaz-berlet, RRF 9,08 Mrd EUR, Varga Mihaly villa, Retvari-ugy) mar a korabbi (12-22/25-i) futasokban rogzitve volt."
   ],
   "eu_lost_items_new": 0,
-  "finished_at": "2026-12-26T12:40:00+01:00",
+  "finished_at": "2026-12-26T16:35:00+01:00",
   "items_duplicate": 0,
   "items_found_total": 0,
   "items_needs_review": 0,
@@ -6028,12 +6028,9 @@
   "sources_checked": [
    "kormany.hu/atlathato/feljelentes",
    "mnvvh.hu/hirek",
-   "ugyeszseg.hu",
+   "ugyeszseg.hu/category/hirek/kozponti-nyomozo-fougyeszseg",
+   "k-monitor.hu (WebSearch)",
    "hirkereso.hu",
-   "k-monitor.hu",
-   "atlatszo.hu",
-   "KSH/Adozona",
-   "MNB",
    "444.hu",
    "telex.hu",
    "hvg.hu",
@@ -6044,12 +6041,21 @@
    "infostart.hu",
    "penzcentrum.hu",
    "privatbankar.hu",
-   "vg.hu"
+   "vg.hu",
+   "MNB arfolyamok"
   ],
-  "started_at": "2026-12-26T11:55:00+01:00",
-  "id": "2026-12-26T11-55"
+  "started_at": "2026-12-26T15:55:00+01:00",
+  "id": "2026-12-26T15-55"
  },
  "run_history": [
+  {
+   "finished_at": "2026-12-26T16:35:00+01:00",
+   "started_at": "2026-12-26T15:55:00+01:00",
+   "items_new": 0,
+   "reported_cases_new": 0,
+   "reported_cases_updated": 0,
+   "eu_lost_items_new": 0
+  },
   {
    "finished_at": "2026-12-26T12:40:00+01:00",
    "started_at": "2026-12-26T11:55:00+01:00",
@@ -6841,18 +6847,10 @@
    "reported_cases_new": 1,
    "reported_cases_updated": 1,
    "eu_lost_items_new": 0
-  },
-  {
-   "finished_at": "2026-11-23T12:35:00+01:00",
-   "started_at": "2026-11-23T11:56:00+01:00",
-   "items_new": 0,
-   "reported_cases_new": 0,
-   "reported_cases_updated": 0,
-   "eu_lost_items_new": 0
   }
  ],
  "run_summary": {
-  "run_id": "2026-12-26T11:00:44+00:00",
+  "run_id": "2026-12-26T15:58:23+00:00",
   "new": 0,
   "modified": 0,
   "confirmed_only": 0,
@@ -6875,21 +6873,6 @@
   "confirmed_ids": []
  },
  "run_summary_history": [
-  {
-   "run_id": "2026-11-06T16:06:22+00:00",
-   "by_section": {
-    "items": {
-     "new": 0,
-     "modified": 0,
-     "confirmed_only": 0
-    },
-    "reported_cases": {
-     "new": 0,
-     "modified": 0,
-     "confirmed_only": 0
-    }
-   }
-  },
   {
    "run_id": "2026-11-07T05:03:54+00:00",
    "by_section": {
@@ -8362,6 +8345,21 @@
   },
   {
    "run_id": "2026-12-26T11:00:44+00:00",
+   "by_section": {
+    "items": {
+     "new": 0,
+     "modified": 0,
+     "confirmed_only": 0
+    },
+    "reported_cases": {
+     "new": 0,
+     "modified": 0,
+     "confirmed_only": 0
+    }
+   }
+  },
+  {
+   "run_id": "2026-12-26T15:58:23+00:00",
    "by_section": {
     "items": {
      "new": 0,
