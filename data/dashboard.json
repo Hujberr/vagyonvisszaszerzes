@@ -1,6 +1,6 @@
 {
  "schema_version": 1,
- "generated_at": "2026-12-27T04:59:43+00:00",
+ "generated_at": "2026-12-27T11:03:52+00:00",
  "summary": {
   "megtakaritas_verified_huf": 2996290700000,
   "visszaszerzes_verified_huf": 1687584300000,
@@ -2495,8 +2495,8 @@
    "updated_at": "2026-11-06T11:37:02+00:00"
   },
   {
-   "alleged_amount_huf": 912460880000,
-   "alleged_amount_text": "kb. 912,46 milliárd forint (24, egyedileg megnevezett tétel összege a kormany.hu hivatalos listája alapján, 2026-12-17-i állapot, az Eximbank-ügyek, az M6-koncessziós ügy, a Szuverenitásvédelmi Hivatal konzorciumi szerződése, a civil szervezetek (FICSAK és társai) támogatásai, a Waberer's/MFB kötvényfinanszírozás és a Triton Communications/Kaminski Fanny-ügy nélkül — azok önálló tételekben; +6 további, összeg nélkül említett ügy)",
+   "alleged_amount_huf": 908460880000,
+   "alleged_amount_text": "kb. 908,46 milliárd forint (a kormany.hu hivatalos listája alapján, 2026-12-22-i állapot, az Eximbank-ügyek, az M6-koncessziós ügy, a Szuverenitásvédelmi Hivatal konzorciumi szerződése, a civil szervezetek (FICSAK és társai) támogatásai, a Waberer's/MFB kötvényfinanszírozás, a Triton Communications/Kaminski Fanny-ügy és a Szijjártó Péter-féle miniszteri delegációs repülőgép-foglalások (4 Mrd Ft) nélkül — azok önálló tételekben; +6 további, összeg nélkül említett ügy)",
    "confirmed_recovered_huf": 0,
    "description": "A kormány hivatalos feljelentési listáján szereplő további minisztériumi ügyek gyűjtőtétele. Főbb ügyek: lélegeztetőgép-beszerzés (300 milliárd Ft), Mohácsi Duna-híd előleg (155,8 milliárd Ft), Kréta/Neptun/Poszeidón rendszerek (100 milliárd Ft), Gondosóra-program (100 milliárd Ft), OMSZ járműbeszerzés (70 milliárd Ft), veglegestorles.hu (39,6 milliárd Ft), ortodox akadémia (38,2 milliárd Ft), Observer médiamonitoring (31 milliárd Ft), Kommentár Alapítvány (27,8 milliárd Ft), Fradivárosi projekt (24,9 milliárd Ft), kínai kazánbeszerzés (10,5 milliárd Ft), Papp László Budapest Sportáréna tízéves bérbeadása (4,012 milliárd Ft), miniszteri delegációs utazások (4 milliárd Ft), BTR-80 harcjárművek értékesítése Szerbiának (0,577 milliárd Ft), p2m/Balásy-csoport (3,3 milliárd Ft), Puskás Aréna – az MLSZ-nek átengedett páhozok (1,01 milliárd Ft), Kárpát-medencei Tehetséggondozó (0,825 milliárd Ft), Szuverenitásvédelmi Hivatal ügyvédi megbízásai (0,0464 milliárd Ft), MIKK (0,3 milliárd Ft), nyuszimotor-vásárlások (0,239 milliárd Ft), BOK Sportcsarnok bérletei (0,13 milliárd Ft), pénzügyminisztériumi támogatási visszaelés (0,09 milliárd Ft), pártpropaganda/Tartalom Előkészítő Osztály (0,05 milliárd Ft), HM Zrínyi Kft. MATASZ megbízási szerződések (9,58 millió Ft), a Nemzetgazdasági Minisztérium delegációinak külföldi útjai (0,1 milliárd Ft, 2026.10.26-i feljelentés), valamint a Kovács Katalin Nemzeti Kajak-Kenu Akadémia Alapítvány ügye (összeg nélkül).",
    "ministry": "Több tárca (Közlekedési és Beruházási, Tudományos, Egészségügyi, Miniszterelnkség, Belügy, Szociális, Társadalmi Kapcsolatokért Felelős, Pénzügy)",
@@ -2509,10 +2509,10 @@
    },
    "status": "under_investigation",
    "subject": "További 18 minisztériumi feljelentés (összeg egyenként nem publikált)",
-   "verification_notes": "FRISSÍTVE 2026-12-23 (délutáni futás): a 'Triton Communications (Kaminski Fanny cége)' tétel (4,228 Mrd Ft) önálló tétellé emelve a gyűjtőből, mert 2026. december 21-én a Nemzeti Nyomozó Iroda házkutatást és lefoglalást tartott az üggyel kapcsolatban (444.hu, Infostart.hu, mindkettő 2026-12-21) — ez lényegesen túlnő a gyűjtőtétel korábbi, puszta feljelentés-szintű információján (l. önálló tétel: reported-triton-kaminski-kabinetiroda-2026-12). Az összeg ennek megfelelően 916,69 Mrd Ft-ról 912,46 Mrd Ft-ra csökkentve, a dupla számolás elkerülése végett.\n\nFRISSÍTVE 2026-12-17 05:55-ös futás: a 'Waberer's MFB-finanszrozás' tétel (77 Mrd Ft) önálló tétellé emelve a gyűjtőből, mert a Waberer's 2026-12-15/16-án kamatostul visszafizette a 100 millió eurós (kb. 38,4 Mrd Ft-os) kötvénysorozat teljes tartozását (l. önálló tétel: reported-waberers-mfb-kotveny-2026-09). Az összeg ennek megfelelően 993,69 Mrd Ft-ról 916,69 Mrd Ft-ra csökkentve, a dupla számolás elkerülése végett.\n\nFRISSÍTVE 2026-11-26 05:59-es futás: a 'civil szervezetek (pl. FICSAK)' tétel (1,5 milliárd Ft, Miniszterelnökség, 2026.07.14-i feljelentés) önálló tétellé emelve a gyűjtőből, mert a Nemzeti Nyomozó Iroda 2026. november 24-én tizenkét helyszínen házkutatást tartott az ügyben (l. önálló tétel: reported-civil-szervezetek-kiraly-nora-2026-11) — ez lényegesen túlnő a gyűjtőtétel korábbi, puszta feljelentés-szintű információján. Az összeg ennek megfelelően 995,19 Mrd Ft-ról 993,69 Mrd Ft-ra csökkentve, a dupla számolás elkerülése végett.\n\n(Korábbi megjegyzések megőrizve, l. előző verziók.)",
+   "verification_notes": "FRISSÍTVE 2026-12-27 10:55-ös futás: a kormany.hu/atlathato/feljelentes mai ellenőrzésekor észlelt dupla számolás kijavítva — a 'miniszteri delegációs utazások (4 Mrd Ft, Külügy)' tétel már korábban is önálló reported_cases tételként szerepelt (reported-szijjarto-maganrepulo-2026-09, 'Miniszteri delegációk utazásai magán- és honvédségi géppel', 2026.09.15), de a gyűjtőtétel leírásában és összegében tévesen benne maradt. Az összeg ennek megfelelően 912,46 Mrd Ft-ról 908,46 Mrd Ft-ra csökkentve.\n\nFRISSÍTVE 2026-12-23 (délutáni futás): a 'Triton Communications (Kaminski Fanny cége)' tétel (4,228 Mrd Ft) önálló tétellé emelve a gyűjtőből, mert 2026. december 21-én a Nemzeti Nyomozó Iroda házkutatást és lefoglalást tartott az üggyel kapcsolatban (444.hu, Infostart.hu, mindkettő 2026-12-21) — ez lényegesen túlnő a gyűjtőtétel korábbi, puszta feljelentés-szintű információján (l. önálló tétel: reported-triton-kaminski-kabinetiroda-2026-12). Az összeg ennek megfelelően 916,69 Mrd Ft-ról 912,46 Mrd Ft-ra csökkentve, a dupla számolás elkerülése végett.\n\nFRISSÍTVE 2026-12-17 05:55-ös futás: a 'Waberer's MFB-finanszrozás' tétel (77 Mrd Ft) önálló tétellé emelve a gyűjtőből, mert a Waberer's 2026-12-15/16-án kamatostul visszafizette a 100 millió eurós (kb. 38,4 Mrd Ft-os) kötvénysorozat teljes tartozását (l. önálló tétel: reported-waberers-mfb-kotveny-2026-09). Az összeg ennek megfelelően 993,69 Mrd Ft-ról 916,69 Mrd Ft-ra csökkentve, a dupla számolás elkerülése végett.\n\nFRISSÍTVE 2026-11-26 05:59-es futás: a 'civil szervezetek (pl. FICSAK)' tétel (1,5 milliárd Ft, Miniszterelnökség, 2026.07.14-i feljelentés) önálló tétellé emelve a gyűjtőből, mert a Nemzeti Nyomozó Iroda 2026. november 24-én tizenkét helyszínen házkutatást tartott az ügyben (l. önálló tétel: reported-civil-szervezetek-kiraly-nora-2026-11) — ez lényegesen túlnő a gyűjtőtétel korábbi, puszta feljelentés-szintű információján. Az összeg ennek megfelelően 995,19 Mrd Ft-ról 993,69 Mrd Ft-ra csökkentve, a dupla számolás elkerülése végett.\n\n(Korábbi megjegyzések megőrizve, l. előző verziók.)",
    "id": "reported-egyeb-miniszteriumi-18ugy-2026",
    "first_seen_at": "2026-09-28T15:02:40+00:00",
-   "updated_at": "2026-12-24T05:02:16+00:00"
+   "updated_at": "2026-12-27T11:03:52+00:00"
   },
   {
    "additional_sources": [
@@ -5346,12 +5346,12 @@
     "published_date": "2026-09-15",
     "url": "https://kormany.hu/atlathato/feljelentes"
    },
-   "status": "reported",
+   "status": "under_investigation",
    "subject": "Külügyminisztérium — igénybe nem vett magánrepülőgép-foglalások (Szijjártó Péter delegációi)",
-   "verification_notes": "FRISSÍTVE 2026-10-02: az ügy hivatalosan is szerepel a kormany.hu listáján ('Miniszteri delegációk utazásai magán- és honvédségi géppel', 4 milliárd Ft, Külügyminisztérium, 2026.09.15) — ugyanaz a dátum és minisztérium, mint a jelen tételé. A hivatalos forrás szerinti szélesebb, 4 milliárd forintos összeg a forrás-hitelességi szabály szerint irányadó a sajtó által kiemelt szűkebb (286,9 M Ft, csak a nyolc konkrét le nem mondott foglalás) összeggel szemben; a 286,9 M Ft-os részlet a leírásban/szövegben megmarad kontextusként. A report_source ezért a kormany.hu oldalra frissítve, a HVG és a többi sajtóforrás az additional_sources-ba került. (Korábbi megjegyzés megőrizve.)",
+   "verification_notes": "FRISSÍTVE 2026-12-27 10:55-ös futás: a kormany.hu/atlathato/feljelentes oldal 2026-12-22-i állapota szerint a 'Miniszteri delegációk utazásai' tétel (4 Mrd Ft, Külügy) állapota immár 'Ordered' (vizsgálat elrendelve), ezért a reported-státusz under_investigation-re frissítve. Az összeg (4 Mrd Ft) nem változott. (Korábbi megjegyzések megőrizve, l. előző verzió.)\n\nFRISSÍTVE 2026-10-02: az ügy hivatalosan is szerepel a kormany.hu listáján ('Miniszteri delegációk utazásai magán- és honvédségi géppel', 4 milliárd Ft, Külügyminisztérium, 2026.09.15) — ugyanaz a dátum és minisztérium, mint a jelen tételé. A hivatalos forrás szerinti szélesebb, 4 milliárd forintos összeg a forrás-hitelességi szabály szerint irányadó a sajtó által kiemelt szűkebb (286,9 M Ft, csak a nyolc konkrét le nem mondott foglalás) összeggel szemben; a 286,9 M Ft-os részlet a leírásban/szövegben megmarad kontextusként. A report_source ezért a kormany.hu oldalra frissítve, a HVG és a többi sajtóforrás az additional_sources-ba került. (Korábbi megjegyzés megőrizve.)",
    "id": "reported-szijjarto-maganrepulo-2026-09",
    "first_seen_at": "2026-09-28T15:02:40+00:00",
-   "updated_at": "2026-11-06T11:37:02+00:00"
+   "updated_at": "2026-12-27T11:03:52+00:00"
   },
   {
    "additional_sources": [],
@@ -6012,23 +6012,25 @@
  },
  "last_run": {
   "errors": [
-   "Ez a futás a mai nap (2026-12-27) első, és az előző (2026-12-26 15:55-ös) futás óta eltelt kb. 14 órában nem talált új, a felhasználói szűrési szabályoknak megfelelő, még nem rögzített tényt. Legalább 12 tematikus WebSearch-keresést végeztünk (megtakarítás, visszaszerzés, feljelentés/hűtlen kezelés, EU-forrás elvesztése/beérkezése, túlárazás, közbeszerzés, agrárkamara), ezek mindegyike vagy már rögzített tételre, vagy a figyelt szemponton kívül eső hírre (pl. Pócs János/Lakatos Ádám tanúbefolyásolási ügy, amely nem közpénzügy) vezetett.",
-   "Az MNB hivatalos EUR/HUF fixing-je az ünnepek miatt nem publikált újabb értéket 2026-12-23 óta; a jegybanki alapkamat és a legtöbb KSH-mutató is változatlan, a legutóbbi (2026-12-26 11:55-ös) macro_snapshot minden mutatóban érvényben marad, ezért új macro_snapshots dokumentum ebben a futásban nem készült."
+   "hirkereso.hu ebben a futásban HTTP 404-et adott, nem volt elérhető.",
+   "Legalább 11 tematikus WebSearch-keresést végeztünk (megtakarítás, visszaszerzés, EU-forrás érkezés/elvesztés, feljelentés/nyomozás, adófizetők pénze, túlárazás/közbeszerzés, pénzszórás/pazarlás lapszemle, spórolás/kiváltás, hűtlen kezelés, K-Monitor, friss december 27-i hírek, agrárkamara) — érdemi, még nem rögzített új tényt nem találtunk. A legjelentősebb friss fejlemény (MKIF autópálya-koncesszió hivatalos megszüntetése, 2026-12-18, 444.hu) már a 2026-12-21-es futásban rögzítve és elemezve lett a reported_cases/reported-mkif-autopalya-koncesszio-2026-09 tételben; ebben a futásban nem igényelt további módosítást.",
+   "A kormany.hu/atlathato/feljelentes mai részletes áttekintésekor két korábbi pontatlanságot javítottunk: (1) a reported-szijjarto-maganrepulo-2026-09 tétel státusza 'reported'-ről 'under_investigation'-re frissítve, mert a hivatalos oldal szerint az ügyben vizsgálat elrendelve; (2) a reported-egyeb-miniszteriumi-18ugy-2026 gyűjtőtételben felfedezett dupla számolás javítva — a 'miniszteri delegációs utazások' (4 Mrd Ft) tétel már korábban is önálló reported_cases tételként szerepelt (reported-szijjarto-maganrepulo-2026-09), de a gyűjtőtétel összegében tévesen benne maradt; az összeg 912,46 Mrd Ft-ról 908,46 Mrd Ft-ra csökkentve.",
+   "Az MNB hivatalos EUR/HUF fixing-je és a KSH novemberi munkanélküliségi adata az ünnepek/publikációs ütemezés miatt nem változott a 2026-12-26 11:55-ös macro_snapshot óta, ezért új macro_snapshots dokumentum ebben a futásban nem készült."
   ],
   "eu_lost_items_new": 0,
-  "finished_at": "2026-12-27T06:25:00+01:00",
+  "finished_at": "2026-12-27T13:05:00+01:00",
   "items_duplicate": 0,
   "items_found_total": 0,
   "items_needs_review": 0,
   "items_new": 0,
   "reported_cases_new": 0,
-  "reported_cases_updated": 0,
+  "reported_cases_updated": 2,
   "sources_checked": [
-   "kormany.hu/atlathato/feljelentes (93 ügy, 4081 Mrd Ft, 74,0 Mrd Ft visszafizetve/megtakarítva - változatlan 2026-12-22 óta)",
-   "ugyeszseg.hu/category/hirek/kozponti-nyomozo-fougyeszseg (legfrissebb érdemi tétel 2026-11-19, Matolcsy-ügy - már rögzítve; a 2026-12-18-i közlemény idegen állampolgár vámőr-megvesztegetéséről szól, nem közpénzügy)",
-   "mnvvh.hu/hirek (legfrissebb érdemi tétel 2026-12-12 rendelet, a Seszták-ügy fejleményei mind már rögzítve)",
-   "k-monitor.hu (WebSearch, nincs új találat)",
-   "hirkereso.hu (politika/gazdaság rovat átnézve, nincs még nem rögzített, releváns tétel)",
+   "kormany.hu/atlathato/feljelentes (atlathato.kormany.hu/feljelentes, 93 ügy, 4081 Mrd Ft, 74,0 Mrd Ft visszafizetve/megtakarítva, 36 nyomozás — változatlan 2026-12-22 óta)",
+   "mnvvh.hu/hirek (legfrissebb érdemi tétel: Seszták-ügy fejleményei 2026-12-10-ig, már rögzítve)",
+   "ugyeszseg.hu/category/hirek/kozponti-nyomozo-fougyeszseg (legfrissebb közpénzügyi tétel: Matolcsy-ügy, 2026-11-19, már rögzítve; a 2026-12-18-i közlemény külföldi vámőr-megvesztegetésről szól, nem közpénzügy)",
+   "k-monitor.hu (WebSearch, nincs új, önállóan azonosítható találat)",
+   "hirkereso.hu (elérhetetlen volt ebben a futásban, HTTP 404)",
    "444.hu",
    "telex.hu",
    "hvg.hu",
@@ -6044,10 +6046,18 @@
    "MNB árfolyamok (nincs új, ünnepek miatt)",
    "KSH (novemberi munkanélküliségi adat még nem jelent meg, várhatóan 2027 januárban)"
   ],
-  "started_at": "2026-12-27T05:55:00+01:00",
-  "id": "2026-12-27T05-55"
+  "started_at": "2026-12-27T11:55:00+01:00",
+  "id": "2026-12-27T10-55"
  },
  "run_history": [
+  {
+   "finished_at": "2026-12-27T13:05:00+01:00",
+   "started_at": "2026-12-27T11:55:00+01:00",
+   "items_new": 0,
+   "reported_cases_new": 0,
+   "reported_cases_updated": 2,
+   "eu_lost_items_new": 0
+  },
   {
    "finished_at": "2026-12-27T06:25:00+01:00",
    "started_at": "2026-12-27T05:55:00+01:00",
@@ -6839,22 +6849,14 @@
    "reported_cases_new": 0,
    "reported_cases_updated": 0,
    "eu_lost_items_new": 0
-  },
-  {
-   "finished_at": "2026-11-24T06:10:00+01:00",
-   "started_at": "2026-11-24T05:55:00+01:00",
-   "items_new": 1,
-   "reported_cases_new": 0,
-   "reported_cases_updated": 1,
-   "eu_lost_items_new": 0
   }
  ],
  "run_summary": {
-  "run_id": "2026-12-27T04:59:43+00:00",
+  "run_id": "2026-12-27T11:03:52+00:00",
   "new": 0,
-  "modified": 0,
+  "modified": 2,
   "confirmed_only": 0,
-  "touched": 0,
+  "touched": 2,
   "pending_review": 3,
   "by_section": {
    "items": {
@@ -6864,30 +6866,18 @@
    },
    "reported_cases": {
     "new": 0,
-    "modified": 0,
+    "modified": 2,
     "confirmed_only": 0
    }
   },
   "new_ids": [],
-  "modified_ids": [],
+  "modified_ids": [
+   "r:reported-egyeb-miniszteriumi-18ugy-2026",
+   "r:reported-szijjarto-maganrepulo-2026-09"
+  ],
   "confirmed_ids": []
  },
  "run_summary_history": [
-  {
-   "run_id": "2026-11-07T11:02:32+00:00",
-   "by_section": {
-    "items": {
-     "new": 0,
-     "modified": 0,
-     "confirmed_only": 0
-    },
-    "reported_cases": {
-     "new": 1,
-     "modified": 0,
-     "confirmed_only": 0
-    }
-   }
-  },
   {
    "run_id": "2026-11-07T16:01:59+00:00",
    "by_section": {
@@ -8369,6 +8359,21 @@
     "reported_cases": {
      "new": 0,
      "modified": 0,
+     "confirmed_only": 0
+    }
+   }
+  },
+  {
+   "run_id": "2026-12-27T11:03:52+00:00",
+   "by_section": {
+    "items": {
+     "new": 0,
+     "modified": 0,
+     "confirmed_only": 0
+    },
+    "reported_cases": {
+     "new": 0,
+     "modified": 2,
      "confirmed_only": 0
     }
    }
