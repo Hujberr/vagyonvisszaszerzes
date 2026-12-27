@@ -1,6 +1,6 @@
 {
  "schema_version": 1,
- "generated_at": "2026-12-27T11:03:52+00:00",
+ "generated_at": "2026-12-27T15:58:17+00:00",
  "summary": {
   "megtakaritas_verified_huf": 2996290700000,
   "visszaszerzes_verified_huf": 1687584300000,
@@ -6012,25 +6012,24 @@
  },
  "last_run": {
   "errors": [
-   "hirkereso.hu ebben a futásban HTTP 404-et adott, nem volt elérhető.",
-   "Legalább 11 tematikus WebSearch-keresést végeztünk (megtakarítás, visszaszerzés, EU-forrás érkezés/elvesztés, feljelentés/nyomozás, adófizetők pénze, túlárazás/közbeszerzés, pénzszórás/pazarlás lapszemle, spórolás/kiváltás, hűtlen kezelés, K-Monitor, friss december 27-i hírek, agrárkamara) — érdemi, még nem rögzített új tényt nem találtunk. A legjelentősebb friss fejlemény (MKIF autópálya-koncesszió hivatalos megszüntetése, 2026-12-18, 444.hu) már a 2026-12-21-es futásban rögzítve és elemezve lett a reported_cases/reported-mkif-autopalya-koncesszio-2026-09 tételben; ebben a futásban nem igényelt további módosítást.",
-   "A kormany.hu/atlathato/feljelentes mai részletes áttekintésekor két korábbi pontatlanságot javítottunk: (1) a reported-szijjarto-maganrepulo-2026-09 tétel státusza 'reported'-ről 'under_investigation'-re frissítve, mert a hivatalos oldal szerint az ügyben vizsgálat elrendelve; (2) a reported-egyeb-miniszteriumi-18ugy-2026 gyűjtőtételben felfedezett dupla számolás javítva — a 'miniszteri delegációs utazások' (4 Mrd Ft) tétel már korábban is önálló reported_cases tételként szerepelt (reported-szijjarto-maganrepulo-2026-09), de a gyűjtőtétel összegében tévesen benne maradt; az összeg 912,46 Mrd Ft-ról 908,46 Mrd Ft-ra csökkentve.",
+   "hirkereso.hu/politika ebben a futásban HTTP 404-et adott, nem volt elérhető.",
+   "Legalább 9 tematikus WebSearch-keresést és a három kiegészítő forrás (kormany.hu, mnvvh.hu, ugyeszseg.hu) ellenőrzését végeztük el. Ez a mai nap ötödik futása (korábbiak: 05:55, 10:55, és a 2026-12-26-i három futás); a kormany.hu hivatalos oldal 2026-12-22 óta változatlan, és egyetlen keresés sem hozott felszínre a meglévő 48 items / 122 reported_cases tételektől érdemben eltérő, új tényt. Az egyetlen közeli találat (MNB-Ingatlan ötingatlanos, 27 Mrd Ft-os túlárazási feljelentés, economx.hu) a már korábban (2026-09) rögzített reported-mnb-ingatlan-tularazas-2026-09 tétel részét képezi, nem új ügy.",
    "Az MNB hivatalos EUR/HUF fixing-je és a KSH novemberi munkanélküliségi adata az ünnepek/publikációs ütemezés miatt nem változott a 2026-12-26 11:55-ös macro_snapshot óta, ezért új macro_snapshots dokumentum ebben a futásban nem készült."
   ],
   "eu_lost_items_new": 0,
-  "finished_at": "2026-12-27T13:05:00+01:00",
+  "finished_at": "2026-12-27T16:40:00+01:00",
   "items_duplicate": 0,
   "items_found_total": 0,
   "items_needs_review": 0,
   "items_new": 0,
   "reported_cases_new": 0,
-  "reported_cases_updated": 2,
+  "reported_cases_updated": 0,
   "sources_checked": [
    "kormany.hu/atlathato/feljelentes (atlathato.kormany.hu/feljelentes, 93 ügy, 4081 Mrd Ft, 74,0 Mrd Ft visszafizetve/megtakarítva, 36 nyomozás — változatlan 2026-12-22 óta)",
-   "mnvvh.hu/hirek (legfrissebb érdemi tétel: Seszták-ügy fejleményei 2026-12-10-ig, már rögzítve)",
-   "ugyeszseg.hu/category/hirek/kozponti-nyomozo-fougyeszseg (legfrissebb közpénzügyi tétel: Matolcsy-ügy, 2026-11-19, már rögzítve; a 2026-12-18-i közlemény külföldi vámőr-megvesztegetésről szól, nem közpénzügy)",
-   "k-monitor.hu (WebSearch, nincs új, önállóan azonosítható találat)",
-   "hirkereso.hu (elérhetetlen volt ebben a futásban, HTTP 404)",
+   "mnvvh.hu/hirek (legfrissebb érdemi tétel 2026-12-12, már rögzítve)",
+   "ugyeszseg.hu/category/hirek/kozponti-nyomozo-fougyeszseg (legfrissebb közpénzügyi tétel 2026-11-19, Matolcsy-ügy, már rögzítve; a 2026-12-18-i közlemény külföldi vámőr-megvesztegetésről szól, nem közpénzügy)",
+   "k-monitor.hu (WebSearch, nincs új találat)",
+   "hirkereso.hu (HTTP 404, elérhetetlen volt ebben a futásban)",
    "444.hu",
    "telex.hu",
    "hvg.hu",
@@ -6044,12 +6043,20 @@
    "vg.hu",
    "adozona.hu",
    "MNB árfolyamok (nincs új, ünnepek miatt)",
-   "KSH (novemberi munkanélküliségi adat még nem jelent meg, várhatóan 2027 januárban)"
+   "KSH (novemberi munkanélküliségi adat még nem jelent meg)"
   ],
-  "started_at": "2026-12-27T11:55:00+01:00",
-  "id": "2026-12-27T10-55"
+  "started_at": "2026-12-27T15:56:00+01:00",
+  "id": "2026-12-27T15-56"
  },
  "run_history": [
+  {
+   "finished_at": "2026-12-27T16:40:00+01:00",
+   "started_at": "2026-12-27T15:56:00+01:00",
+   "items_new": 0,
+   "reported_cases_new": 0,
+   "reported_cases_updated": 0,
+   "eu_lost_items_new": 0
+  },
   {
    "finished_at": "2026-12-27T13:05:00+01:00",
    "started_at": "2026-12-27T11:55:00+01:00",
@@ -6841,22 +6848,14 @@
    "reported_cases_new": 0,
    "reported_cases_updated": 0,
    "eu_lost_items_new": 0
-  },
-  {
-   "finished_at": "2026-11-24T12:05:00+01:00",
-   "started_at": "2026-11-24T11:40:00+01:00",
-   "items_new": 0,
-   "reported_cases_new": 0,
-   "reported_cases_updated": 0,
-   "eu_lost_items_new": 0
   }
  ],
  "run_summary": {
-  "run_id": "2026-12-27T11:03:52+00:00",
+  "run_id": "2026-12-27T15:58:17+00:00",
   "new": 0,
-  "modified": 2,
+  "modified": 0,
   "confirmed_only": 0,
-  "touched": 2,
+  "touched": 0,
   "pending_review": 3,
   "by_section": {
    "items": {
@@ -6866,33 +6865,15 @@
    },
    "reported_cases": {
     "new": 0,
-    "modified": 2,
+    "modified": 0,
     "confirmed_only": 0
    }
   },
   "new_ids": [],
-  "modified_ids": [
-   "r:reported-egyeb-miniszteriumi-18ugy-2026",
-   "r:reported-szijjarto-maganrepulo-2026-09"
-  ],
+  "modified_ids": [],
   "confirmed_ids": []
  },
  "run_summary_history": [
-  {
-   "run_id": "2026-11-07T16:01:59+00:00",
-   "by_section": {
-    "items": {
-     "new": 0,
-     "modified": 0,
-     "confirmed_only": 0
-    },
-    "reported_cases": {
-     "new": 0,
-     "modified": 0,
-     "confirmed_only": 0
-    }
-   }
-  },
   {
    "run_id": "2026-11-08T05:03:21+00:00",
    "by_section": {
@@ -8374,6 +8355,21 @@
     "reported_cases": {
      "new": 0,
      "modified": 2,
+     "confirmed_only": 0
+    }
+   }
+  },
+  {
+   "run_id": "2026-12-27T15:58:17+00:00",
+   "by_section": {
+    "items": {
+     "new": 0,
+     "modified": 0,
+     "confirmed_only": 0
+    },
+    "reported_cases": {
+     "new": 0,
+     "modified": 0,
      "confirmed_only": 0
     }
    }
