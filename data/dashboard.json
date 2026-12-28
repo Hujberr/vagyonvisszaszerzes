@@ -1,6 +1,6 @@
 {
  "schema_version": 1,
- "generated_at": "2026-12-28T05:02:05+00:00",
+ "generated_at": "2026-12-28T10:58:11+00:00",
  "summary": {
   "megtakaritas_verified_huf": 3325590700000,
   "visszaszerzes_verified_huf": 1687584300000,
@@ -1135,8 +1135,8 @@
    "subject": "Úthálózati rendelkezésre állási díjak csökkenése a koncessziós szerződések felülvizsgálata miatt",
    "verification_notes": "ÚJ TÉTEL (2026-12-28 05:55-ös futás). Hivatalos forrásból (Pénzügyminisztérium gyorsjelentése, HVG 2026-12-22-i közlése) ismert, aggregált (teljes úthálózatra vonatkozó) éves kiadáscsökkenés. FONTOS ÁTFEDÉSI FIGYELMEZTETÉS: ez egy makroszintű, az egész költségvetési sor (úthálózati rendelkezésre állási díj) 2026 egészére/jan-nov-re vonatkozó csökkenése, amely RÉSZBEN fedheti a már korábban, egyedi ügyként rögzített megtakaritas-m6-dunaujvaros-erdi-teto-2026-09 tételt (105 Mrd Ft, 11 évre, az M6 Dunaújváros-Érdi tető szakasz újratárgyalt üzemeltetési szerződéséből), valamint előrevetítheti a reported-mkif-autopalya-koncesszio-2026-09 tételben leírt, még folyamatban lévő MKIF-koncesszió felszámolásának korai hatásait. A két (vagy három) tételt emiatt NEM szabad összeadni egy esetleges összesítésnél, a pontos átfedés mértéke a rendelkezésre álló forrásokból nem állapítható meg egyértelműen.",
    "id": "megtakaritas-uthalozat-rendelkezesreallasi-dij-2026-11",
-   "updated_at": "2026-12-28T05:02:05+00:00",
-   "first_seen_at": "2026-12-28T05:02:05+00:00"
+   "first_seen_at": "2026-12-28T05:02:05+00:00",
+   "updated_at": "2026-12-28T05:02:05+00:00"
   },
   {
    "additional_sources": [
@@ -6024,52 +6024,47 @@
  },
  "last_run": {
   "errors": [
-   "Legalább 15 tematikus WebSearch (megtakarítás, visszaszerzés, feljelentés, EU-forrás, elveszett uniós forrás, túlárazás, pazarlás-kontextus, K-Monitor) nem talált a meglévő adattártól eltérő, a 2026-12-22 és 12-28 közötti ablakba eső ÚJ eseményt — minden releváns találat (Belügyminisztérium titkosszolgálati feljelentés, Rétvári-ügy, RRF-kifizetés, Szerencsejáték Zrt., Varga Mihály villaügy stb.) már korábbi futásokban rögzítve volt.",
-   "A kormany.hu/atlathato/feljelentes oldal WebFetch-csel sikeresen elérhető volt, tartalma a 2026-12-22-i állapothoz képest változatlan.",
-   "A HVG 2026-12-22-i, novemberi költségvetési gyorsjelentésről szóló cikke alapján két makrogazdasági/költségvetési tétel frissült: a kamatkiadás-csökkenés (items/megtakaritas-kamatkiadas-csokkenes-forintarfolyam-2026-q3, Jan-Sept 726,2 Mrd Ft-ról Jan-Nov 945,7 Mrd Ft-ra pontosítva) és egy új tétel (items/megtakaritas-uthalozat-rendelkezesreallasi-dij-2026-11, 109,8 Mrd Ft, úthálózati rendelkezésre állási díj csökkenése a koncessziós szerződések felülvizsgálata miatt) — ez utóbbinál átfedési figyelmeztetés rögzítve a meglévő M6/MKIF tételekkel szemben.",
-   "Az ÁKK hivatalos statisztikai oldala (akk.hu) ebben a futásban sem volt közvetlenül lekérhető; helyette a Pénzügyminisztérium november végi gyorsjelentésére hivatkozó Infostart/MTI-cikk alapján pontosítva az államadósság értéke (68 051,1 Mrd Ft, 2026-11-30-i állapot) a korábbi, 2026-07-31-i (65 716 Mrd Ft) adatról.",
-   "A szén-dioxid-kvótaadó visszafizetése (173/200 Mrd Ft) és a rezsitámogatás csökkenése (73,7 Mrd Ft, eltérő kifizetési ütemezés miatt) a HVG-cikkben említett egyéb tételek — az előbbi az állam kiadási/visszafizetési kötelezettsége, az utóbbi időzítési hatás, ezért egyik sem került fel az items kollekcióba (korábbi futások elvével összhangban).",
-   "A KSH novemberi munkanélküliségi gyorstájékoztatója e futás idején még nem jelent meg (várható 2027 január eleje); a legutóbbi (októberi, 4,4%) adat maradt érvényben.",
-   "Az mnvvh.hu és az ugyeszseg.hu legfrissebb bejegyzései (december 12, illetve december 18) már a korábbi futásokban rögzített ügyekre vonatkoznak, új tényt nem hoztak."
+   "Ez a mai nap második futása (az első 05:55-07:10 között zajlott, és akkor már alaposan lefedte a megelőző napok híreit, összesen kb. 15 tematikus kereséssel). A mostani, kb. 6 órával későbbi futás ezért rövidebb, célzott ellenőrzésre szorítkozott (hivatalos oldal + néhány friss keresés) — a kormany.hu hivatalos oldal és a vizsgált portálok egyike sem hozott a reggeli futáshoz képest új, még nem rögzített tényt.",
+   "Az mnvvh.hu és az ugyeszseg.hu oldalakat ebben a (második, napon belüli) futásban nem kérdeztük le újra, mivel a reggeli (05:55-ös) futás ezeket már ellenőrizte és azóta érdemben nem valószínű változás; a következő, holnapi futásban ismét sorra kerülnek.",
+   "Az ÁKK hivatalos statisztikai oldala (akk.hu) ebben a futásban sem volt közvetlenül lekérhető; az államadósság értéke változatlanul a mai (2026-12-28 05:55-ös) macro_snapshot szerinti, 2026-11-30-i (68 051,1 Mrd Ft) állapotot tükrözi, új macro_snapshots dokumentum ezért nem készült ebben a futásban."
   ],
   "eu_lost_items_new": 0,
-  "finished_at": "2026-12-28T07:10:00+01:00",
-  "items_duplicate": 1,
-  "items_found_total": 2,
+  "finished_at": "2026-12-28T12:00:00+01:00",
+  "items_duplicate": 0,
+  "items_found_total": 0,
   "items_needs_review": 0,
-  "items_new": 1,
+  "items_new": 0,
   "reported_cases_new": 0,
   "reported_cases_updated": 0,
   "sources_checked": [
-   "kormany.hu/atlathato/feljelentes (hivatalos, WebFetch-csel ellenőrizve: 93 ügy, 4081 Mrd Ft, 74,0 Mrd Ft visszatérült — változatlan a 2026-12-22-i állapothoz képest)",
-   "mnvvh.hu/hirek (legfrissebb tétel 2026-12-12, nincs új konkrét ügy a 2026-12-22-28-i ablakban)",
-   "ugyeszseg.hu/category/hirek/kozponti-nyomozo-fougyeszseg (legfrissebb tétel 2026-12-18, nincs új konkrét ügy a 2026-12-20-28-i ablakban)",
+   "kormany.hu/atlathato/feljelentes (hivatalos, WebFetch-csel ellenőrizve: 93 ügy, 4081 Mrd Ft, 74,0 Mrd Ft visszatérült, 36 nyomozás — változatlan a 2026-12-22-i és a mai korábbi, 05:55-ös futáshoz képest)",
    "K-Monitor (WebSearch, site: operátor nem adott közvetlen domain-találatot, nincs új azonosítható ügy)",
-   "hirkereso.hu (WebSearch, nincs közvetlen domain-találat)",
-   "24.hu",
    "444.hu",
-   "168.hu",
-   "Telex",
-   "HVG",
-   "Index",
-   "Portfolio.hu",
-   "Economx",
-   "Világgazdaság",
-   "Infostart.hu",
-   "Pénzcentrum",
-   "Privátbankár.hu",
-   "mfor.hu",
-   "Origo",
-   "Népszava",
-   "Mandiner",
-   "KSH (infláció/munkanélküliség/GDP, sajtón keresztül)",
-   "MNB (árfolyamok, sajtón keresztül)",
-   "ÁKK (államadósság, Pénzügyminisztérium/Infostart közlésén keresztül)"
+   "telex.hu",
+   "hvg.hu",
+   "index.hu",
+   "economx.hu",
+   "portfolio.hu",
+   "origo.hu",
+   "infostart.hu",
+   "penzcentrum.hu",
+   "privatbankar.hu",
+   "vg.hu",
+   "adozona.hu",
+   "EU-forrás elvesztés/RRF-határidő (WebSearch, nincs 2026-12-23 utáni új fejlemény)"
   ],
-  "started_at": "2026-12-28T05:55:00+01:00",
-  "id": "2026-12-28T05-55"
+  "started_at": "2026-12-28T11:45:00+01:00",
+  "id": "2026-12-28T11-57"
  },
  "run_history": [
+  {
+   "finished_at": "2026-12-28T12:00:00+01:00",
+   "started_at": "2026-12-28T11:45:00+01:00",
+   "items_new": 0,
+   "reported_cases_new": 0,
+   "reported_cases_updated": 0,
+   "eu_lost_items_new": 0
+  },
   {
    "finished_at": "2026-12-28T07:10:00+01:00",
    "started_at": "2026-12-28T05:55:00+01:00",
@@ -6861,27 +6856,19 @@
    "reported_cases_new": 0,
    "reported_cases_updated": 0,
    "eu_lost_items_new": 0
-  },
-  {
-   "finished_at": "2026-11-25T07:10:00+01:00",
-   "started_at": "2026-11-25T06:01:00+01:00",
-   "items_new": 0,
-   "reported_cases_new": 0,
-   "reported_cases_updated": 1,
-   "eu_lost_items_new": 0
   }
  ],
  "run_summary": {
-  "run_id": "2026-12-28T05:02:05+00:00",
-  "new": 1,
-  "modified": 1,
+  "run_id": "2026-12-28T10:58:11+00:00",
+  "new": 0,
+  "modified": 0,
   "confirmed_only": 0,
-  "touched": 2,
+  "touched": 0,
   "pending_review": 3,
   "by_section": {
    "items": {
-    "new": 1,
-    "modified": 1,
+    "new": 0,
+    "modified": 0,
     "confirmed_only": 0
    },
    "reported_cases": {
@@ -6890,30 +6877,11 @@
     "confirmed_only": 0
    }
   },
-  "new_ids": [
-   "i:megtakaritas-uthalozat-rendelkezesreallasi-dij-2026-11"
-  ],
-  "modified_ids": [
-   "i:megtakaritas-kamatkiadas-csokkenes-forintarfolyam-2026-q3"
-  ],
+  "new_ids": [],
+  "modified_ids": [],
   "confirmed_ids": []
  },
  "run_summary_history": [
-  {
-   "run_id": "2026-11-08T11:00:30+00:00",
-   "by_section": {
-    "items": {
-     "new": 0,
-     "modified": 0,
-     "confirmed_only": 0
-    },
-    "reported_cases": {
-     "new": 0,
-     "modified": 0,
-     "confirmed_only": 0
-    }
-   }
-  },
   {
    "run_id": "2026-11-08T16:01:24+00:00",
    "by_section": {
@@ -8390,6 +8358,21 @@
     "items": {
      "new": 1,
      "modified": 1,
+     "confirmed_only": 0
+    },
+    "reported_cases": {
+     "new": 0,
+     "modified": 0,
+     "confirmed_only": 0
+    }
+   }
+  },
+  {
+   "run_id": "2026-12-28T10:58:11+00:00",
+   "by_section": {
+    "items": {
+     "new": 0,
+     "modified": 0,
      "confirmed_only": 0
     },
     "reported_cases": {
