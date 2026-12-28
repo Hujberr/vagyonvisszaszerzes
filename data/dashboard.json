@@ -1,12 +1,12 @@
 {
  "schema_version": 1,
- "generated_at": "2026-12-27T15:58:17+00:00",
+ "generated_at": "2026-12-28T05:02:05+00:00",
  "summary": {
-  "megtakaritas_verified_huf": 2996290700000,
+  "megtakaritas_verified_huf": 3325590700000,
   "visszaszerzes_verified_huf": 1687584300000,
   "eu_forras_verified_huf": 8253210000000,
   "eu_forras_lost_huf": 730000000000,
-  "items_count": 47,
+  "items_count": 48,
   "reported_cases_count": 122
  },
  "items": [
@@ -604,40 +604,30 @@
   {
    "additional_sources": [
     {
-     "name": "Piac és Profit",
+     "name": "Index (Pénzügyminisztérium gyorsjelentése, Kármán András pénzügyminiszter)",
      "published_date": "2026-10-05",
-     "url": "https://piacesprofit.hu/cikkek/gazdasag/726-milliard-forintot-koszonhet-a-koltsegvetes-a-forint-jobb-arfolyama-miatti-kamatkiadas-csokkenesnek.html"
-    },
-    {
-     "name": "Telex",
-     "published_date": "2026-10-05",
-     "url": "https://telex.hu/gazdasag/2026/10/05/kozponti-alrendszer-hiany-2026-szeptember-penzugyminiszterium-karman-andras"
-    },
-    {
-     "name": "Népszava",
-     "published_date": "2026-10-05",
-     "url": "https://nepszava.hu/3334195_allamhaztartas-koltsegvetesi-hiany-adatok-2026-szeptember-karman-andras"
+     "url": "https://index.hu/gazdasag/2026/10/05/penzugyminiszterium-koltsegvetes-karman-andras-kormany-allamhaztartas-allamadossag/"
     }
    ],
-   "amount_huf": 726200000000,
-   "amount_text": "726,2 milliárd forint (23,4%-os éves csökkenés)",
+   "amount_huf": 945700000000,
+   "amount_text": "945,7 milliárd forint (2026 január–november, nettó kamatkiadás-csökkenés az előző év azonos időszakához képest)",
    "category": "megtakaritas",
    "collected_at": "2026-10-05T16:56:00+02:00",
    "currency_note": null,
    "dedup_key": "megtakaritas|allamadossag kamatkiadas csokkenes forint arfolyam kilenchonap|726200000000",
    "description": "A Pénzügyminisztérium 2026. szeptemberi gyorsjelentése szerint az év első kilenc hónapjában a forint erősödése miatt 726,2 milliárd forinttal, 23,4%-kal csökkent az államadósság kamatkiadása az előző év azonos időszakához képest: 2026 január–szeptemberben 2375,2 milliárd forintot fordítottak kamatkiadásra, szemben az egy évvel korábbi 3101,4 milliárd forinttal.",
    "duplicate_of": null,
-   "event_date": "2026-09-30",
+   "event_date": "2026-11-30",
    "from_whom": null,
-   "source_name": "Index (Pénzügyminisztérium gyorsjelentése, Kármán András pénzügyminiszter)",
-   "source_published_date": "2026-10-05",
-   "source_url": "https://index.hu/gazdasag/2026/10/05/penzugyminiszterium-koltsegvetes-karman-andras-kormany-allamhaztartas-allamadossag/",
+   "source_name": "HVG (Pénzügyminisztérium gyorsjelentése alapján)",
+   "source_published_date": "2026-12-22",
+   "source_url": "https://hvg.hu/gazdasag/20261222_koltsegvetes-allamhaztartas-hiany-november-bevetelek-kiadasok-unios-penzek-rrf",
    "status": "verified",
    "subject": "Államadósság kamatkiadásának csökkenése a forint erősödése miatt (2026 I–III. negyedév)",
-   "verification_notes": "ÚJ TÉTEL (2026-10-05 16:56-os futás). Hivatalos forrás: Pénzügyminisztérium szeptemberi gyorsjelentése, Kármán András pénzügyminiszter közlése, legalább hét sajtóforrás (Piac és Profit, Telex, Index, Népszava, Világgazdaság, Privátbankár, Hang.hu) egyezően ismerteti. FONTOS MEGKÜLÖNBÖZTETÉS: ez EGY KÜLÖNBÖZŐ mutató, mint a 2026 augusztusában/szeptemberében (HVG, G7/Telex, Forbes, Piac és Profit) közölt, kb. 1500-1536 milliárd forintos, a forint erősödéséből adódó államadósság-átértékelési, a cikkek szerint explicit módon csak PAPÍRON jelentkező, a devizakötvények lejáratakor realizálódó nyereség — az itt rögzített 726,2 Mrd Ft egy TÉNYLEGES, már kifizetett (cash-flow alapú) kamatkiadás-csökkenés. A kettő emiatt NEM adható össze és nem ugyanaz a tétel; az 1500 Mrd Ft-os átértékelési hatást a jelen futás szándékosan NEM vette fel önálló tételként, mert az nem realizált, csak számviteli/becsült hatás.",
+   "verification_notes": "FRISSÍTVE 2026-12-28 05:55-ös futás: a Pénzügyminisztérium novemberi gyorsjelentése szerint (HVG, 2026-12-22-i közlés) a 2026. január–novemberi időszakban a nettó kamatkiadás összesen 945,7 milliárd forinttal volt alacsonyabb az előző év azonos időszakához képest (eltérő hozamok és finanszírozási szerkezet miatt). Ez a korábban (2026-10-05-i futásban) rögzített, 2026 január–szeptemberi 726,2 milliárd forintos csökkenés frissebb, két hónappal hosszabb időszakra vonatkozó, hivatalos (PM-gyorsjelentésen alapuló) adata — a forrás-hitelességi szabály szerint ez az irányadó, mivel egy hivatalos pénzügyminisztériumi jelentésből származó, teljesebb időszakot lefedő szám. Az esemény jellege (tényleges, már realizált kamatkiadás-csökkenés, nem átértékelési/papíron keletkező hatás) nem változott. (Korábbi megjegyzés megőrizve:) ÚJ TÉTEL (2026-10-05 16:56-os futás). Hivatalos forrás: Pénzügyminisztérium szeptemberi gyorsjelentése, Kármán András pénzügyminiszter közlése.",
    "id": "megtakaritas-kamatkiadas-csokkenes-forintarfolyam-2026-q3",
    "first_seen_at": "2026-10-05T15:07:04+00:00",
-   "updated_at": "2026-11-05T16:28:50+00:00"
+   "updated_at": "2026-12-28T05:02:05+00:00"
   },
   {
    "additional_sources": [
@@ -1125,6 +1115,28 @@
    "id": "megtakaritas-tatai-gorogkatolikus-kapolna-2026-10",
    "first_seen_at": "2026-10-15T04:05:11+00:00",
    "updated_at": "2026-11-05T16:28:50+00:00"
+  },
+  {
+   "additional_sources": [],
+   "amount_huf": 109800000000,
+   "amount_text": "109,8 milliárd forint (2026 január–november, az előző év azonos időszakához képest)",
+   "category": "megtakaritas",
+   "collected_at": "2026-12-28T05:55:00+01:00",
+   "currency_note": null,
+   "dedup_key": "megtakaritas|uthalozat rendelkezesre allasi dij csokkenes koncesszio felulvizsgalat|109800000000",
+   "description": "A Pénzügyminisztérium novemberi gyorsjelentése szerint 2026 január és november között az úthálózat rendelkezésre állási díjai összesen 109,8 milliárd forinttal csökkentek az előző év azonos időszakához képest, mert a kormány felülvizsgálta a korábbi autópálya-koncessziós szerződéseket.",
+   "duplicate_of": null,
+   "event_date": "2026-11-30",
+   "from_whom": null,
+   "source_name": "HVG (Pénzügyminisztérium gyorsjelentése alapján)",
+   "source_published_date": "2026-12-22",
+   "source_url": "https://hvg.hu/gazdasag/20261222_koltsegvetes-allamhaztartas-hiany-november-bevetelek-kiadasok-unios-penzek-rrf",
+   "status": "verified",
+   "subject": "Úthálózati rendelkezésre állási díjak csökkenése a koncessziós szerződések felülvizsgálata miatt",
+   "verification_notes": "ÚJ TÉTEL (2026-12-28 05:55-ös futás). Hivatalos forrásból (Pénzügyminisztérium gyorsjelentése, HVG 2026-12-22-i közlése) ismert, aggregált (teljes úthálózatra vonatkozó) éves kiadáscsökkenés. FONTOS ÁTFEDÉSI FIGYELMEZTETÉS: ez egy makroszintű, az egész költségvetési sor (úthálózati rendelkezésre állási díj) 2026 egészére/jan-nov-re vonatkozó csökkenése, amely RÉSZBEN fedheti a már korábban, egyedi ügyként rögzített megtakaritas-m6-dunaujvaros-erdi-teto-2026-09 tételt (105 Mrd Ft, 11 évre, az M6 Dunaújváros-Érdi tető szakasz újratárgyalt üzemeltetési szerződéséből), valamint előrevetítheti a reported-mkif-autopalya-koncesszio-2026-09 tételben leírt, még folyamatban lévő MKIF-koncesszió felszámolásának korai hatásait. A két (vagy három) tételt emiatt NEM szabad összeadni egy esetleges összesítésnél, a pontos átfedés mértéke a rendelkezésre álló forrásokból nem állapítható meg egyértelműen.",
+   "id": "megtakaritas-uthalozat-rendelkezesreallasi-dij-2026-11",
+   "updated_at": "2026-12-28T05:02:05+00:00",
+   "first_seen_at": "2026-12-28T05:02:05+00:00"
   },
   {
    "additional_sources": [
@@ -5779,20 +5791,20 @@
  ],
  "macro": {
   "allamadossag_forras": {
-   "as_of_date": "2026-07-31",
-   "name": "Magyar Nemzet (ÁKK-adatra hivatkozva)",
-   "url": "https://magyarnemzet.hu/gazdasag/2026/09/allamadossag-novekedes"
+   "as_of_date": "2026-11-30",
+   "name": "Infostart.hu (Pénzügyminisztérium/MTI közlése alapján)",
+   "url": "https://infostart.hu/belfold/2026/12/22/november-vegere-6135-milliard-forintra-nott-a-koltsegvetesi-hiany/amp"
   },
-  "allamadossag_huf": 65716000000000,
-  "collected_at": "2026-12-26T11:55:00+01:00",
+  "allamadossag_huf": 68051100000000,
+  "collected_at": "2026-12-28T05:55:00+01:00",
   "elozo": {
    "allamadossag": {
-    "period": null,
-    "value_huf": null
+    "period": "2026-07-31",
+    "value_huf": 65716000000000
    },
    "inflacio_eves": {
     "period": "2026-10",
-    "value": 2
+    "value": 2.2
    },
    "inflacio_havi": {
     "period": "2026-10",
@@ -5893,8 +5905,8 @@
     "key": "eur_huf",
     "label_en": "Official EUR/HUF rate (MNB)",
     "label_hu": "Euró hivatalos árfolyama (MNB)",
-    "note_en": "No new MNB rate published during the Christmas holiday period as of this run; Dec 23 remains the latest.",
-    "note_hu": "Karácsonyi munkaszüneti napok miatt e futás idején (dec. 26. délelőtt) sem jelent meg újabb MNB-árfolyam; a dec. 23-i érték az utolsó publikált. A dollár (USD) hivatalos MNB-árfolyama ugyanekkor 343,45 Ft.",
+    "note_en": "No newer MNB rate found; carried forward from the Dec 23 snapshot.",
+    "note_hu": "A karacsonyi munkaszüneti napok miatt e futás idején (dec. 28.) sem jelent meg újabb MNB-árfolyam a dec. 23-i után; az érték változatlan. A dollár (USD) hivatalos MNB-árfolyama ugyanekkor 343,45 Ft.",
     "period": "2026-12-23",
     "prev_period": "2026-12-22",
     "prev_value": 365.55,
@@ -5992,6 +6004,7 @@
     "value": 75.1
    }
   ],
+  "id": "2026-12-28T05-55",
   "inflacio_eves_periodus": "2026-11",
   "inflacio_eves_szazalek": 2.2,
   "inflacio_forras": {
@@ -6007,48 +6020,64 @@
    "name": "Portfolio.hu (MNB Inflációs jelentés, 2026-ra 1,8% változatlan)",
    "publish_date": "2026-09-22",
    "url": "https://www.portfolio.hu/gazdasag/20260922/itt-az-mnb-uj-elorejelzese-hiaba-a-nemzetkozi-kockazatok-mersekelt-marad-az-idei-inflacio-864484"
-  },
-  "id": "2026-12-26T11-55"
+  }
  },
  "last_run": {
   "errors": [
-   "hirkereso.hu/politika ebben a futásban HTTP 404-et adott, nem volt elérhető.",
-   "Legalább 9 tematikus WebSearch-keresést és a három kiegészítő forrás (kormany.hu, mnvvh.hu, ugyeszseg.hu) ellenőrzését végeztük el. Ez a mai nap ötödik futása (korábbiak: 05:55, 10:55, és a 2026-12-26-i három futás); a kormany.hu hivatalos oldal 2026-12-22 óta változatlan, és egyetlen keresés sem hozott felszínre a meglévő 48 items / 122 reported_cases tételektől érdemben eltérő, új tényt. Az egyetlen közeli találat (MNB-Ingatlan ötingatlanos, 27 Mrd Ft-os túlárazási feljelentés, economx.hu) a már korábban (2026-09) rögzített reported-mnb-ingatlan-tularazas-2026-09 tétel részét képezi, nem új ügy.",
-   "Az MNB hivatalos EUR/HUF fixing-je és a KSH novemberi munkanélküliségi adata az ünnepek/publikációs ütemezés miatt nem változott a 2026-12-26 11:55-ös macro_snapshot óta, ezért új macro_snapshots dokumentum ebben a futásban nem készült."
+   "Legalább 15 tematikus WebSearch (megtakarítás, visszaszerzés, feljelentés, EU-forrás, elveszett uniós forrás, túlárazás, pazarlás-kontextus, K-Monitor) nem talált a meglévő adattártól eltérő, a 2026-12-22 és 12-28 közötti ablakba eső ÚJ eseményt — minden releváns találat (Belügyminisztérium titkosszolgálati feljelentés, Rétvári-ügy, RRF-kifizetés, Szerencsejáték Zrt., Varga Mihály villaügy stb.) már korábbi futásokban rögzítve volt.",
+   "A kormany.hu/atlathato/feljelentes oldal WebFetch-csel sikeresen elérhető volt, tartalma a 2026-12-22-i állapothoz képest változatlan.",
+   "A HVG 2026-12-22-i, novemberi költségvetési gyorsjelentésről szóló cikke alapján két makrogazdasági/költségvetési tétel frissült: a kamatkiadás-csökkenés (items/megtakaritas-kamatkiadas-csokkenes-forintarfolyam-2026-q3, Jan-Sept 726,2 Mrd Ft-ról Jan-Nov 945,7 Mrd Ft-ra pontosítva) és egy új tétel (items/megtakaritas-uthalozat-rendelkezesreallasi-dij-2026-11, 109,8 Mrd Ft, úthálózati rendelkezésre állási díj csökkenése a koncessziós szerződések felülvizsgálata miatt) — ez utóbbinál átfedési figyelmeztetés rögzítve a meglévő M6/MKIF tételekkel szemben.",
+   "Az ÁKK hivatalos statisztikai oldala (akk.hu) ebben a futásban sem volt közvetlenül lekérhető; helyette a Pénzügyminisztérium november végi gyorsjelentésére hivatkozó Infostart/MTI-cikk alapján pontosítva az államadósság értéke (68 051,1 Mrd Ft, 2026-11-30-i állapot) a korábbi, 2026-07-31-i (65 716 Mrd Ft) adatról.",
+   "A szén-dioxid-kvótaadó visszafizetése (173/200 Mrd Ft) és a rezsitámogatás csökkenése (73,7 Mrd Ft, eltérő kifizetési ütemezés miatt) a HVG-cikkben említett egyéb tételek — az előbbi az állam kiadási/visszafizetési kötelezettsége, az utóbbi időzítési hatás, ezért egyik sem került fel az items kollekcióba (korábbi futások elvével összhangban).",
+   "A KSH novemberi munkanélküliségi gyorstájékoztatója e futás idején még nem jelent meg (várható 2027 január eleje); a legutóbbi (októberi, 4,4%) adat maradt érvényben.",
+   "Az mnvvh.hu és az ugyeszseg.hu legfrissebb bejegyzései (december 12, illetve december 18) már a korábbi futásokban rögzített ügyekre vonatkoznak, új tényt nem hoztak."
   ],
   "eu_lost_items_new": 0,
-  "finished_at": "2026-12-27T16:40:00+01:00",
-  "items_duplicate": 0,
-  "items_found_total": 0,
+  "finished_at": "2026-12-28T07:10:00+01:00",
+  "items_duplicate": 1,
+  "items_found_total": 2,
   "items_needs_review": 0,
-  "items_new": 0,
+  "items_new": 1,
   "reported_cases_new": 0,
   "reported_cases_updated": 0,
   "sources_checked": [
-   "kormany.hu/atlathato/feljelentes (atlathato.kormany.hu/feljelentes, 93 ügy, 4081 Mrd Ft, 74,0 Mrd Ft visszafizetve/megtakarítva, 36 nyomozás — változatlan 2026-12-22 óta)",
-   "mnvvh.hu/hirek (legfrissebb érdemi tétel 2026-12-12, már rögzítve)",
-   "ugyeszseg.hu/category/hirek/kozponti-nyomozo-fougyeszseg (legfrissebb közpénzügyi tétel 2026-11-19, Matolcsy-ügy, már rögzítve; a 2026-12-18-i közlemény külföldi vámőr-megvesztegetésről szól, nem közpénzügy)",
-   "k-monitor.hu (WebSearch, nincs új találat)",
-   "hirkereso.hu (HTTP 404, elérhetetlen volt ebben a futásban)",
+   "kormany.hu/atlathato/feljelentes (hivatalos, WebFetch-csel ellenőrizve: 93 ügy, 4081 Mrd Ft, 74,0 Mrd Ft visszatérült — változatlan a 2026-12-22-i állapothoz képest)",
+   "mnvvh.hu/hirek (legfrissebb tétel 2026-12-12, nincs új konkrét ügy a 2026-12-22-28-i ablakban)",
+   "ugyeszseg.hu/category/hirek/kozponti-nyomozo-fougyeszseg (legfrissebb tétel 2026-12-18, nincs új konkrét ügy a 2026-12-20-28-i ablakban)",
+   "K-Monitor (WebSearch, site: operátor nem adott közvetlen domain-találatot, nincs új azonosítható ügy)",
+   "hirkereso.hu (WebSearch, nincs közvetlen domain-találat)",
+   "24.hu",
    "444.hu",
-   "telex.hu",
-   "hvg.hu",
-   "index.hu",
-   "economx.hu",
-   "portfolio.hu",
-   "origo.hu",
-   "infostart.hu",
-   "penzcentrum.hu",
-   "privatbankar.hu",
-   "vg.hu",
-   "adozona.hu",
-   "MNB árfolyamok (nincs új, ünnepek miatt)",
-   "KSH (novemberi munkanélküliségi adat még nem jelent meg)"
+   "168.hu",
+   "Telex",
+   "HVG",
+   "Index",
+   "Portfolio.hu",
+   "Economx",
+   "Világgazdaság",
+   "Infostart.hu",
+   "Pénzcentrum",
+   "Privátbankár.hu",
+   "mfor.hu",
+   "Origo",
+   "Népszava",
+   "Mandiner",
+   "KSH (infláció/munkanélküliség/GDP, sajtón keresztül)",
+   "MNB (árfolyamok, sajtón keresztül)",
+   "ÁKK (államadósság, Pénzügyminisztérium/Infostart közlésén keresztül)"
   ],
-  "started_at": "2026-12-27T15:56:00+01:00",
-  "id": "2026-12-27T15-56"
+  "started_at": "2026-12-28T05:55:00+01:00",
+  "id": "2026-12-28T05-55"
  },
  "run_history": [
+  {
+   "finished_at": "2026-12-28T07:10:00+01:00",
+   "started_at": "2026-12-28T05:55:00+01:00",
+   "items_new": 1,
+   "reported_cases_new": 0,
+   "reported_cases_updated": 0,
+   "eu_lost_items_new": 0
+  },
   {
    "finished_at": "2026-12-27T16:40:00+01:00",
    "started_at": "2026-12-27T15:56:00+01:00",
@@ -6840,27 +6869,19 @@
    "reported_cases_new": 0,
    "reported_cases_updated": 1,
    "eu_lost_items_new": 0
-  },
-  {
-   "finished_at": "2026-11-24T17:30:00+01:00",
-   "started_at": "2026-11-24T16:56:00+01:00",
-   "items_new": 0,
-   "reported_cases_new": 0,
-   "reported_cases_updated": 0,
-   "eu_lost_items_new": 0
   }
  ],
  "run_summary": {
-  "run_id": "2026-12-27T15:58:17+00:00",
-  "new": 0,
-  "modified": 0,
+  "run_id": "2026-12-28T05:02:05+00:00",
+  "new": 1,
+  "modified": 1,
   "confirmed_only": 0,
-  "touched": 0,
+  "touched": 2,
   "pending_review": 3,
   "by_section": {
    "items": {
-    "new": 0,
-    "modified": 0,
+    "new": 1,
+    "modified": 1,
     "confirmed_only": 0
    },
    "reported_cases": {
@@ -6869,26 +6890,15 @@
     "confirmed_only": 0
    }
   },
-  "new_ids": [],
-  "modified_ids": [],
+  "new_ids": [
+   "i:megtakaritas-uthalozat-rendelkezesreallasi-dij-2026-11"
+  ],
+  "modified_ids": [
+   "i:megtakaritas-kamatkiadas-csokkenes-forintarfolyam-2026-q3"
+  ],
   "confirmed_ids": []
  },
  "run_summary_history": [
-  {
-   "run_id": "2026-11-08T05:03:21+00:00",
-   "by_section": {
-    "items": {
-     "new": 0,
-     "modified": 0,
-     "confirmed_only": 0
-    },
-    "reported_cases": {
-     "new": 1,
-     "modified": 0,
-     "confirmed_only": 1
-    }
-   }
-  },
   {
    "run_id": "2026-11-08T11:00:30+00:00",
    "by_section": {
@@ -8365,6 +8375,21 @@
     "items": {
      "new": 0,
      "modified": 0,
+     "confirmed_only": 0
+    },
+    "reported_cases": {
+     "new": 0,
+     "modified": 0,
+     "confirmed_only": 0
+    }
+   }
+  },
+  {
+   "run_id": "2026-12-28T05:02:05+00:00",
+   "by_section": {
+    "items": {
+     "new": 1,
+     "modified": 1,
      "confirmed_only": 0
     },
     "reported_cases": {
