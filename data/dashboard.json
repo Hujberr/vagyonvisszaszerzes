@@ -1,6 +1,6 @@
 {
  "schema_version": 1,
- "generated_at": "2026-12-29T04:58:38+00:00",
+ "generated_at": "2026-12-29T10:58:48+00:00",
  "summary": {
   "megtakaritas_verified_huf": 3325590700000,
   "visszaszerzes_verified_huf": 1687584300000,
@@ -6023,49 +6023,48 @@
   }
  },
  "last_run": {
-  "errors": [
-   "A kormany.hu/atlathato/feljelentes oldal tartalma (93 ügy, 4081 Mrd Ft) változatlan volt a 2026-12-28 16:55-ös futáshoz képest — az egyetlen 2026-12-22-i dátumú tétel (Operaház, 28 M Ft) már szerepel az adattárban (reported-operahaz-patriota-nagygyules-berlet-2026-12).",
-   "Legalább 10 tematikus WebSearch (megtakarítás, visszaszerzés, feljelentés, EU-forrás érkezés/elvesztés, túlárazás/közbeszerzés, adófizetők pénze/pazarlás-lapszemle, K-Monitor, spórolás/kiváltás) nem talált a meglévő adattártól eltérő, új eseményt a 2026-12-28 17:15 óta eltelt (kb. 12-13 órás) időablakban; minden releváns találat (RRF 9,08 Mrd EUR megérkezése dec. 23, NKA 5,1 Mrd Ft visszafizetés, Operaház, Seszták/Tállai-ügy, MKIF-koncesszió megszüntetése) már korábbi futásokban rögzítve volt.",
-   "Az ÁKK hivatalos statisztikai oldala (akk.hu) ebben a futásban sem volt közvetlenül lekérhető; az államadósság értéke változatlanul a mai (2026-12-28 05:55-ös) macro_snapshot szerinti, 2026-11-30-i (68 051,1 Mrd Ft) állapotot tükrözi, új macro_snapshots dokumentum ezért nem készült ebben a futásban.",
-   "Az ugyeszseg.hu oldalt ebben a futásban nem kérdeztük le újra, mivel a 2026-12-28-as futások már ellenőrizték és a tartalma azóta valószínűleg nem változott; a következő futásban ismét ellenőrizendő."
-  ],
-  "eu_lost_items_new": 0,
-  "finished_at": "2026-12-29T06:35:00+01:00",
-  "items_duplicate": 0,
+  "started_at": "2026-12-29T11:55:00+01:00",
+  "finished_at": "2026-12-29T12:15:00+01:00",
   "items_found_total": 0,
-  "items_needs_review": 0,
   "items_new": 0,
+  "items_duplicate": 0,
+  "items_needs_review": 0,
   "reported_cases_new": 0,
   "reported_cases_updated": 0,
+  "eu_lost_items_new": 0,
   "sources_checked": [
-   "kormany.hu/atlathato/feljelentes (hivatalos, WebFetch-csel ellenőrizve: 93 ügy, 4081 Mrd Ft, 61,2 Mrd Ft visszafizetve, 12,8 Mrd Ft megtakarítás, összesen 74,0 Mrd Ft, 36 nyomozás — változatlan a 2026-12-22-i állapothoz képest; az egyetlen 2026-12-22 utáni tétel, az Operaház kedvezményes bérbeadása (28 M Ft), már korábban rögzítve van)",
-   "mnvvh.hu/hirek (legfrissebb tétel 2026-12-12, nincs új tétel a 2026-12-27-29-i ablakban)",
-   "K-Monitor (WebSearch, nincs új azonosítható ügy)",
-   "hirkereso.hu (nem adott közvetlen domain-találatot)",
-   "telex.hu",
+   "kormany.hu/atlathato/feljelentes",
+   "mnvvh.hu/hirek",
+   "K-Monitor",
    "444.hu",
-   "168.hu",
-   "Telex",
-   "HVG",
-   "Index",
-   "Portfolio.hu",
-   "Economx",
-   "Világgazdaság",
-   "Infostart.hu",
-   "Pénzcentrum",
-   "Privátbankár.hu",
-   "mfor.hu",
-   "Origo",
-   "Népszava",
-   "Mandiner",
+   "telex.hu",
+   "index.hu",
+   "hvg.hu",
+   "economx.hu",
+   "portfolio.hu",
+   "origo.hu",
+   "infostart.hu",
    "penzcentrum.hu",
-   "MNB (EUR/HUF fixing, nincs új, 2026-12-23-i árfolyam marad érvényben)",
-   "KSH (nincs új publikáció)"
+   "privatbankar.hu",
+   "vg.hu",
+   "adozona.hu"
   ],
-  "started_at": "2026-12-29T05:55:00+01:00",
-  "id": "2026-12-29T05-55"
+  "errors": [
+   "Harmadik futás ma; nem talált új eseményt.",
+   "ÁKK oldal nem elérhető közvetlenül.",
+   "Nincs új KSH/MNB publikáció."
+  ],
+  "id": "2026-12-29T11-55"
  },
  "run_history": [
+  {
+   "finished_at": "2026-12-29T12:15:00+01:00",
+   "started_at": "2026-12-29T11:55:00+01:00",
+   "items_new": 0,
+   "reported_cases_new": 0,
+   "reported_cases_updated": 0,
+   "eu_lost_items_new": 0
+  },
   {
    "finished_at": "2026-12-29T06:35:00+01:00",
    "started_at": "2026-12-29T05:55:00+01:00",
@@ -6857,18 +6856,10 @@
    "reported_cases_new": 0,
    "reported_cases_updated": 0,
    "eu_lost_items_new": 0
-  },
-  {
-   "finished_at": "2026-11-26T06:15:00+01:00",
-   "started_at": "2026-11-26T05:55:00+01:00",
-   "items_new": 0,
-   "reported_cases_new": 2,
-   "reported_cases_updated": 1,
-   "eu_lost_items_new": 0
   }
  ],
  "run_summary": {
-  "run_id": "2026-12-29T04:58:38+00:00",
+  "run_id": "2026-12-29T10:58:48+00:00",
   "new": 0,
   "modified": 0,
   "confirmed_only": 0,
@@ -6891,21 +6882,6 @@
   "confirmed_ids": []
  },
  "run_summary_history": [
-  {
-   "run_id": "2026-11-09T05:02:58+00:00",
-   "by_section": {
-    "items": {
-     "new": 0,
-     "modified": 0,
-     "confirmed_only": 0
-    },
-    "reported_cases": {
-     "new": 1,
-     "modified": 1,
-     "confirmed_only": 0
-    }
-   }
-  },
   {
    "run_id": "2026-11-09T11:00:34+00:00",
    "by_section": {
@@ -8378,6 +8354,21 @@
   },
   {
    "run_id": "2026-12-29T04:58:38+00:00",
+   "by_section": {
+    "items": {
+     "new": 0,
+     "modified": 0,
+     "confirmed_only": 0
+    },
+    "reported_cases": {
+     "new": 0,
+     "modified": 0,
+     "confirmed_only": 0
+    }
+   }
+  },
+  {
+   "run_id": "2026-12-29T10:58:48+00:00",
    "by_section": {
     "items": {
      "new": 0,
