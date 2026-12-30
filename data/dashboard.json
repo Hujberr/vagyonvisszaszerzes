@@ -1,13 +1,13 @@
 {
  "schema_version": 1,
- "generated_at": "2026-12-29T16:09:05+00:00",
+ "generated_at": "2026-12-30T05:03:47+00:00",
  "summary": {
   "megtakaritas_verified_huf": 3325590700000,
   "visszaszerzes_verified_huf": 1688934300000,
   "eu_forras_verified_huf": 8253210000000,
   "eu_forras_lost_huf": 730000000000,
   "items_count": 49,
-  "reported_cases_count": 125
+  "reported_cases_count": 126
  },
  "items": [
   {
@@ -1769,8 +1769,8 @@
    "subject": "Szabolcsi almakutató központ (Szabolcsi Alma Centrum Kft.) szabálytalan uniós támogatásának visszafizetése",
    "verification_notes": "ÚJ TÉTEL (2026-12-29 15:55-ös futás, hirkereso.hu lapszeméljén keresztül azonosítva). Legalább három független sajtóforrás (HVG/24.hu, Index, Pénzcentrum) egyezően számol be a visszafizetésről. A pontos összeg a források között kissé eltér (1,3 vs 1,35 Mrd Ft); a test szövegében pontosabb 1,35 Mrd Ft-ot vettük fel. A pénz ténylegesen, véglegesen visszakerült az államkasszába, ezért verified/visszaszerzes tételként rögzítve, nem reported_cases-ként (nincs bűntetőeljárási vonatkozás megemlítve a cikkekben, csak pénzügyi visszafizetési kötelezettség). Rendőrségi/NAV-vizsgálat az új\fehértói beruházás körül már korábban (2026 április) ismert volt (HVG, házkutatás), de ez a mostani tétel kifejezetten a tényleges, pénzügyi visszafizetést rögzíti; ha később vádemelés/büntetőeljárási fejlemény van, az önálló reported_cases tételként rögzítendő és a recovered_item_id mezőben erre a tételre hivatkozhat.",
    "id": "visszaszerzes-szabolcsi-alma-centrum-2026-12",
-   "updated_at": "2026-12-29T16:09:05+00:00",
-   "first_seen_at": "2026-12-29T16:09:05+00:00"
+   "first_seen_at": "2026-12-29T16:09:05+00:00",
+   "updated_at": "2026-12-29T16:09:05+00:00"
   },
   {
    "additional_sources": [
@@ -2958,6 +2958,48 @@
   {
    "additional_sources": [
     {
+     "name": "Index",
+     "published_date": "2026-12-29",
+     "url": "https://index.hu/belfold/2026/12/29/gattyan-gyorgy-livejasmin-docler-nav-nyomozas/"
+    },
+    {
+     "name": "Economx",
+     "published_date": "2026-12-29",
+     "url": "https://www.economx.hu/vallalatok/2026/12/29/ujraindul-nyomozas-gattyan-gyorgy-erdekeltseg-tobb-tizmilliardos-ugy/"
+    },
+    {
+     "name": "Világgazdaság",
+     "published_date": "2026-12-29",
+     "url": "https://www.vg.hu/kozelet/2026/12/gattyan-gyorgy-ujra-elovettek-a-milliardos-adougyet"
+    },
+    {
+     "name": "Kontroll.hu",
+     "published_date": "2026-12-29",
+     "url": "https://kontroll.hu/belfold/ujraindult-a-nyomozas-gattyan-gyorgy-cegenek-feltetelezett-adocsalasi-ugyeben/"
+    }
+   ],
+   "alleged_amount_huf": 19400000000,
+   "alleged_amount_text": "mintegy 19,4 milliárd forint (a korábbi, 2024-ben lezárt NAV-nyomozás szerinti feltételezett adócsalási összeg)",
+   "confirmed_recovered_huf": 0,
+   "description": "A Legfőbb Ügyészség 2026. december 22-én hatályon kívül helyezte a Gattyán György érdekeltségéhez tartozó cégcsoport (LiveJasmin, Docler-csoport) ellen korábban folyt, mintegy 19,4 milliárd forintos feltételezett adócsalási ügyben a nyomozást megszüntető korábbi határozatot, és a Csongrád-Csanád Megyei Főügyészség irányítása alá rendelte az ügy folytatását. Az indoklás szerint a tényállás korábban nem lett megfelelően tisztázva. A Nemzeti Adó- és Vámhivatal a nyomozást 2024-ben szüntette meg; egy korábbi NAV-nyomozó állítása szerint ez politikai nyomásra történt, amit a hatóságok tagadnak.",
+   "ministry": "Legfőbb Ügyészség (Csongrád-Csanád Megyei Főügyészség irányításával) — ügyészségi döntés egy korábban megszüntetett NAV-nyomozás folytatásáról, nem kormányzati/minisztériumi feljelentés",
+   "recovered_item_id": null,
+   "report_date": "2026-12-22",
+   "report_source": {
+    "name": "Portfolio.hu",
+    "published_date": "2026-12-29",
+    "url": "https://www.portfolio.hu/gazdasag/20261229/ujraindul-a-nyomozas-gattyan-gyorgy-cegcsoportjanak-adougyeben-886089"
+   },
+   "status": "under_investigation",
+   "subject": "Gattyán György cégcsoportja (LiveJasmin / Docler) — adócsalási ügy nyomozásának újraindítása",
+   "verification_notes": "ÚJ TÉTEL (2026-12-30 04:55-ös futás, hirkereso.hu lapszemléjén keresztül azonosítva). Legalább öt független sajtóforrás (Index, Portfolio, Világgazdaság, Economx, Kontroll.hu, Magyar Hang, Szeged365) egyezően számol be a 2026-12-22-i ügyészségi döntésről és a 2026-12-29-i nyilvánosságra kerülésről. Hasonló jellegű eset, mint a korábban rögzített reported-elios-tiborcz-nyomozas-ujrainditas-2026-12 és reported-hid-a-munka-vilagaba-oro-2026-12 tételek (korábban lezárt NAV/ügyészségi nyomozás ügyészségi felülbírálat alapján való újraindítása). Konkrét, az államhoz ténylegesen visszakerült összeg nincs, a nyomozás kezdeti szakaszban van. Nem szerepel a kormany.hu/atlathato/feljelentes hivatalos listáján, mivel ez ügyészségi eljárás, nem kormányzati/minisztériumi feljelentés.",
+   "id": "reported-gattyan-livejasmin-docler-adougy-2026-12",
+   "updated_at": "2026-12-30T05:03:47+00:00",
+   "first_seen_at": "2026-12-30T05:03:47+00:00"
+  },
+  {
+   "additional_sources": [
+    {
      "name": "444.hu",
      "published_date": "2026-10-15",
      "url": "https://444.hu/2026/10/15/300-milliard-forint-aramlott-ki-az-orszagbol-a-gazuzletre-epitett-oriascsalassal-ket-ev-alatt-alig-haladt-elore-a-nyomozas"
@@ -4114,8 +4156,8 @@
    "subject": "Mohácsi árukikötő beruházás — félbehagyott, túldráguló kivitelezés (Platina-Bau Zrt.)",
    "verification_notes": "ÚJ TÉTEL (2026-12-29 15:55-ös futás, hirkereso.hu lapszeméljén keresztül azonosítva). Egyetlen közvetlen sajtóforrásból (NSZO) ismert eddig. A feljelentést Burai Béla, a Változást Akarók Nemzedéke (VAN) önkormányzati képviselője tette 2026 májusában; a Főügyészség szerint minden feljelentést befogadtak, a vizsgálat folyik, de még egyik ügyben sincs gyanúsított. Mohács polgármestere (Pávkovics Gábor, Fidesz) elismeri a hibákat, de tagadja az egyéni haszonszerzést. Ez önkormányzati szintű, nem kormányzati/minisztériumi feljelentés, hasonlóan a reported-sostoi-stadion-fehervar-2026-11 tételhez; nem szerepel a kormany.hu/atlathato/feljelentes hivatalos listáján. Az eredeti (2016-os) beruházás részben EU-finanszírozású (4,75 Mrd Ft, 95%) volt, de a mostani túldrágulás és az állitólagos túlárazás/hiányos teljesítés többnyire későbbi, helyi költségvetési forrásból (hitel/átcsoportosítás) származik. Második, független forrásra vár egy következő futásban.",
    "id": "reported-mohacs-kikoto-platina-bau-2026-12",
-   "updated_at": "2026-12-29T16:09:05+00:00",
-   "first_seen_at": "2026-12-29T16:09:05+00:00"
+   "first_seen_at": "2026-12-29T16:09:05+00:00",
+   "updated_at": "2026-12-29T16:09:05+00:00"
   },
   {
    "additional_sources": [
@@ -4236,12 +4278,12 @@
     "published_date": "2026-10-26",
     "url": "https://444.hu/2026/10/26/a-penzugyminiszterium-feljelentest-tett-nagy-marton-luxusutazasai-miatt"
    },
-   "status": "reported",
+   "status": "under_investigation",
    "subject": "Nagy Márton korábbi nemzetgazdasági miniszter — luxusutazások és külföldi kiküldetések közpénzből",
-   "verification_notes": "ÚJ TÉTEL (2026-11-23 05:59-es futás, WebSearch-en keresztül azonosított, 2026-10-26-i ügy, amely a korábbi futások adattárában még nem szerepelt). A kormany.hu/atlathato/feljelentes hivatalos listáján 2026-11-23-i ellenőrzéskor (az oldal tartalma a 2026-11-13-i, 64 ügyes/4007 Mrd Ft-os állapothoz képest változatlan volt) ez az ügy még NEM szerepel önálló tételként — lehet, hogy a hivatalos oldal még nem frissült ezzel, vagy a Pénzügyminisztérium feljelentése nem minősül a lista szempontjából önálló, nevesített ügynek. A pontos kárösszeg forrásonként eltér: a feljelentésről szóló hír (444.hu, 2026-10-26) 'meghaladja a százmillió forintot' becslést közöl, míg egy korábbi (2026 júliusi) 444.hu-összefoglaló szerint a miniszter és delegációi két év alatt meghaladták a 132 millió forintot szállás- és közlekedési költségekkel; az Economx szerint 2023 és 2026 között 51,9 millió forintot költöttek külföldi szállásokra. Az alleged_amount_huf ezért a korábbi, részletesebb sajtóbecslést (132 M Ft) tükrözi, az alleged_amount_text tartalmazza mindkét adatot. Egyetlen fő forrásból (444.hu) ismert a feljelentés ténye, de a mögötte álló tényfeltárást több független forrás (Telex, HVG, Economx) is megerősítette, ezért status 'reported'. Megkülönböztetendő a korábban rögzített reported-egyeb-miniszteriumi-18ugy-2026 gyűjtőtételben szereplő 'miniszteri delegációs utazások' (4 Mrd Ft, Honvédelmi Minisztérium) és a reported-szijjarto-maganrepulo-2026-09 (Külügyminisztérium) tételektől — ez egy önálló, a korábbi Nemzetgazdasági Minisztérium (Nagy Márton) utazásait érintő, külön feljelentés.",
+   "verification_notes": "FRISSÍTVE 2026-12-30 04:55-ös futás: a kormany.hu/atlathato/feljelentes hivatalos oldal 2026-12-22-i állapota szerint ennél a tételnél (Nemzetgazdasági Minisztérium delegációs utazásai, PM, kb. 100+ M Ft, 2026.10.26) a hatósági állapot immár „nyomozás elrendelve” — a státusz ezért reported-ről under_investigation-re frissítve. Az alleged_amount_huf (132 M Ft) nem változott. (Korábbi megjegyzés megőrizve:) ÚJ TÉTEL (2026-11-23 05:59-es futás, WebSearch-en keresztül azonosított, 2026-10-26-i ügy, amely a korábbi futások adattárában még nem szerepelt). A kormany.hu/atlathato/feljelentes hivatalos listáján 2026-11-23-i ellenőrzéskor (az oldal tartalma a 2026-11-13-i, 64 ügyes/4007 Mrd Ft-os állapothoz képest változatlan volt) ez az ügy még NEM szerepelt önálló tételként. A pontos kárösszeg forrásonként eltér: a feljelentésről szóló hír (444.hu, 2026-10-26) 'meghaladja a százmillió forintot' becslést közöl, míg egy korábbi (2026 júliusi) 444.hu-összefoglaló szerint a miniszter és delegációi két év alatt meghaladták a 132 millió forintot szállás- és közlekedési költségekkel; az Economx szerint 2023 és 2026 között 51,9 millió forintot költöttek külföldi szállásokra. Az alleged_amount_huf ezért a korábbi, részletesebb sajtóbecslést (132 M Ft) tükrözi, az alleged_amount_text tartalmazza mindkét adatot. Egyetlen fő forrásból (444.hu) ismert a feljelentés ténye, de a mögötte álló tényfeltárást több független forrás (Telex, HVG, Economx) is megerősítette. Megkülönböztetendő a korábban rögzített reported-egyeb-miniszteriumi-18ugy-2026 gyűjtőtételben szereplő 'miniszteri delegációs utazások' (4 Mrd Ft, Honvédelmi Minisztérium) és a reported-szijjarto-maganrepulo-2026-09 (Külügyminisztérium) tételektől — ez egy önálló, a korábbi Nemzetgazdasági Minisztérium (Nagy Márton) utazásait érintő, külön feljelentés.",
    "id": "reported-nagy-marton-luxusutazas-2026-10",
    "first_seen_at": "2026-11-23T05:01:40+00:00",
-   "updated_at": "2026-11-23T05:01:40+00:00"
+   "updated_at": "2026-12-30T05:03:47+00:00"
   },
   {
    "additional_sources": [],
@@ -4582,8 +4624,8 @@
    "subject": "Operettszínház átvilágítása — Kiss-B. Atilla főigazgató menesztve",
    "verification_notes": "ÚJ TÉTEL (2026-12-29 15:55-ös futás, hirkereso.hu lapszeméljén keresztül azonosítva). A vizsgálatot (átvilágítás) a minisztérium 2026 szeptember végén rendelte el, Kiss-B. Atilla főigazgatót ekkor felmentették a munkavégzés alól (l. 444.hu, 2026-09-29); a mostani fejlemény a vizsgálat lezárása és a tényleges elbocsátás. A report_date a vizsgálat elrendelésének napjára utal, mivel ez a hivatalos eljárás kezdete; a tényleges elbocsátás 2026-12-29-i hatállyal történt. Büntetőfeljelentésről vagy hatósági (rendőrségi/NAV) eljárásról a cikk nem ír, csak minisztériumi belső átvilágításról és munkajogi következményről, ezért a status 'reported'. Nem szerepel a kormany.hu/atlathato/feljelentes hivatalos listáján. Egyetlen közvetlen forrásból (Economx) ismert eddig a mostani (elbocsátási) fejleményhez; a 444.hu korábbi (szeptemberi) cikke háttérként megerősíti a vizsgálat elrendelését. Második, független forrás a mostani fejleményhez egy következő futásban ellenőrizendő.",
    "id": "reported-operettszinhaz-kiss-b-atilla-2026-12",
-   "updated_at": "2026-12-29T16:09:05+00:00",
-   "first_seen_at": "2026-12-29T16:09:05+00:00"
+   "first_seen_at": "2026-12-29T16:09:05+00:00",
+   "updated_at": "2026-12-29T16:09:05+00:00"
   },
   {
    "additional_sources": [
@@ -5059,8 +5101,8 @@
    "subject": "Belügyminisztérium Tartalom Előkészítő Osztálya — Rétvári Bence választási kampányához kapcsolódó tartalomgyártás",
    "verification_notes": "ÚJ, ÖNÁLLÓ TÉTEL (2026-12-29 15:55-ös futás) — korábban a reported-egyeb-miniszteriumi-18ugy-2026 gyűjtőtételben szerepelt ('pártpropaganda/Tartalom Előkészítő Osztály', 50 M Ft). 2026. december 21-én a Nemzeti Nyomozó Iroda több helyszínen házkutatást és lefoglalást tartott az üggyel kapcsolatban, az érintett Rétvári Bence volt BM-államtitkár és miniszterhelyettes — ez lényegesen túlnő a gyűjtőtétel korábbi, puszta feljelentés-szintű információján, ezért — a Triton/FICSAK-ügyeknél alkalmazott logikával összhangban — önálló tétellé emeltük. Legalább két független sajtóforrás (Telex, Infostart.hu) egyezően számol be a házkutatásról. A kormany.hu/atlathato/feljelentes hivatalos listáján ez a #63-as sorszámú tétel ('Tartalom Előkészítő Osztály', Belügy, 50 M Ft, 2026.07.21-i feljelentés, 'Investigation ordered; searches Dec. 9' — a lista a december 9-i házkutatást jelzi, a sajtó dec. 21-i dátummal számolt be róla, feltehetően a nyilvánosságra kerülés/közlés napjáról). Megkülönböztetendő a reported-retvari-zebegeny-dohanypavilon-2026-12 tételtől (Rétvári-közeli alapítványi hálózat dunakanyari ingatlanjai, NAV-nyomozás) — az egy teljesen más jogi szál és tényállás.",
    "id": "reported-retvari-tartalom-elokeszito-osztaly-2026-12",
-   "updated_at": "2026-12-29T16:09:05+00:00",
-   "first_seen_at": "2026-12-29T16:09:05+00:00"
+   "first_seen_at": "2026-12-29T16:09:05+00:00",
+   "updated_at": "2026-12-29T16:09:05+00:00"
   },
   {
    "additional_sources": [
@@ -5900,278 +5942,284 @@
   }
  ],
  "macro": {
-  "allamadossag_forras": {
-   "as_of_date": "2026-11-30",
-   "name": "Infostart.hu (Pénzügyminisztérium/MTI közlése alapján)",
-   "url": "https://infostart.hu/belfold/2026/12/22/november-vegere-6135-milliard-forintra-nott-a-koltsegvetesi-hiany/amp"
-  },
+  "collected_at": "2026-12-30T05:55:00+01:00",
   "allamadossag_huf": 68051100000000,
-  "collected_at": "2026-12-29T15:55:00+01:00",
+  "allamadossag_forras": {
+   "name": "Infostart.hu (Pénzügyminisztérium/MTI közlése alapján)",
+   "url": "https://infostart.hu/belfold/2026/12/22/november-vegere-6135-milliard-forintra-nott-a-koltsegvetesi-hiany/amp",
+   "as_of_date": "2026-11-30"
+  },
+  "inflacio_havi_szazalek": 0.3,
+  "inflacio_havi_periodus": "2026-11",
+  "inflacio_eves_szazalek": 2.2,
+  "inflacio_eves_periodus": "2026-11",
+  "inflacio_forras": {
+   "name": "Telex (KSH gyorstájékoztató)",
+   "url": "https://telex.hu/gazdasag/2026/12/08/inflacio-2026-november",
+   "publish_date": "2026-12-08"
+  },
+  "inflacio_varhato_eves_szazalek": 1.8,
+  "inflacio_varhato_forras": {
+   "name": "Portfolio.hu (MNB Inflációs jelentése, 2026-ra 1,8% változatlan)",
+   "url": "https://www.portfolio.hu/gazdasag/20260922/itt-az-mnb-uj-elorejelzese-hiaba-a-nemzetkozi-kockazatok-mersekelt-marad-az-idei-inflacio-864484",
+   "publish_date": "2026-09-22",
+   "forecaster": "MNB"
+  },
   "elozo": {
    "allamadossag": {
-    "period": "2026-07-31",
-    "value_huf": 65716000000000
+    "value_huf": 65716000000000,
+    "period": "2026-07-31"
    },
    "inflacio_eves": {
-    "period": "2026-10",
-    "value": 2.2
+    "value": 2.2,
+    "period": "2026-10"
    },
    "inflacio_havi": {
-    "period": "2026-10",
-    "value": 0.3
+    "value": 0.3,
+    "period": "2026-10"
    },
    "inflacio_varhato": {
-    "period": "2026-06 (MNB Inflációs jelentés)",
-    "value": 1.8
+    "value": 1.8,
+    "period": "2026-06 (MNB Inflációs jelentés)"
    }
   },
   "extra_indicators": [
    {
     "key": "gdp_novekedes_eves",
-    "label_en": "GDP growth (year-on-year)",
     "label_hu": "GDP-növekedés (éves)",
-    "note_en": "No new publication this run; unchanged.",
-    "note_hu": "Nem jelent meg új publikáció e futásban, az adat változatlan.",
+    "label_en": "GDP growth (year-on-year)",
+    "value": 1.5,
+    "unit": "%",
     "period": "2026 Q3",
-    "prev_period": "2026 Q2",
     "prev_value": 1.7,
+    "prev_period": "2026 Q2",
     "source": {
      "name": "Telex (KSH, második becslés)",
-     "publish_date": "2026-12-01",
-     "url": "https://telex.hu/gazdasag/2026/12/01/gdp-becsles-harmadik-negyedev-ksh-gazdasag"
+     "url": "https://telex.hu/gazdasag/2026/12/01/gdp-becsles-harmadik-negyedev-ksh-gazdasag",
+     "publish_date": "2026-12-01"
     },
-    "unit": "%",
-    "value": 1.5
+    "note_hu": "Nem jelent meg új publikáció e futásban, az adat változatlan.",
+    "note_en": "No new publication this run; unchanged."
    },
    {
     "key": "munkanelkulisegi_rata",
-    "label_en": "Unemployment rate",
     "label_hu": "Munkanélküliégi ráta",
-    "note_en": "November figure not yet published (expected early January 2027).",
-    "note_hu": "A novemberi adat e futás idején sem jelent meg (KSH-publikáció várhatóan 2027 január elején).",
+    "label_en": "Unemployment rate",
+    "value": 4.4,
+    "unit": "%",
     "period": "2026-10",
-    "prev_period": "2026-09",
     "prev_value": 4.6,
+    "prev_period": "2026-09",
     "source": {
      "name": "Adozona (KSH gyorstájékoztató)",
-     "publish_date": "2026-11-27",
-     "url": "https://adozona.hu/altalanos/KSH_foglalkoztatasi_rata_munkanelkuliseg_ga_QOLIA3"
+     "url": "https://adozona.hu/altalanos/KSH_foglalkoztatasi_rata_munkanelkuliseg_ga_QOLIA3",
+     "publish_date": "2026-11-27"
     },
-    "unit": "%",
-    "value": 4.4
+    "note_hu": "A novemberi adat e futás idején sem jelent meg (KSH-publikáció várhatóan 2027 január elején).",
+    "note_en": "November figure not yet published (expected early January 2027)."
    },
    {
     "key": "foglalkoztatottak",
-    "label_en": "Employed persons (aged 15-74)",
     "label_hu": "Foglalkoztatottak száma (15–74 évesek)",
-    "note_en": null,
-    "note_hu": null,
+    "label_en": "Employed persons (aged 15-74)",
+    "value": 4682,
+    "unit": "ezer fő",
     "period": "2026-10",
-    "prev_period": "2026-09",
     "prev_value": 4661,
+    "prev_period": "2026-09",
     "source": {
      "name": "Adozona (KSH gyorstájékoztató)",
-     "publish_date": "2026-11-27",
-     "url": "https://adozona.hu/altalanos/KSH_foglalkoztatasi_rata_munkanelkuliseg_ga_QOLIA3"
+     "url": "https://adozona.hu/altalanos/KSH_foglalkoztatasi_rata_munkanelkuliseg_ga_QOLIA3",
+     "publish_date": "2026-11-27"
     },
-    "unit": "ezer fő",
-    "value": 4682
+    "note_hu": null,
+    "note_en": null
    },
    {
     "key": "foglalkoztatasi_rata",
-    "label_en": "Employment rate (aged 15-64)",
     "label_hu": "Foglalkoztatási ráta (15–64 évesek)",
-    "note_en": null,
-    "note_hu": null,
+    "label_en": "Employment rate (aged 15-64)",
+    "value": 75.6,
+    "unit": "%",
     "period": "2026 július–szeptember",
-    "prev_period": "2026 június–augusztus",
     "prev_value": 75.4,
+    "prev_period": "2026 június–augusztus",
     "source": {
      "name": "Adozona (KSH gyorstájékoztató)",
-     "publish_date": "2026-10-27",
-     "url": "https://adozona.hu/altalanos/foglalkoztatottak_munkanelkulisegi_rata_DDS7L5"
+     "url": "https://adozona.hu/altalanos/foglalkoztatottak_munkanelkulisegi_rata_DDS7L5",
+     "publish_date": "2026-10-27"
     },
-    "unit": "%",
-    "value": 75.6
+    "note_hu": null,
+    "note_en": null
    },
    {
     "key": "jegybanki_alapkamat",
-    "label_en": "Central bank base rate",
     "label_hu": "Jegybanki alapkamat",
-    "note_en": "Unchanged since the 2026-12-15 rate decision.",
-    "note_hu": "Nem változott a 2026-12-15-i kamatdöntés óta.",
+    "label_en": "Central bank base rate",
+    "value": 5.5,
+    "unit": "%",
     "period": "2026-12-15",
-    "prev_period": "2026-11-17",
     "prev_value": 5.5,
+    "prev_period": "2026-11-17",
     "source": {
      "name": "Telex (MNB Monetáris Tanács döntése)",
-     "publish_date": "2026-12-15",
-     "url": "https://telex.hu/gazdasag/2026/12/15/kamatdontes-monetaris-tanacs-december-jegybanki-alapkamat"
+     "url": "https://telex.hu/gazdasag/2026/12/15/kamatdontes-monetaris-tanacs-december-jegybanki-alapkamat",
+     "publish_date": "2026-12-15"
     },
-    "unit": "%",
-    "value": 5.5
+    "note_hu": "Nem változott a 2026-12-15-i kamatdöntés óta.",
+    "note_en": "Unchanged since the 2026-12-15 rate decision."
    },
    {
     "key": "eur_huf",
-    "label_en": "Official EUR/HUF rate (MNB)",
     "label_hu": "Euró hivatalos árfolyama (MNB)",
-    "note_en": "The official MNB USD/HUF rate on the same day is 342.67.",
-    "note_hu": "A dollár (USD) hivatalos MNB-árfolyama ugyanekkor 342,67 Ft.",
+    "label_en": "Official EUR/HUF rate (MNB)",
+    "value": 365.56,
+    "unit": "Ft/EUR",
     "period": "2026-12-29",
-    "prev_period": "2026-12-23",
     "prev_value": 366.98,
+    "prev_period": "2026-12-23",
     "source": {
      "name": "MNB hivatalos árfolyamok",
-     "publish_date": "2026-12-29",
-     "url": "https://www.mnb.hu/arfolyamok"
+     "url": "https://www.mnb.hu/arfolyamok",
+     "publish_date": "2026-12-29"
     },
-    "unit": "Ft/EUR",
-    "value": 365.56
+    "note_hu": "E futásban nem sikerült megállapítani friss (2026-12-30-i) MNB-fixinget; a legutóbbi ismert (2026-12-29-i) érték maradt érvényben. A dollár (USD) hivatalos MNB-árfolyama ugyanekkor 342,67 Ft.",
+    "note_en": "This run could not confirm a newer (2026-12-30) MNB fixing; the latest known (2026-12-29) value remains in effect."
    },
    {
     "key": "brutto_atlagkereset",
-    "label_en": "Average gross wage",
     "label_hu": "Bruttó átlagkereset",
-    "note_en": null,
-    "note_hu": null,
+    "label_en": "Average gross wage",
+    "value": 737400,
+    "unit": "Ft",
     "period": "2026-09",
-    "prev_period": "2026-08",
     "prev_value": 740600,
+    "prev_period": "2026-08",
     "source": {
      "name": "Adozona (KSH gyorstájékoztató)",
-     "publish_date": "2026-11-18",
-     "url": "https://adozona.hu/altalanos/KSH_atlagkereset_realkereset_gazdasagrss_0KGUPF"
+     "url": "https://adozona.hu/altalanos/KSH_atlagkereset_realkereset_gazdasagrss_0KGUPF",
+     "publish_date": "2026-11-18"
     },
-    "unit": "Ft",
-    "value": 737400
+    "note_hu": null,
+    "note_en": null
    },
    {
     "key": "netto_atlagkereset",
-    "label_en": "Average net wage",
     "label_hu": "Nettó átlagkereset",
-    "note_en": null,
-    "note_hu": null,
+    "label_en": "Average net wage",
+    "value": 517700,
+    "unit": "Ft",
     "period": "2026-09",
-    "prev_period": "2026-08",
     "prev_value": 519900,
+    "prev_period": "2026-08",
     "source": {
      "name": "Adozona (KSH gyorstájékoztató)",
-     "publish_date": "2026-11-18",
-     "url": "https://adozona.hu/altalanos/KSH_atlagkereset_realkereset_gazdasagrss_0KGUPF"
+     "url": "https://adozona.hu/altalanos/KSH_atlagkereset_realkereset_gazdasagrss_0KGUPF",
+     "publish_date": "2026-11-18"
     },
-    "unit": "Ft",
-    "value": 517700
+    "note_hu": null,
+    "note_en": null
    },
    {
     "key": "realkereset_valtozas",
-    "label_en": "Real wage change (year-on-year)",
     "label_hu": "Reálkereset változása (éves)",
-    "note_en": null,
-    "note_hu": null,
+    "label_en": "Real wage change (year-on-year)",
+    "value": 7.3,
+    "unit": "%",
     "period": "2026-09",
-    "prev_period": "2026-08",
     "prev_value": 8.6,
+    "prev_period": "2026-08",
     "source": {
      "name": "Adozona (KSH gyorstájékoztató)",
-     "publish_date": "2026-11-18",
-     "url": "https://adozona.hu/altalanos/KSH_atlagkereset_realkereset_gazdasagrss_0KGUPF"
+     "url": "https://adozona.hu/altalanos/KSH_atlagkereset_realkereset_gazdasagrss_0KGUPF",
+     "publish_date": "2026-11-18"
     },
-    "unit": "%",
-    "value": 7.3
+    "note_hu": null,
+    "note_en": null
    },
    {
     "key": "kozponti_alrendszer_hiany",
-    "label_en": "Central government deficit (year to date)",
     "label_hu": "Központi alrendszer hiánya (év eleje óta)",
-    "note_en": "November's standalone deficit was HUF 672.9 billion, up HUF 270.1 billion year-on-year.",
-    "note_hu": "A novemberi hiány önmagában 672,9 Mrd Ft volt, 270,1 Mrd Ft-tal magasabb az egy évvel korábbinál.",
+    "label_en": "Central government deficit (year to date)",
+    "value": 6135.4,
+    "unit": "Mrd Ft",
     "period": "2026 január–november",
-    "prev_period": "2026 január–október",
     "prev_value": 5462.5,
+    "prev_period": "2026 január–október",
     "source": {
      "name": "Infostart.hu (Pénzügyminisztérium gyorsjelentése)",
-     "publish_date": "2026-12-22",
-     "url": "https://infostart.hu/belfold/2026/12/22/november-vegere-6135-milliard-forintra-nott-a-koltsegvetesi-hiany"
+     "url": "https://infostart.hu/belfold/2026/12/22/november-vegere-6135-milliard-forintra-nott-a-koltsegvetesi-hiany",
+     "publish_date": "2026-12-22"
     },
-    "unit": "Mrd Ft",
-    "value": 6135.4
+    "note_hu": "A novemberi hiány önmagában 672,9 Mrd Ft volt, 270,1 Mrd Ft-tal magasabb az egy évvel korábbinál.",
+    "note_en": "November's standalone deficit was HUF 672.9 billion, up HUF 270.1 billion year-on-year."
    },
    {
     "key": "allamadossag_gdp_arany",
-    "label_en": "Government debt to GDP",
     "label_hu": "Államadósság a GDP arányában",
-    "note_en": null,
-    "note_hu": "A 2026 Q3-i adat e futás idején sem jelent meg megbízhatóan azonosítható formában.",
+    "label_en": "Government debt to GDP",
+    "value": 75.1,
+    "unit": "%",
     "period": "2026-06-30",
-    "prev_period": "2026-03-31",
     "prev_value": 77.9,
+    "prev_period": "2026-03-31",
     "source": {
      "name": "Világgazdaság (MNB pénzügyi számlák)",
-     "publish_date": "2026-09-10",
-     "url": "https://www.vg.hu/vilaggazdasag-magyar-gazdasag/2026/09/allamadossag-hiany-koltsegvetes-karman-andras"
+     "url": "https://www.vg.hu/vilaggazdasag-magyar-gazdasag/2026/09/allamadossag-hiany-koltsegvetes-karman-andras",
+     "publish_date": "2026-09-10"
     },
-    "unit": "%",
-    "value": 75.1
+    "note_hu": "A 2026 Q3-i adat e futás idején sem jelent meg megbízhatóan azonosítható formában.",
+    "note_en": null
    }
   ],
-  "inflacio_eves_periodus": "2026-11",
-  "inflacio_eves_szazalek": 2.2,
-  "inflacio_forras": {
-   "name": "Telex (KSH gyorstájékoztató)",
-   "publish_date": "2026-12-08",
-   "url": "https://telex.hu/gazdasag/2026/12/08/inflacio-2026-november"
-  },
-  "inflacio_havi_periodus": "2026-11",
-  "inflacio_havi_szazalek": 0.3,
-  "inflacio_varhato_eves_szazalek": 1.8,
-  "inflacio_varhato_forras": {
-   "forecaster": "MNB",
-   "name": "Portfolio.hu (MNB Inflációs jelentése, 2026-ra 1,8% változatlan)",
-   "publish_date": "2026-09-22",
-   "url": "https://www.portfolio.hu/gazdasag/20260922/itt-az-mnb-uj-elorejelzese-hiaba-a-nemzetkozi-kockazatok-mersekelt-marad-az-idei-inflacio-864484"
-  },
-  "id": "2026-12-29T15-55"
+  "id": "2026-12-30T05-55"
  },
  "last_run": {
   "errors": [
-   "A 24.hu oldal közvetlen WebFetch-csel nem volt elérhető ('unable to fetch'); a Szabolcsi Alma Centrum-hírt másodlagos forrásokon (HVG, Index, Pénzcentrum) keresztül sikerült megerősíteni.",
-   "A KSH novemberi munkanélküliégi gyorstájékoztatója e futás idején még nem jelent meg (várhatóan 2027 január elején); az októberi (4,4%) adat maradt érvényben.",
-   "Az ÁKK hivatalos statisztikai oldala (akk.hu) ebben a futásban sem volt közvetlenül lekérhető; az államadósság értéke változatlanul a 2026-11-30-i (68 051,1 Mrd Ft) állapotot tükrözi.",
-   "A 'kiegészítő bányájáradék' ügyében az EU Bírósága ítélete nyomán a kormány által visszafizetendő 117,3 Mrd Ft (Index, 2026-12-29) NEM került be az items kollánkcióba, mert ez egy, az államot terhelő kötelezettség/visszatérítés (diszkriminációs adó jogellenes voltának következménye), nem megtakarítás, vagyonvisszaszerzés vagy EU-forrás; nem illik egyik definiált kategóriába sem."
+   "Az MNB hivatalos EUR/HUF fixing 2026-12-30-i értéke nem volt megbízhatóan azonosítható a keresésben; a legutóbbi ismert (2026-12-29, 365,56 Ft/EUR) érték maradt érvényben.",
+   "Az ÁKK (akk.hu) államadósság-adathoz nem került elő újabb, 2026-11-30 utáni hivatalos adat; a legutóbbi (PM-gyorsjelentésen alapuló) érték maradt érvényben.",
+   "A '117 milliárd forintot fizet vissza a kormány' c. hirkereso.hu-s cím mögötti hírt (valószínűleg a kiegészítő bányajáradék EU-bírósági ítélet nyomán történő, cégeknek szóló visszatérítést) azonosítottam, de mivel ez állami KIADÁS (cégeknek való visszafizetés), nem megtakarítás/visszaszerzés/EU-forrás esemény, nem került be az items kollekcióba.",
+   "A Gattyán György-féle adóügy nyomozásának újraindítását (LiveJasmin/Docler, 19,4 Mrd Ft) új reported_cases tételként rögzítettem; későbbi futásban követendő a nyomozás állása."
   ],
   "eu_lost_items_new": 0,
-  "finished_at": "2026-12-29T17:05:00+01:00",
+  "finished_at": "2026-12-30T07:10:00+01:00",
   "items_duplicate": 0,
-  "items_found_total": 7,
+  "items_found_total": 2,
   "items_needs_review": 0,
-  "items_new": 1,
-  "reported_cases_new": 3,
-  "reported_cases_updated": 2,
+  "items_new": 0,
+  "reported_cases_new": 1,
+  "reported_cases_updated": 1,
   "sources_checked": [
-   "kormany.hu/atlathato/feljelentes (hivatalos, WebFetch-csel ellenőrizve: 93 ügy/75 sor, 4081 Mrd Ft, 74,0 Mrd Ft visszatérült, 36 nyomozás — változatlan a 2026-12-22-i állapothoz képest)",
-   "mnvvh.hu/hirek (legfrissebb tétel 2026-12-12, nincs új tétel)",
-   "ugyeszseg.hu/category/hirek/kozponti-nyomozo-fougyeszseg (legfrissebb tétel 2026-12-18, nem releváns külföldi ügy)",
-   "K-Monitor (WebSearch)",
-   "hirkereso.hu (politika/gazdaság lapszemle, két részletben olvasva)",
-   "MNB hivatalos árfolyamok (mnb.hu/arfolyamok)",
-   "444.hu",
+   "kormany.hu/atlathato/feljelentes (93 ügy, 4081 Mrd Ft, 2026-12-22-i állapot — változatlan)",
+   "hirkereso.hu (Politika/Gazdaság lapszemle)",
+   "k-monitor.hu (WebSearch, célzott keresések)",
+   "mnvvh.hu/hirek (legfrissebb tétel 2026-12-12, új konkrét ügyadat nincs)",
+   "ugyeszseg.hu/kategoria/hirek/kozponti-nyomozo-fougyeszseg (legfrissebb tétel 2026-12-18, közpénzt érintő új tétel nincs)",
    "telex.hu",
-   "hvg.hu",
+   "444.hu",
    "index.hu",
-   "24.hu (közvetlen elérés blokkolva, másodlagos forrásokon keresztül azonosítva)",
-   "economx.hu",
    "portfolio.hu",
+   "economx.hu",
+   "vg.hu",
+   "hvg.hu",
    "infostart.hu",
+   "origo.hu",
    "penzcentrum.hu",
    "privatbankar.hu",
-   "adozona.hu",
-   "vg.hu",
-   "KSH/MNB makroadatok (munkanélküliség, bérek, GDP — nincs új publikáció az októberi/szeptemberi adatokhoz képest)"
+   "mfor.hu"
   ],
-  "started_at": "2026-12-29T15:55:00+01:00",
-  "id": "2026-12-29T15-55"
+  "started_at": "2026-12-30T05:55:00+01:00",
+  "id": "2026-12-30T05-55"
  },
  "run_history": [
+  {
+   "finished_at": "2026-12-30T07:10:00+01:00",
+   "started_at": "2026-12-30T05:55:00+01:00",
+   "items_new": 0,
+   "reported_cases_new": 1,
+   "reported_cases_updated": 1,
+   "eu_lost_items_new": 0
+  },
   {
    "finished_at": "2026-12-29T17:05:00+01:00",
    "started_at": "2026-12-29T15:55:00+01:00",
@@ -6963,64 +7011,36 @@
    "reported_cases_new": 0,
    "reported_cases_updated": 0,
    "eu_lost_items_new": 0
-  },
-  {
-   "finished_at": "2026-11-26T17:40:00+01:00",
-   "started_at": "2026-11-26T16:56:00+01:00",
-   "items_new": 0,
-   "reported_cases_new": 0,
-   "reported_cases_updated": 0,
-   "eu_lost_items_new": 0
   }
  ],
  "run_summary": {
-  "run_id": "2026-12-29T16:09:05+00:00",
-  "new": 4,
+  "run_id": "2026-12-30T05:03:47+00:00",
+  "new": 1,
   "modified": 1,
-  "confirmed_only": 1,
-  "touched": 6,
+  "confirmed_only": 0,
+  "touched": 2,
   "pending_review": 3,
   "by_section": {
    "items": {
-    "new": 1,
+    "new": 0,
     "modified": 0,
     "confirmed_only": 0
    },
    "reported_cases": {
-    "new": 3,
+    "new": 1,
     "modified": 1,
-    "confirmed_only": 1
+    "confirmed_only": 0
    }
   },
   "new_ids": [
-   "i:visszaszerzes-szabolcsi-alma-centrum-2026-12",
-   "r:reported-mohacs-kikoto-platina-bau-2026-12",
-   "r:reported-operettszinhaz-kiss-b-atilla-2026-12",
-   "r:reported-retvari-tartalom-elokeszito-osztaly-2026-12"
+   "r:reported-gattyan-livejasmin-docler-adougy-2026-12"
   ],
   "modified_ids": [
-   "r:reported-egyeb-miniszteriumi-18ugy-2026"
+   "r:reported-nagy-marton-luxusutazas-2026-10"
   ],
-  "confirmed_ids": [
-   "r:reported-elios-tiborcz-nyomozas-ujrainditas-2026-12"
-  ]
+  "confirmed_ids": []
  },
  "run_summary_history": [
-  {
-   "run_id": "2026-11-09T16:02:51+00:00",
-   "by_section": {
-    "items": {
-     "new": 1,
-     "modified": 0,
-     "confirmed_only": 0
-    },
-    "reported_cases": {
-     "new": 0,
-     "modified": 0,
-     "confirmed_only": 0
-    }
-   }
-  },
   {
    "run_id": "2026-11-10T05:05:18+00:00",
    "by_section": {
@@ -8503,6 +8523,21 @@
      "new": 3,
      "modified": 1,
      "confirmed_only": 1
+    }
+   }
+  },
+  {
+   "run_id": "2026-12-30T05:03:47+00:00",
+   "by_section": {
+    "items": {
+     "new": 0,
+     "modified": 0,
+     "confirmed_only": 0
+    },
+    "reported_cases": {
+     "new": 1,
+     "modified": 1,
+     "confirmed_only": 0
     }
    }
   }
