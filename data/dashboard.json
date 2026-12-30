@@ -1,6 +1,6 @@
 {
  "schema_version": 1,
- "generated_at": "2026-12-30T11:02:44+00:00",
+ "generated_at": "2026-12-30T15:59:41+00:00",
  "summary": {
   "megtakaritas_verified_huf": 3325590700000,
   "visszaszerzes_verified_huf": 1688934300000,
@@ -6176,14 +6176,13 @@
  },
  "last_run": {
   "errors": [
-   "Az ezen a napon (2026-12-30 11:00 körüli, második napi) futás semmilyen olyan új, hitelesen azonosítható tényt vagy összeget nem talált, amely a korábbi (2026-12-30 05:55-ös, aznap reggeli) futás óta megjelent volna — minden fellelt releváns cikk vagy már szerepel az adattárban, vagy nem felel meg a felvételi szabályoknak.",
-   "A 117,3 milliárd forintos kiegészítő bányajáradék-visszafizetés (Magyar Közlöny, 2026-12-28, EU-bírósági ítélet nyomán) NEM került fel az items közé: ez az állam ÁLTAL fizetett kártérítés külföldi építőanyag-gyártóknak egy korábbi, jogsértőnek ítélt Orbán-kori adó miatt, nem megtakarítás, nem visszaszerzés és nem feljelentett ügy — a felhasználói kategóriák egyikébe sem illeszthető tisztán, ezért csak itt, a run_log-ban jelezve.",
-   "A Szent János Kórház (Budai Traumatológiai Centrum) felújítása körüli, Kunetz Zsombor egészségügyi elemző által feltárt 1703 hibabejelentésről szóló hír (Pénzcentrum, 2026-12-28) nem tartalmaz forintösszeget és formális feljelentést sem jelez, csak az elemző személyes véleményét arról, hogy büntetőjogi következmény járhatna — konkrétum hiányában nem került fel.",
-   "MNB EUR/HUF hivatalos fixing: ebben a futásban sem volt azonosítható 2026-12-29 utáni (azaz 2026-12-30-i) érték; a 2026-12-29-i (365,56 Ft/EUR) maradt érvényben.",
-   "A 'tízmilliárdok ragadtak bent' (Portfolio, 2026-12-30, Demján Sándor Tőkeprogram) és a 'kormány 98 milliárdot talált a fiók mélyén' (mfor.hu, 2026-12-30, Wekerle Plusz lakásprogram budapesti pillérének kiegészítő forrása) cikkek egyike sem minősül tényleges kormányzati megtakarításnak vagy vagyonvisszaszerzésnek a felhasználói szűrési szabály szerint (előbbi fel nem használt állami befektetési keret, utóbbi új, kiegészítő állami kiadás egy lakásprogramhoz), ezért egyik sem került fel."
+   "A kiegészítő bányajáradék 117,3 Mrd Ft-os visszatérítése (Magyar Közlöny, 2026-12-28, EU-bírósági ítélet nyomán) ismét azonosításra került, de — a korábbi (2026-12-29/30-i) futások döntésével összhangban — NEM került fel az items közé: ez állami KIADÁS (jogellenesnek ítélt adó visszafizetése), nem megtakarítás/visszaszerzés/EU-forrás esemény.",
+   "Legalább 10 tematikus WebSearch (megtakarítás, visszaszerzés, feljelentés, EU-forrás érkezés/elvesztés, túlárazás/közbeszerzés, mentelmi jog/nyomozás-eszkaláció, 'pazarlás'-lapszemle, K-Monitor, kormányhatározat/Magyar Közlöny) nem talált a meglévő 50 items / 126 reported_cases tételektől eltérő, új eseményt a 2026-12-30 11:55 óta eltelt (kb. 5 órás) időablakban; minden releváns találat (NKA 5,1 Mrd Ft, bányajáradék, Szerencsejáték Zrt., Matolcsy/Seszták/Tállai-ügyek fejleményei) már korábbi futásokban rögzítve volt.",
+   "Az ÁKK hivatalos statisztikai oldala (akk.hu) ebben a futásban sem volt közvetlenül lekérhető; az államadósság értéke változatlanul a mai (2026-12-30 11:55-ös) macro_snapshot szerinti, 2026-11-30-i (68 051,1 Mrd Ft) állapotot tükrözi, új macro_snapshots dokumentum ezért nem készült ebben a futásban (a mai korábbi futás pillanatképe változatlanul érvényes).",
+   "MNB EUR/HUF hivatalos fixing: ebben a futásban sem volt azonosítható 2026-12-29 utáni érték; a 2026-12-29-i (365,56 Ft/EUR) maradt érvényben."
   ],
   "eu_lost_items_new": 0,
-  "finished_at": "2026-12-30T12:15:00+01:00",
+  "finished_at": "2026-12-30T17:35:00+01:00",
   "items_duplicate": 0,
   "items_found_total": 0,
   "items_needs_review": 0,
@@ -6191,26 +6190,37 @@
   "reported_cases_new": 0,
   "reported_cases_updated": 0,
   "sources_checked": [
-   "kormany.hu/atlathato/feljelentes (2026-12-22-i állapot, változatlan: 93 ügy, 4081 Mrd Ft, 74,0 Mrd Ft visszafizetve)",
-   "mnvvh.hu/hirek",
-   "ugyeszseg.hu/kozponti-nyomozo-fougyeszseg",
-   "k-monitor.hu (WebSearch)",
-   "hirkereso.hu/politika",
-   "hirkereso.hu/gazdasag",
-   "Telex",
+   "kormany.hu/atlathato/feljelentes (WebFetch, hivatalos: 93 ügy, 4081 Mrd Ft, 74,0 Mrd Ft visszatérült, 36 nyomozás — változatlan a 2026-12-22-i állapothoz és a mai korábbi (11:55-ös) futáshoz képest)",
+   "mnvvh.hu/hirek (minden decemberi tétel már az adattárban: Seszták/Tállai/Stofa-ügyek)",
+   "ugyeszseg.hu/category/hirek/kozponti-nyomozo-fougyeszseg (legfrissebb tétel 2026-12-18, Matolcsy-ügy, már rögzítve)",
+   "k-monitor.hu (WebSearch, nincs új azonosítható ügy)",
+   "hirkereso.hu (nem adott közvetlen domain-találatot ebben a futásban)",
+   "telex.hu",
    "444.hu",
-   "Index",
-   "HVG",
-   "Infostart.hu",
-   "Portfolio.hu",
-   "Economx",
-   "Pénzcentrum",
-   "mfor.hu"
+   "hvg.hu",
+   "index.hu",
+   "infostart.hu",
+   "portfolio.hu",
+   "economx.hu",
+   "penzcentrum.hu",
+   "privatbankar.hu",
+   "adozona.hu",
+   "24.hu",
+   "mandiner.hu",
+   "makronom.hu"
   ],
-  "started_at": "2026-12-30T11:00:00+01:00",
-  "id": "2026-12-30T11-55"
+  "started_at": "2026-12-30T16:55:00+01:00",
+  "id": "2026-12-30T16-55"
  },
  "run_history": [
+  {
+   "finished_at": "2026-12-30T17:35:00+01:00",
+   "started_at": "2026-12-30T16:55:00+01:00",
+   "items_new": 0,
+   "reported_cases_new": 0,
+   "reported_cases_updated": 0,
+   "eu_lost_items_new": 0
+  },
   {
    "finished_at": "2026-12-30T12:15:00+01:00",
    "started_at": "2026-12-30T11:00:00+01:00",
@@ -7002,18 +7012,10 @@
    "reported_cases_new": 2,
    "reported_cases_updated": 0,
    "eu_lost_items_new": 0
-  },
-  {
-   "finished_at": "2026-11-27T12:35:00+01:00",
-   "started_at": "2026-11-27T11:55:00+01:00",
-   "items_new": 0,
-   "reported_cases_new": 1,
-   "reported_cases_updated": 1,
-   "eu_lost_items_new": 0
   }
  ],
  "run_summary": {
-  "run_id": "2026-12-30T11:02:44+00:00",
+  "run_id": "2026-12-30T15:59:41+00:00",
   "new": 0,
   "modified": 0,
   "confirmed_only": 0,
@@ -7036,21 +7038,6 @@
   "confirmed_ids": []
  },
  "run_summary_history": [
-  {
-   "run_id": "2026-11-10T11:01:47+00:00",
-   "by_section": {
-    "items": {
-     "new": 0,
-     "modified": 0,
-     "confirmed_only": 0
-    },
-    "reported_cases": {
-     "new": 0,
-     "modified": 0,
-     "confirmed_only": 0
-    }
-   }
-  },
   {
    "run_id": "2026-11-10T16:04:15+00:00",
    "by_section": {
@@ -8523,6 +8510,21 @@
   },
   {
    "run_id": "2026-12-30T11:02:44+00:00",
+   "by_section": {
+    "items": {
+     "new": 0,
+     "modified": 0,
+     "confirmed_only": 0
+    },
+    "reported_cases": {
+     "new": 0,
+     "modified": 0,
+     "confirmed_only": 0
+    }
+   }
+  },
+  {
+   "run_id": "2026-12-30T15:59:41+00:00",
    "by_section": {
     "items": {
      "new": 0,
