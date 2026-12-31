@@ -1,6 +1,6 @@
 {
  "schema_version": 1,
- "generated_at": "2026-12-31T05:00:49+00:00",
+ "generated_at": "2026-12-31T11:00:09+00:00",
  "summary": {
   "megtakaritas_verified_huf": 3325590700000,
   "visszaszerzes_verified_huf": 1688934300000,
@@ -6175,21 +6175,27 @@
   "id": "2026-12-30T11-55"
  },
  "last_run": {
-  "started_at": "2026-12-31T05:55:00+01:00",
-  "finished_at": "2026-12-31T06:20:00+01:00",
-  "items_found_total": 0,
-  "items_new": 0,
+  "errors": [
+   "A kormany.hu hivatalos oldal WebFetch-es kiolvasása szerint a tételes lista 75 egyedi sort tartalmaz, miközben az oldal összesítője 93 ügyet jelez — ezt a korábbi futások sem tudták teljesen feloldani; az összesítő (reported-osszesito-2026-09) számai változatlanok, ezért nem történt frissítés.",
+   "A Kapitány István-féle, hét vállalatnak szóló 3,5 milliárd forintos állami támogatás (Üzletem, 2026-12-31) ÚJ KIADÁS/támogatás, nem megtakarítás/visszaszerzés, ezért nem került fel.",
+   "A MEKH (Energiahivatal) elnökének lemondása (PiacProfit, 24.hu, 2026-12-30/31) nem kapcsolódik megerősítetten korrupciós/elszámoltatási ügyhöz a fellelt forrásokban, ezért nem került fel.",
+   "Az MNB hivatalos EUR/HUF fixingjének 2026-12-30/31-i értéke nem volt megbízhatóan azonosítható; a 2026-12-29-i (365,56 Ft/EUR) érték maradt érvényben a legutóbbi (2026-12-30 11:55-ös) macro_snapshot-ban, új pillanatkép ezért nem készült.",
+   "A KSH novemberi munkanélküliségi gyorstájékoztatója e futás idején sem jelent meg (várhatóan 2027 január elején)."
+  ],
+  "eu_lost_items_new": 0,
+  "finished_at": "2026-12-31T11:45:00Z",
   "items_duplicate": 0,
+  "items_found_total": 0,
   "items_needs_review": 0,
+  "items_new": 0,
   "reported_cases_new": 0,
   "reported_cases_updated": 0,
-  "eu_lost_items_new": 0,
   "sources_checked": [
-   "kormany.hu/atlathato/feljelentes",
-   "mnvvh.hu/hirek",
-   "ugyeszseg.hu/category/hirek/kozponti-nyomozo-fougyeszseg",
-   "hirkereso.hu/gazdasag",
-   "K-Monitor (WebSearch)",
+   "kormany.hu/atlathato/feljelentes (hivatalos: 75 egyedi sor, összesítő szerint 93 ügy, 4081 Mrd Ft, 74,0 Mrd Ft visszatérült/megtakarítva, 36 nyomozás — változatlan a 2026-12-22-i állapothoz és a legutóbbi (2026-12-31 05:55-ös) futáshoz képest)",
+   "mnvvh.hu/hirek (legfrissebb tétel 2026-12-12, nincs új konkrét ügyadat)",
+   "ugyeszseg.hu/category/hirek/kozponti-nyomozo-fougyeszseg (legfrissebb közpénzt érintő tétel változatlanul a Matolcsy-ügyhöz kötődik, nincs új fejlemény)",
+   "K-Monitor (WebSearch, nincs új azonosítható ügy)",
+   "hirkereso.hu/gazdasag (nincs releváns, az adattárban még nem szereplő tétel)",
    "telex.hu",
    "444.hu",
    "hvg.hu",
@@ -6199,18 +6205,21 @@
    "economx.hu",
    "penzcentrum.hu",
    "privatbankar.hu",
-   "adozona.hu",
-   "24.hu",
-   "vg.hu"
+   "vg.hu",
+   "24.hu"
   ],
-  "errors": [
-   "mnvvh.hu ebben a futásban nem volt elérhető (karbantartási hibaüzenet)",
-   "hirkereso.hu/politika 404-es hibát adott",
-   "Nem talált a meglévő adatoktól eltérő, új eseményt a 2026-12-30 17:35 óta eltelt időablakban."
-  ],
-  "id": "2026-12-31T05-55"
+  "started_at": "2026-12-31T10:55:00Z",
+  "id": "2026-12-31T10-55"
  },
  "run_history": [
+  {
+   "finished_at": "2026-12-31T11:45:00Z",
+   "started_at": "2026-12-31T10:55:00Z",
+   "items_new": 0,
+   "reported_cases_new": 0,
+   "reported_cases_updated": 0,
+   "eu_lost_items_new": 0
+  },
   {
    "finished_at": "2026-12-31T06:20:00+01:00",
    "started_at": "2026-12-31T05:55:00+01:00",
@@ -7002,18 +7011,10 @@
    "reported_cases_new": 0,
    "reported_cases_updated": 1,
    "eu_lost_items_new": 0
-  },
-  {
-   "finished_at": "2026-11-28T06:25:00+01:00",
-   "started_at": "2026-11-28T05:56:00+01:00",
-   "items_new": 0,
-   "reported_cases_new": 2,
-   "reported_cases_updated": 0,
-   "eu_lost_items_new": 0
   }
  ],
  "run_summary": {
-  "run_id": "2026-12-31T05:00:49+00:00",
+  "run_id": "2026-12-31T11:00:09+00:00",
   "new": 0,
   "modified": 0,
   "confirmed_only": 0,
@@ -7036,21 +7037,6 @@
   "confirmed_ids": []
  },
  "run_summary_history": [
-  {
-   "run_id": "2026-11-11T05:06:53+00:00",
-   "by_section": {
-    "items": {
-     "new": 0,
-     "modified": 0,
-     "confirmed_only": 0
-    },
-    "reported_cases": {
-     "new": 0,
-     "modified": 0,
-     "confirmed_only": 0
-    }
-   }
-  },
   {
    "run_id": "2026-11-11T11:01:49+00:00",
    "by_section": {
@@ -8523,6 +8509,21 @@
   },
   {
    "run_id": "2026-12-31T05:00:49+00:00",
+   "by_section": {
+    "items": {
+     "new": 0,
+     "modified": 0,
+     "confirmed_only": 0
+    },
+    "reported_cases": {
+     "new": 0,
+     "modified": 0,
+     "confirmed_only": 0
+    }
+   }
+  },
+  {
+   "run_id": "2026-12-31T11:00:09+00:00",
    "by_section": {
     "items": {
      "new": 0,
