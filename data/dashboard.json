@@ -1,6 +1,6 @@
 {
  "schema_version": 1,
- "generated_at": "2026-12-31T16:02:59+00:00",
+ "generated_at": "2027-01-01T05:00:48+00:00",
  "summary": {
   "megtakaritas_verified_huf": 3325590700000,
   "visszaszerzes_verified_huf": 1688934300000,
@@ -5432,8 +5432,8 @@
    "subject": "Volánbusz-ügy — Seszták Miklós volt miniszter és társai vesztegetési ügye",
    "verification_notes": "ÚJ TÉTEL (2026-12-31-es futás). A Volánbusz-ügy (2015-2018 közötti, Seszták Miklós volt nemzeti fejlesztési miniszter és Szivek Norbert, az MNV volt vezérigazgatója elleni vesztegetési ügy) korábbi futásokban nem szerepelt az adattárban, pedig jelentősége (1990 óta az első letartóztatott volt miniszter) miatt kiemelt ügy. Időrend: 2026.09.10 — Jellinek Dániel üzletembert és Szivek Norbertet gyanúsítottként kihallgatták; 2026.09.17 — újabb (harmadik) gyanúsított, akit állítólag kb. 1 Mrd Ft készpénz futárolásával gyanúsítanak; 2026.09.22 — a Legfőbb Ügyészség kezdeményezte Seszták Miklós gyanúsítását, 10-12,6 Mrd Ft-os vesztegetési tétellel; 2026.09.28 — Sesztákot őrizetbe vették; 2026.09.30 — a bíróság elrendelte letartóztatását; 2026.10.30 — újabb letartóztatás az ügyben; 2026.11.23 — a másodfokú bíróság helybenhagyta és 2027.01.30-ig meghosszabbította Seszták letartóztatását. A vesztegetési összeg forrásonként eltér: egyes cikkek 11 Mrd Ft-ot, mások 12,6 Mrd Ft-ot említenek; az alleged_amount_huf a gyakrabban idézett, kerekebb 11 Mrd Ft-ot tükrözi, a pontosítás az alleged_amount_text-ben. Az NVVH 2026.11.13-14-én bejelentette, hogy kétnapos akció során erdőkben elásva, raktárakban és széfekben összesen kb. 5,07 milliárd forintot, 2,66 millió eurót és 1,26 millió dollárt (egyes sajtóhírek szerint összesen kb. 6,5 milliárd forint értékben) találtak; az összeget hatósági letéti számlára (nem közvetlenül a központi költségvetésbe) helyezték, a jogszabályoknak megfelelően. Seszták védője vitatja, hogy a széfben talált pénz az ügyfeléé lenne, és hogy a nyomozók által állított (eredetileg kb. 9 Mrd Ft-os) összeg valós. Mivel az összeg tulajdonjoga vitatott és egyelőre csak bizonyítékként, hatósági letétként van zárolva — nem véglegesen, ténylegesen az államhoz/költségvetéshez visszakerült vagyon —, a confirmed_recovered_huf egyelőre 0 marad; ha a büntetőeljárás során a pénzt jogerősen elkobozzák vagy az állam javára ítélik, egy items/visszaszerzes tételben kell majd rögzíteni és ide, a recovered_item_id mezőbe belinkelni. 2026.12.09-én az NVVH gyanúsítottként hallgatta ki Tállai András volt NAV-vezetőt, volt fideszes országgyűlési képviselőt is, egy KAPCSOLÓDÓ, de ÖNÁLLÓ ügyben (üzletszerű és bűnszövetségben elkövetett vesztegetés elfogadásának gyanúja, egy sportegyesület elnökeként, egy sportszálló-projekt elnyeréséért cserébe) — ez NEM azonos a Volánbusz-üggyel (más tényállás, más projekt), ezért nem került bele ebbe az összegbe; ha a jövőben önálló, megerősíthető összeg derül ki hozzá, külön reported_cases tételként rögzítendő egy következő futásban. Nem szerepel a kormany.hu/atlathato/feljelentes hivatalos listáján, mivel ez a Központi Nyomozó Főügyészség/NVVH önálló büntetőeljárása, nem kormányzati/minisztériumi feljelentés.",
    "id": "reported-sesztak-volanbusz-korrupcio-2026-09",
-   "updated_at": "2026-12-31T16:02:59+00:00",
-   "first_seen_at": "2026-12-31T16:02:59+00:00"
+   "first_seen_at": "2026-12-31T16:02:59+00:00",
+   "updated_at": "2026-12-31T16:02:59+00:00"
   },
   {
    "alleged_amount_huf": null,
@@ -6005,7 +6005,7 @@
    "url": "https://infostart.hu/belfold/2026/12/22/november-vegere-6135-milliard-forintra-nott-a-koltsegvetesi-hiany/amp"
   },
   "allamadossag_huf": 68051100000000,
-  "collected_at": "2026-12-31T16:55:00+01:00",
+  "collected_at": "2027-01-01T05:58:00+01:00",
   "elozo": {
    "allamadossag": {
     "period": "2026-07-31",
@@ -6046,8 +6046,8 @@
     "key": "munkanelkulisegi_rata",
     "label_en": "Unemployment rate",
     "label_hu": "Munkanélküliégi ráta",
-    "note_en": "November figure not yet published (expected early January 2027).",
-    "note_hu": "A novemberi adat e futás idején sem jelent meg (KSH-publikáció várhatóan 2027 január elején).",
+    "note_en": "No new publication this run; unchanged.",
+    "note_hu": "Nem jelent meg új publikáció e futásban, az adat változatlan.",
     "period": "2026-10",
     "prev_period": "2026-09",
     "prev_value": 4.6,
@@ -6114,8 +6114,8 @@
     "key": "eur_huf",
     "label_en": "Official EUR/HUF rate (MNB)",
     "label_hu": "Euró hivatalos árfolyama (MNB)",
-    "note_en": "The official MNB USD rate on the same day was 342.83 HUF.",
-    "note_hu": "A dollár (USD) hivatalos MNB-árfolyama ugyanekkor 342,83 Ft.",
+    "note_en": "No new MNB fixing on 2027-01-01 (bank holiday); last known rate (2026-12-31) unchanged. The official MNB USD rate on that day was 342.83 HUF.",
+    "note_hu": "2027-01-01-jén (munkaszüneti nap) nem jelent meg új MNB-árfolyam; a legutóbbi ismert (2026-12-31-i) árfolyam változatlan. A dollár (USD) hivatalos MNB-árfolyama ugyanekkor 342,83 Ft.",
     "period": "2026-12-31",
     "prev_period": "2026-12-29",
     "prev_value": 365.56,
@@ -6182,8 +6182,8 @@
     "key": "kozponti_alrendszer_hiany",
     "label_en": "Central government deficit (year to date)",
     "label_hu": "Központi alrendszer hiánya (év eleje óta)",
-    "note_en": "November's standalone deficit was HUF 672.9 billion, up HUF 270.1 billion year-on-year.",
-    "note_hu": "A novemberi hiány önmagában 672,9 Mrd Ft volt, 270,1 Mrd Ft-tal magasabb az egy évvel korábbinál.",
+    "note_en": "No new publication this run; unchanged.",
+    "note_hu": "Nem jelent meg új publikáció e futásban, az adat változatlan.",
     "period": "2026 január–november",
     "prev_period": "2026 január–október",
     "prev_value": 5462.5,
@@ -6229,17 +6229,21 @@
    "publish_date": "2026-09-22",
    "url": "https://www.portfolio.hu/gazdasag/20260922/itt-az-mnb-uj-elorejelzese-hiaba-a-nemzetkozi-kockazatok-mersekelt-marad-az-idei-inflacio-864484"
   },
-  "id": "2026-12-31T16-55"
+  "id": "2027-01-01T05-58"
  },
  "last_run": {
   "errors": [
-   "Ez a mai nap harmadik (ütemezett) futása (előzmények: 2026-12-29 05:55-06:35). Legalább 10 tematikus WebSearch (feljelentés, megtakarítás, vagyonvisszaszerzés, EU-forrás érkezés/elvesztés, túlárazás/közbeszerzés, mentelmi jog/nyomozás, K-Monitor) nem talált a meglévő 49 items / 122 reported_cases tételektől eltérő, új eseményt; minden releváns találat (RRF 9,08 Mrd EUR dec. 23, NKA 5,1 Mrd Ft, Operaház, Seszták/Tállai, MKIF-koncesszió, Varga Mihály villa-ügy) már korábbi futásokban rögzítve volt.",
-   "A kormany.hu/atlathato/feljelentes oldal tartalma 2026-12-22 óta változatlan.",
-   "Az ÁKK hivatalos statisztikai oldala (akk.hu) ebben a futásban sem volt közvetlenül lekérhető; az államadósság értéke változatlanul a 2026-12-28 05:55-ös macro_snapshot szerinti, 2026-11-30-i (68 051,1 Mrd Ft) állapotot tükrözi, új macro_snapshots dokumentum ezért nem készült ebben a futásban.",
-   "Nem jelent meg új KSH/MNB publikáció a mai (2026-12-28 05:55-ös) macro_snapshot óta."
+   "A kormany.hu/atlathato/feljelentes hivatalos oldal tartalma (93 ügy, 4081 Mrd Ft) ebben a futásban is a 2026-12-22-i állapotot mutatta — a legutóbbi (2026-12-31 16:55-ös) futás óta nem frissült, ezért nem volt szükség módosításra a reported-osszesito-2026-09 és a kapcsolódó tételeken.",
+   "A KSH 2026. decemberi havi/éves inflációs gyorstájékoztatója ezen a napon (2027-01-01, munkaszüneti nap) még nem jelent meg (a novemberi adat, 2026-12-08, maradt érvényben); a decemberi adat várhatóan 2027. január közepén publikálódik.",
+   "Az ÁKK hivatalos államadósság-adata ebben a futásban sem volt újabb, megbízhatóan azonosítható formában elérhető; a 2026-11-30-i (PM-gyorsjelentésre hivatkozó) állapot maradt érvényben.",
+   "Az MNB hivatalos EUR/HUF fixing 2027-01-01-jén (munkaszüneti nap) nem jelenik meg; a 2026-12-31-i érték maradt érvényben.",
+   "A Telex/HVG/444/Portfolio/Economx/Világgazdaság/Pénzcentrum/Infostart/Privátbankár/mfor/Origo/Népszava 3 napos (2026-12-29 – 2027-01-01) figyelési ablakában talált cikkek mindegyike olyan eseményt írt le, amely már korábban (legkésőbb a 2026-12-31 16:55-ös futásban) rögzítésre került az adattárban (pl. Seszták/Volánbusz-ügy, MNB-Matolcsy-ügy, Varga Mihály villaügye, Rétvári/BM titkosszolgálati feljelentés, Szerencsejáték Zrt., Agrárkamara-tételek, Operaház-bérlet, Dohánypavilon-ügy) — új, korábban nem ismert tény vagy összeg nem került elő.",
+   "A 2026-12-29-i, 117,3 milliárd forintos kiegészítő bányajáradék-visszafizetésről szóló hír (Pénzcentrum) az állam által VÁLLALATOKNAK kifizetett, uniós bírósági ítéleten alapuló visszatérítés, nem állami vagyonvisszaszerzés — a korábbi futások döntésével összhangban nem került fel az items kollekcióba.",
+   "A Gajdos László által 2026-09-30-án bejelentett, 455 millió forintos feljelentés (Portfolio.hu) tartalmilag azonos a már rögzített reported-pmo-p2m-informatika-2026-09 tétellel (p2m Informatika/Consulting, Miniszterelnökség, 455 M Ft, 2026.09.29) — duplikátumként azonosítva, nem került felvételre új tételként.",
+   "168.hu, Demokrata, Direkt36, ÉS, Forbes Magyarország, Hír TV, Jelen, Klubrádió, Magyar Hang, Magyar Hírlap, Magyar Nemzet, Makronóm, Mandiner, Media1, Mérce, MTI, Szabad Európa, Trend FM, Új Egyenlőség, Válasz Online, Partizán, Okoshír, Szeretlek Magyarország: ebben a futásban nem adtak a figyelt ablakba eső, még nem rögzített releváns találatot."
   ],
   "eu_lost_items_new": 0,
-  "finished_at": "2026-12-29T12:15:00+01:00",
+  "finished_at": "2027-01-01T06:10:00+01:00",
   "items_duplicate": 0,
   "items_found_total": 0,
   "items_needs_review": 0,
@@ -6247,26 +6251,96 @@
   "reported_cases_new": 0,
   "reported_cases_updated": 0,
   "sources_checked": [
-   "kormany.hu/atlathato/feljelentes (hivatalos, WebFetch-csel ellerőrizve: 93 ügy, 4081 Mrd Ft, 74,0 Mrd Ft visszatérült, 36 nyomozás — változatlan a 2026-12-22-i állapothoz és a mai korábbi (05:55-ös) futáshoz képest)",
-   "mnvvh.hu/hirek (legfrissebb tétel 2026-12-12, nincs új tétel)",
-   "K-Monitor (WebSearch, nincs új azonosítható ügy)",
+   "kormany.hu/atlathato/feljelentes (93 ügy, 4081 Mrd Ft, 2026-12-22-i állapot — változatlan)",
+   "mnvvh.hu/hirek",
+   "ugyeszseg.hu/category/hirek/kozponti-nyomozo-fougyeszseg/",
+   "k-monitor.hu (WebSearch)",
+   "Telex",
    "444.hu",
-   "telex.hu",
-   "index.hu",
-   "hvg.hu",
-   "economx.hu",
-   "portfolio.hu",
-   "origo.hu",
-   "infostart.hu",
-   "penzcentrum.hu",
-   "privatbankar.hu",
-   "vg.hu",
-   "adozona.hu"
+   "HVG (2026 éves összefoglaló)",
+   "Portfolio.hu",
+   "Index",
+   "Economx",
+   "Világgazdaság",
+   "Pénzcentrum",
+   "Infostart.hu",
+   "Privátbankár.hu",
+   "mfor.hu",
+   "Origo",
+   "Népszava",
+   "Daily News Hungary / Euronews (EU-forrás)",
+   "KSH (WebSearch, nincs új decemberi adat)",
+   "ÁKK (WebSearch, nincs új hivatalos adat)",
+   "MNB (árfolyamok, munkaszüneti nap)"
   ],
-  "started_at": "2026-12-29T11:55:00+01:00",
-  "id": "2026-12-29T11-55"
+  "started_at": "2027-01-01T05:55:00+01:00",
+  "id": "2027-01-01T05-58"
  },
  "run_history": [
+  {
+   "finished_at": "2027-01-01T06:10:00+01:00",
+   "started_at": "2027-01-01T05:55:00+01:00",
+   "items_new": 0,
+   "reported_cases_new": 0,
+   "reported_cases_updated": 0,
+   "eu_lost_items_new": 0
+  },
+  {
+   "finished_at": "2026-12-31T17:10:00Z",
+   "started_at": "2026-12-31T15:55:00Z",
+   "items_new": 0,
+   "reported_cases_new": 1,
+   "reported_cases_updated": 0,
+   "eu_lost_items_new": 0
+  },
+  {
+   "finished_at": "2026-12-31T11:45:00Z",
+   "started_at": "2026-12-31T10:55:00Z",
+   "items_new": 0,
+   "reported_cases_new": 0,
+   "reported_cases_updated": 0,
+   "eu_lost_items_new": 0
+  },
+  {
+   "finished_at": "2026-12-31T06:20:00+01:00",
+   "started_at": "2026-12-31T05:55:00+01:00",
+   "items_new": 0,
+   "reported_cases_new": 0,
+   "reported_cases_updated": 0,
+   "eu_lost_items_new": 0
+  },
+  {
+   "finished_at": "2026-12-30T17:35:00+01:00",
+   "started_at": "2026-12-30T16:55:00+01:00",
+   "items_new": 0,
+   "reported_cases_new": 0,
+   "reported_cases_updated": 0,
+   "eu_lost_items_new": 0
+  },
+  {
+   "finished_at": "2026-12-30T12:15:00+01:00",
+   "started_at": "2026-12-30T11:00:00+01:00",
+   "items_new": 0,
+   "reported_cases_new": 0,
+   "reported_cases_updated": 0,
+   "eu_lost_items_new": 0
+  },
+  {
+   "finished_at": "2026-12-30T07:10:00+01:00",
+   "started_at": "2026-12-30T05:55:00+01:00",
+   "items_new": 0,
+   "reported_cases_new": 1,
+   "reported_cases_updated": 1,
+   "eu_lost_items_new": 0
+  },
+  {
+   "finished_at": "2026-12-29T17:05:00+01:00",
+   "started_at": "2026-12-29T15:55:00+01:00",
+   "items_new": 1,
+   "reported_cases_new": 3,
+   "reported_cases_updated": 2,
+   "eu_lost_items_new": 0
+  },
   {
    "finished_at": "2026-12-29T12:15:00+01:00",
    "started_at": "2026-12-29T11:55:00+01:00",
@@ -7002,78 +7076,14 @@
    "reported_cases_new": 0,
    "reported_cases_updated": 0,
    "eu_lost_items_new": 0
-  },
-  {
-   "finished_at": "2026-11-28T17:30:00+01:00",
-   "started_at": "2026-11-28T16:30:00+01:00",
-   "items_new": 0,
-   "reported_cases_new": 1,
-   "reported_cases_updated": 2,
-   "eu_lost_items_new": 0
-  },
-  {
-   "finished_at": "2026-11-28T12:05:00+01:00",
-   "started_at": "2026-11-28T11:55:00+01:00",
-   "items_new": 0,
-   "reported_cases_new": 0,
-   "reported_cases_updated": 1,
-   "eu_lost_items_new": 0
-  },
-  {
-   "finished_at": "2026-11-28T06:25:00+01:00",
-   "started_at": "2026-11-28T05:56:00+01:00",
-   "items_new": 0,
-   "reported_cases_new": 2,
-   "reported_cases_updated": 0,
-   "eu_lost_items_new": 0
-  },
-  {
-   "finished_at": "2026-11-27T17:10:00+01:00",
-   "started_at": "2026-11-27T16:55:00+01:00",
-   "items_new": 0,
-   "reported_cases_new": 2,
-   "reported_cases_updated": 0,
-   "eu_lost_items_new": 0
-  },
-  {
-   "finished_at": "2026-11-27T12:35:00+01:00",
-   "started_at": "2026-11-27T11:55:00+01:00",
-   "items_new": 0,
-   "reported_cases_new": 1,
-   "reported_cases_updated": 1,
-   "eu_lost_items_new": 0
-  },
-  {
-   "finished_at": "2026-11-27T12:10:00+01:00",
-   "started_at": "2026-11-27T11:30:00+01:00",
-   "items_new": 0,
-   "reported_cases_new": 0,
-   "reported_cases_updated": 0,
-   "eu_lost_items_new": 0
-  },
-  {
-   "finished_at": "2026-11-26T17:40:00+01:00",
-   "started_at": "2026-11-26T16:56:00+01:00",
-   "items_new": 0,
-   "reported_cases_new": 0,
-   "reported_cases_updated": 0,
-   "eu_lost_items_new": 0
-  },
-  {
-   "finished_at": "2026-11-26T12:40:00+01:00",
-   "started_at": "2026-11-26T11:55:00+01:00",
-   "items_new": 0,
-   "reported_cases_new": 0,
-   "reported_cases_updated": 0,
-   "eu_lost_items_new": 0
   }
  ],
  "run_summary": {
-  "run_id": "2026-12-31T16:02:59+00:00",
-  "new": 1,
+  "run_id": "2027-01-01T05:00:48+00:00",
+  "new": 0,
   "modified": 0,
   "confirmed_only": 0,
-  "touched": 1,
+  "touched": 0,
   "pending_review": 3,
   "by_section": {
    "items": {
@@ -7082,33 +7092,16 @@
     "confirmed_only": 0
    },
    "reported_cases": {
-    "new": 1,
+    "new": 0,
     "modified": 0,
     "confirmed_only": 0
    }
   },
-  "new_ids": [
-   "r:reported-sesztak-volanbusz-korrupcio-2026-09"
-  ],
+  "new_ids": [],
   "modified_ids": [],
   "confirmed_ids": []
  },
  "run_summary_history": [
-  {
-   "run_id": "2026-11-11T16:00:55+00:00",
-   "by_section": {
-    "items": {
-     "new": 0,
-     "modified": 0,
-     "confirmed_only": 0
-    },
-    "reported_cases": {
-     "new": 0,
-     "modified": 0,
-     "confirmed_only": 0
-    }
-   }
-  },
   {
    "run_id": "2026-11-12T05:03:02+00:00",
    "by_section": {
@@ -8589,6 +8582,21 @@
     },
     "reported_cases": {
      "new": 1,
+     "modified": 0,
+     "confirmed_only": 0
+    }
+   }
+  },
+  {
+   "run_id": "2027-01-01T05:00:48+00:00",
+   "by_section": {
+    "items": {
+     "new": 0,
+     "modified": 0,
+     "confirmed_only": 0
+    },
+    "reported_cases": {
+     "new": 0,
      "modified": 0,
      "confirmed_only": 0
     }
