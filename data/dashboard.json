@@ -1,12 +1,12 @@
 {
  "schema_version": 1,
- "generated_at": "2027-01-01T05:00:48+00:00",
+ "generated_at": "2027-01-01T11:02:31+00:00",
  "summary": {
   "megtakaritas_verified_huf": 3325590700000,
   "visszaszerzes_verified_huf": 1688934300000,
   "eu_forras_verified_huf": 8253210000000,
   "eu_forras_lost_huf": 730000000000,
-  "items_count": 49,
+  "items_count": 50,
   "reported_cases_count": 127
  },
  "items": [
@@ -628,6 +628,28 @@
    "id": "megtakaritas-kamatkiadas-csokkenes-forintarfolyam-2026-q3",
    "first_seen_at": "2026-10-05T15:07:04+00:00",
    "updated_at": "2026-12-28T05:02:05+00:00"
+  },
+  {
+   "additional_sources": [],
+   "amount_huf": null,
+   "amount_text": "Az egyedi vagy összesített forintösszeg a cikkben nincs megadva.",
+   "category": "megtakaritas",
+   "collected_at": "2027-01-01T10:55:00+01:00",
+   "currency_note": null,
+   "dedup_key": "megtakaritas|kilenc vallalati beruhazasi tamogatas visszavonasa magyar kozlony|0",
+   "description": "A kormány a 2026. december 30-i Magyar Közlönyben megjelent döntésével kilenc, a korábbi kormány által feltételesen odaítélt, vissza nem térítendő vállalati beruházási támogatást vont vissza, arra hivatkozva, hogy a projektek nem illeszkednek Magyarország gazdaságfejlesztési stratégiájába. Az érintett cégek és projektek: MBH Bank (társadalmi árérzékenységi kutatás), Kartonpack Dobozipari Zrt. (Nyíregyháza, papír csomagolóanyag-gyártás), Alba-Zöchling Kft. (Székesfehérvár, raktárbővítés), Alpine Európai Elektronikai Ipari Kft. (Biatorbágy, autóipari elektronikai kapacitásbővítés), BBCA Biokémiai Zrt. (Szolnok, citromsavgyártás), BC GEN Hungary Kft. (Salgótarján, akkumulátorcella-biztonsági kupak gyártás bővítése), DS Smith Packaging Hungary Kft. (Füzesabony, Győr, Nagykáta, csomagolóanyag-kapacitásbővítés), NNG Szoftverfejlesztő Kft. (Budapest, navigációs platform K+F), SFS Group Hungary Kft. (Jánossomorja, orvostechnikai kapacitásbővítés és napelemtelepítés).",
+   "duplicate_of": null,
+   "event_date": "2026-12-30",
+   "from_whom": null,
+   "source_name": "HVG",
+   "source_published_date": "2026-12-30",
+   "source_url": "https://hvg.hu/gazdasag/20261230_allami-tamogatasok-magyar-kozlony",
+   "status": "needs_review",
+   "subject": "Kilenc, korábban feltételesen odaítélt vállalati beruházási támogatás visszavonása",
+   "verification_notes": "ÚJ TÉTEL (2027-01-01 10:55-ös futás, a 2026-12-31 16:55-ös futás run_log-jában már jelzett, akkor még nem azonosított hirkereso.hu-s találat nyomán azonosítva és megerősítve). Egyetlen közvetlen sajtóforrásból (HVG, 2026-12-30, a Magyar Közlönyre hivatkozva) ismert eddig; az eredeti Magyar Közlöny-rendelet száma és az egyes (vagy összesített) forintösszegek a cikkből nem derülnek ki, ezért amount_huf null és a státusz needs_review. Mivel a támogatások korábban csak feltételesen voltak odaítélve és kifizetésük nem történt meg, a visszavonás meg nem valósult kiadásnak (megtakarításnak) minősül, hasonlóan a kormany.hu hivatalos 'meg nem valósult kiadás' tételeihez. Második, független forrásra és a pontos összeg(ek) azonosítására egy következő futásban van szükség; ha megerősítésre kerül (második sajtóforrás vagy a Magyar Közlöny pontos szövege), a státusz verified-re és az amount_huf a pontos összegre frissíthető.",
+   "id": "megtakaritas-kilenc-beruhazasi-tamogatas-visszavonas-2026-12",
+   "updated_at": "2027-01-01T11:02:31+00:00",
+   "first_seen_at": "2027-01-01T11:02:31+00:00"
   },
   {
    "additional_sources": [
@@ -3915,10 +3937,10 @@
    },
    "status": "under_investigation",
    "subject": "Merkely Béla fia cégének (KinaviX Kft.) állami támogatásai",
-   "verification_notes": "FRISSÍTVE 2026-12-08 16:56-os futás: Merkely Béla 2026. november 5-én bejelentette lemondását a Semmelweis Egyetem rektori posztjáról, a kuratóriummal kialakult bizalmi válságra hivatkozva; 2027. január 1-jén távozik a posztról (Eduline, 444.hu, 2026-11-05). Egy 2026-12-02-i Eduline-cikk szerint az egyetem elszámolása alapján Merkely 2025-ben havi átlagban kb. 452 órát (napi kb. 15 órát, hétvége és szabadnap nélkül) dolgozott papíron három, közpénzből finanszírozott pozíciójában; 2025-ös bruttó jövedelme 225,5 millió forint volt, amelyből 2026-ban 16,22 millió forintot visszafizetett, így a nettósított bruttó összeg 209,3 millió forint (havi átlagban kb. 17,4 millió forint) volt. Ez új, a KinaviX-támogatástól (a fia cégének nyújtott, kb. 600 millió forintos állami támogatás) elkülönülő, saját munkaidő-elszámolási/összeférhetetlenségi szál, de ugyanazon rendőrségi (2026 szeptemberi) hűtlen kezelési gyanú vizsgálatának tágabb hátteréhez tartozik. Az alleged_amount_huf (600 M Ft) és a confirmed_recovered_huf (0) nem változott; a status (under_investigation) is marad.",
+   "verification_notes": "FRISSÍTVE 2027-01-01 10:55-ös futás: a Semmelweis Egyetem fenntartója (NEOA) kuratóriuma 2026. december 31-én lezárta a Merkely Béla elleni munkajogi vizsgálatot (amelyre december 8-án, a vizsgálat idejére a rektori feladatok alóli mentesítéssel került sor): megállapította, hogy Merkely Béla megszegte munkaviszonyából eredő kötelezettségeit, mert két hozzátartozója (köztük fia, Merkely Gergő, a KinaviX Kft. tulajdonosa) egyetemi foglalkoztatásakor nem jelentette be haladéktalanul az összeférhetetlenséget, és saját érintettsége ellenére, hatáskör hiányában hozott munkáltatói döntéseket. Mivel rektori megbízatása időközben véget ért, az egyetem írásbeli figyelmeztetéstől eltekintett, a korábbi felfüggesztést megszüntette. A fenntartó ezzel párhuzamosan egy teljesen új, egyelőre részletezetlen okú vizsgálatot is elrendelt Merkely ellen. Legalább hét független forrás (HVG, Portfolio, Origo, mfor.hu, Contextus, Zsaruhírek, budapestkornyeke.hu) egyezően számol be 2026-12-31/2027-01-01-i dátummal. Ez eljárási fejlemény (munkajogi, nem büntetőjogi megállapítás); az alleged_amount_huf (600 M Ft, KinaviX-támogatás) és a confirmed_recovered_huf (0) nem változott, a büntetőeljárás (hűtlen kezelés gyanúja, 2026 szeptember óta) a KinaviX-ügyben külön, változatlanul folyik. (Korábbi megjegyzések megőrizve, l. előző verzió.)",
    "id": "reported-merkely-kinavix-2026-09",
    "first_seen_at": "2026-09-28T15:02:40+00:00",
-   "updated_at": "2026-12-10T05:02:12+00:00"
+   "updated_at": "2027-01-01T11:02:31+00:00"
   },
   {
    "additional_sources": [],
@@ -6233,50 +6255,50 @@
  },
  "last_run": {
   "errors": [
-   "A kormany.hu/atlathato/feljelentes hivatalos oldal tartalma (93 ügy, 4081 Mrd Ft) ebben a futásban is a 2026-12-22-i állapotot mutatta — a legutóbbi (2026-12-31 16:55-ös) futás óta nem frissült, ezért nem volt szükség módosításra a reported-osszesito-2026-09 és a kapcsolódó tételeken.",
-   "A KSH 2026. decemberi havi/éves inflációs gyorstájékoztatója ezen a napon (2027-01-01, munkaszüneti nap) még nem jelent meg (a novemberi adat, 2026-12-08, maradt érvényben); a decemberi adat várhatóan 2027. január közepén publikálódik.",
-   "Az ÁKK hivatalos államadósság-adata ebben a futásban sem volt újabb, megbízhatóan azonosítható formában elérhető; a 2026-11-30-i (PM-gyorsjelentésre hivatkozó) állapot maradt érvényben.",
-   "Az MNB hivatalos EUR/HUF fixing 2027-01-01-jén (munkaszüneti nap) nem jelenik meg; a 2026-12-31-i érték maradt érvényben.",
-   "A Telex/HVG/444/Portfolio/Economx/Világgazdaság/Pénzcentrum/Infostart/Privátbankár/mfor/Origo/Népszava 3 napos (2026-12-29 – 2027-01-01) figyelési ablakában talált cikkek mindegyike olyan eseményt írt le, amely már korábban (legkésőbb a 2026-12-31 16:55-ös futásban) rögzítésre került az adattárban (pl. Seszták/Volánbusz-ügy, MNB-Matolcsy-ügy, Varga Mihály villaügye, Rétvári/BM titkosszolgálati feljelentés, Szerencsejáték Zrt., Agrárkamara-tételek, Operaház-bérlet, Dohánypavilon-ügy) — új, korábban nem ismert tény vagy összeg nem került elő.",
-   "A 2026-12-29-i, 117,3 milliárd forintos kiegészítő bányajáradék-visszafizetésről szóló hír (Pénzcentrum) az állam által VÁLLALATOKNAK kifizetett, uniós bírósági ítéleten alapuló visszatérítés, nem állami vagyonvisszaszerzés — a korábbi futások döntésével összhangban nem került fel az items kollekcióba.",
-   "A Gajdos László által 2026-09-30-án bejelentett, 455 millió forintos feljelentés (Portfolio.hu) tartalmilag azonos a már rögzített reported-pmo-p2m-informatika-2026-09 tétellel (p2m Informatika/Consulting, Miniszterelnökség, 455 M Ft, 2026.09.29) — duplikátumként azonosítva, nem került felvételre új tételként.",
+   "A 2026-12-30-i Magyar Közlönyben megjelent, kilenc vállalati beruházási támogatást visszavonó kormányrendelet pontos száma és az egyes/összesített forintösszegek a HVG cikkéből nem derülnek ki; a Magyar Közlöny eredeti szövegét közvetlenül nem sikerült elérni ebben a futásban. Az items/megtakaritas-kilenc-beruhazasi-tamogatas-visszavonas-2026-12 tétel emiatt needs_review státuszban, amount_huf nélkül került fel — egy következő futásban pontosítandó.",
+   "A KSH 2026. decemberi havi/éves inflációs gyorstájékoztatója ezen a napon (munkaszüneti nap) még nem jelent meg; a novemberi adat maradt érvényben, új macro_snapshots dokumentum ezért nem készült.",
+   "Az ÁKK hivatalos államadósság-adata és az MNB EUR/HUF hivatalos fixingje sem frissült (utóbbi munkaszüneti nap miatt); a legutóbbi (2027-01-01 05:58-as) macro_snapshot maradt érvényben.",
    "168.hu, Demokrata, Direkt36, ÉS, Forbes Magyarország, Hír TV, Jelen, Klubrádió, Magyar Hang, Magyar Hírlap, Magyar Nemzet, Makronóm, Mandiner, Media1, Mérce, MTI, Szabad Európa, Trend FM, Új Egyenlőség, Válasz Online, Partizán, Okoshír, Szeretlek Magyarország: ebben a futásban nem adtak a figyelt ablakba eső, még nem rögzített releváns találatot."
   ],
   "eu_lost_items_new": 0,
-  "finished_at": "2027-01-01T06:10:00+01:00",
+  "finished_at": "2027-01-01T11:20:00+01:00",
   "items_duplicate": 0,
-  "items_found_total": 0,
-  "items_needs_review": 0,
-  "items_new": 0,
+  "items_found_total": 1,
+  "items_needs_review": 1,
+  "items_new": 1,
   "reported_cases_new": 0,
-  "reported_cases_updated": 0,
+  "reported_cases_updated": 1,
   "sources_checked": [
-   "kormany.hu/atlathato/feljelentes (93 ügy, 4081 Mrd Ft, 2026-12-22-i állapot — változatlan)",
-   "mnvvh.hu/hirek",
-   "ugyeszseg.hu/category/hirek/kozponti-nyomozo-fougyeszseg/",
-   "k-monitor.hu (WebSearch)",
-   "Telex",
+   "kormany.hu/atlathato/feljelentes (93 ügy, 4081 Mrd Ft, 74,0 Mrd Ft visszatérült, 36 nyomozás — változatlan a 2026-12-22-i állapothoz képest)",
+   "mnvvh.hu/hirek (legfrissebb tétel 2026-12-12, nincs új konkrét ügyadat)",
+   "ugyeszseg.hu/category/hirek/kozponti-nyomozo-fougyeszseg (legfrissebb közpénzt érintő tétel 2026-11-19, Matolcsy-ügy, már rögzítve)",
+   "k-monitor.hu (WebSearch, nincs új azonosítható ügy)",
+   "hirkereso.hu/gazdasag (a Merkely Béla-ügyet és a kilenc beruházási támogatás visszavonását innen azonosítottuk)",
+   "HVG",
    "444.hu",
-   "HVG (2026 éves összefoglaló)",
-   "Portfolio.hu",
+   "Telex",
    "Index",
+   "Portfolio.hu",
    "Economx",
+   "Infostart.hu",
    "Világgazdaság",
    "Pénzcentrum",
-   "Infostart.hu",
    "Privátbankár.hu",
-   "mfor.hu",
    "Origo",
-   "Népszava",
-   "Daily News Hungary / Euronews (EU-forrás)",
-   "KSH (WebSearch, nincs új decemberi adat)",
-   "ÁKK (WebSearch, nincs új hivatalos adat)",
-   "MNB (árfolyamok, munkaszüneti nap)"
+   "Adozona.hu"
   ],
-  "started_at": "2027-01-01T05:55:00+01:00",
-  "id": "2027-01-01T05-58"
+  "started_at": "2027-01-01T10:55:00+01:00",
+  "id": "2027-01-01T10-55"
  },
  "run_history": [
+  {
+   "finished_at": "2027-01-01T11:20:00+01:00",
+   "started_at": "2027-01-01T10:55:00+01:00",
+   "items_new": 1,
+   "reported_cases_new": 0,
+   "reported_cases_updated": 1,
+   "eu_lost_items_new": 0
+  },
   {
    "finished_at": "2027-01-01T06:10:00+01:00",
    "started_at": "2027-01-01T05:55:00+01:00",
@@ -7068,23 +7090,15 @@
    "reported_cases_new": 0,
    "reported_cases_updated": 0,
    "eu_lost_items_new": 0
-  },
-  {
-   "finished_at": "2026-11-29T05:58:00+01:00",
-   "started_at": "2026-11-29T05:55:00+01:00",
-   "items_new": 0,
-   "reported_cases_new": 0,
-   "reported_cases_updated": 0,
-   "eu_lost_items_new": 0
   }
  ],
  "run_summary": {
-  "run_id": "2027-01-01T05:00:48+00:00",
+  "run_id": "2027-01-01T11:02:31+00:00",
   "new": 0,
   "modified": 0,
-  "confirmed_only": 0,
-  "touched": 0,
-  "pending_review": 3,
+  "confirmed_only": 1,
+  "touched": 1,
+  "pending_review": 4,
   "by_section": {
    "items": {
     "new": 0,
@@ -7094,29 +7108,16 @@
    "reported_cases": {
     "new": 0,
     "modified": 0,
-    "confirmed_only": 0
+    "confirmed_only": 1
    }
   },
   "new_ids": [],
   "modified_ids": [],
-  "confirmed_ids": []
+  "confirmed_ids": [
+   "r:reported-merkely-kinavix-2026-09"
+  ]
  },
  "run_summary_history": [
-  {
-   "run_id": "2026-11-12T05:03:02+00:00",
-   "by_section": {
-    "items": {
-     "new": 0,
-     "modified": 0,
-     "confirmed_only": 0
-    },
-    "reported_cases": {
-     "new": 0,
-     "modified": 0,
-     "confirmed_only": 0
-    }
-   }
-  },
   {
    "run_id": "2026-11-12T11:00:59+00:00",
    "by_section": {
@@ -8599,6 +8600,21 @@
      "new": 0,
      "modified": 0,
      "confirmed_only": 0
+    }
+   }
+  },
+  {
+   "run_id": "2027-01-01T11:02:31+00:00",
+   "by_section": {
+    "items": {
+     "new": 0,
+     "modified": 0,
+     "confirmed_only": 0
+    },
+    "reported_cases": {
+     "new": 0,
+     "modified": 0,
+     "confirmed_only": 1
     }
    }
   }
