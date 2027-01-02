@@ -1,6 +1,6 @@
 {
  "schema_version": 1,
- "generated_at": "2027-01-01T16:00:40+00:00",
+ "generated_at": "2027-01-02T04:58:58+00:00",
  "summary": {
   "megtakaritas_verified_huf": 3325590700000,
   "visszaszerzes_verified_huf": 1688934300000,
@@ -2474,8 +2474,8 @@
    "subject": "Dolomit Kft. (Orbán Győző bányavállalata) — kőszállítás túlárazása a V-Híd számára",
    "verification_notes": "ÚJ TÉTEL (2027-01-01 16:55-ös futás, WebSearch útján azonosított, korábbi — 2026 júniusi/augusztusi — ügy, amely a korábbi futások adattárában még nem szerepelt). Legalább négy független forrás (444.hu, Economx, Telex/Direkt36, HVG) foglalkozott az üggyel 2026 júniusa és októbere között. Hadházy Ákos (akkor még országgyűlési képviselő) 2026-06-03 körül tett feljelentést hűtlen kezelés gyanújával, azt állítva, hogy a Dolomit Kft. a piaci árnál 60-70%-kal drágábban számlázott a V-Híd Zrt. felé, állami útépítési projektekhez (M1-es bővítés, Budapest-Belgrád vasút). A Budapesti Rendőr-főkapitányság 2026 augusztus végén megerősítette a nyomozás tényét. Egy korábbi, dátum nélküli HVG-közlés szerint a rendőrség megállapította, hogy önmagában nem bűncselekmény, ha egy cég a konkurenciánál drágábban kínál terméket — nem egyértelmű, hogy ez a megállapítás a mostani (augusztusi) nyomozást zárta-e le, ezért a status továbbra is under_investigation, nem dismissed; egy következő futásban érdemes tisztázni a nyomozás jelenlegi állását. Konkrét, hatóság által megerősített kárösszeg nincs, csak a cég árbevételi adatai; a confirmed_recovered_huf 0. Nem szerepel a kormany.hu/atlathato/feljelentes hivatalos listáján, mivel ez magánszemély (Hadházy Ákos)/Transparency International feljelentésére indult rendőrségi eljárás, nem kormányzati/minisztériumi feljelentés.",
    "id": "reported-dolomit-vhid-orban-gyozo-2026-06",
-   "updated_at": "2027-01-01T16:00:40+00:00",
-   "first_seen_at": "2027-01-01T16:00:40+00:00"
+   "first_seen_at": "2027-01-01T16:00:40+00:00",
+   "updated_at": "2027-01-01T16:00:40+00:00"
   },
   {
    "additional_sources": [
@@ -6292,849 +6292,849 @@
  },
  "last_run": {
   "errors": [
-   "A legutóbbi (2027-01-01 10:55–11:20-as) futás óta eltelt kb. 5,5 órában a figyelt portálok egyike sem adott új, korábban nem ismert tényt vagy összeget a megtakarítás/visszaszerzés/EU-forrás/elveszett EU-forrás kategóriákban.",
-   "A kormany.hu/atlathato/feljelentes oldal tartalma (93 ügy, 4081 Mrd Ft) ebben a futásban is a 2026-12-22-i állapotot mutatta, ezért a reported-osszesito-2026-09 tétel nem igényelt frissítést.",
-   "A KSH decemberi havi/éves inflációs gyorstájékoztatója és az MNB EUR/HUF fixingje munkaszüneti nap miatt nem frissült; az ÁKK hivatalos államadósság-adata sem volt újabb formában elérhető — a macro_snapshots dokumentum ezért a legutóbbi (2027-01-01 05:58-as) snapshot adatait vitte át változatlanul, új időbélyeggel.",
-   "168.hu, Demokrata, Direkt36 (önálló portálként), ÉS, Forbes Magyarország, Hír TV, Jelen, Klubrádió, Magyar Hang, Magyar Hírlap, Magyar Nemzet, Makronóm, Mandiner, Media1, Mérce, MTI, Szabad Európa, Trend FM, Új Egyenlőség, Válasz Online, Partizán, Okoshír, Szeretlek Magyarország, ugyeszseg.hu: ebben a futásban nem adtak a figyelt ablakba eső, még nem rögzített releváns találatot."
+   "Nem találtunk az elmúlt 1-3 napból (2026-11-25/26) olyan új, konkrét megtakarítási/visszaszerzési/EU-forrás eseményt, amely az items kollekcióba kerülhetett volna — a vonatkozó keresések (túlárazás, spórolás, EU-forrás érkezés/elvesztés) csak korábbi (október-november eleji), már rögzített ügyekre vagy általános költségvetési/tervezési hírekre vezettek.",
+   "Az ÁKK hivatalos statisztikai oldala (akk.hu) ebben a futásban sem volt közvetlenül lekérhető; az államadósság értéke változatlanul a 2026-07-31-i (Magyar Nemzet/ÁKK-adatra hivatkozó) állapotot tükrözi.",
+   "Nem található megbízható, 2026-11-25/26-i újabb MNB EUR/HUF hivatalos fixing; a 2026-11-24-i (369,57 Ft/EUR) állapot maradt érvényben.",
+   "A Boldog István-ügy (TOP-pályázatok manipulálása, elsőfokú ítélet) és az Orbán Viktor külföldi meccsnézéseinek 280+ millió forintos adatfeltárása (444.hu, 2026-11-18) ellenőrizve: az első már szerepel az adattárban változatlan állapottal, a második pusztán sajtó-adatfeltárás, formális feljelentés vagy hatósági eljárás nélkül, ezért nem került be sem az items, sem a reported_cases kollekcióba."
   ],
   "eu_lost_items_new": 0,
-  "finished_at": "2027-01-01T17:10:00+01:00",
+  "finished_at": "2026-11-26T06:15:00+01:00",
   "items_duplicate": 0,
-  "items_found_total": 1,
+  "items_found_total": 0,
   "items_needs_review": 0,
   "items_new": 0,
-  "reported_cases_new": 1,
-  "reported_cases_updated": 0,
+  "reported_cases_new": 2,
+  "reported_cases_updated": 1,
   "sources_checked": [
-   "kormany.hu/atlathato/feljelentes (93 ügy, 4081 Mrd Ft, 74,0 Mrd Ft visszatérült, 36 nyomozás — változatlan a 2026-12-22-i állapothoz képest)",
-   "mnvvh.hu/hirek (legfrissebb tétel változatlanul 2026-12-12, nincs új adat)",
-   "k-monitor.hu (WebSearch, nincs új azonosítható ügy)",
-   "Telex",
+   "kormany.hu/atlathato/feljelentes",
+   "mnvvh.hu/hirek",
+   "ugyeszseg.hu/kozponti-nyomozo-fougyeszseg",
+   "hirkereso.hu",
    "444.hu",
+   "Telex",
    "HVG",
-   "Portfolio.hu",
    "Index",
+   "Portfolio.hu",
    "Economx",
-   "Világgazdaság",
-   "Pénzcentrum",
+   "Magyar Hírlap",
+   "Átlátszó",
    "Infostart.hu",
    "Privátbankár.hu",
-   "Origo",
-   "Adozona.hu",
-   "Direkt36 (444/Telex-en keresztül)",
-   "Daily News Hungary"
+   "Pénzcentrum",
+   "Euronews",
+   "mfor.hu"
   ],
-  "started_at": "2027-01-01T16:55:00+01:00",
-  "id": "2027-01-01T16-55"
+  "started_at": "2026-11-26T05:55:00+01:00",
+  "id": "2026-11-26T05-59"
  },
  "run_history": [
   {
-   "finished_at": "2027-01-01T17:10:00+01:00",
-   "started_at": "2027-01-01T16:55:00+01:00",
-   "items_new": 0,
-   "reported_cases_new": 1,
-   "reported_cases_updated": 0,
-   "eu_lost_items_new": 0
-  },
-  {
-   "finished_at": "2027-01-01T11:20:00+01:00",
-   "started_at": "2027-01-01T10:55:00+01:00",
-   "items_new": 1,
-   "reported_cases_new": 0,
-   "reported_cases_updated": 1,
-   "eu_lost_items_new": 0
-  },
-  {
-   "finished_at": "2027-01-01T06:10:00+01:00",
-   "started_at": "2027-01-01T05:55:00+01:00",
-   "items_new": 0,
-   "reported_cases_new": 0,
-   "reported_cases_updated": 0,
-   "eu_lost_items_new": 0
-  },
-  {
-   "finished_at": "2026-12-31T17:10:00Z",
-   "started_at": "2026-12-31T15:55:00Z",
-   "items_new": 0,
-   "reported_cases_new": 1,
-   "reported_cases_updated": 0,
-   "eu_lost_items_new": 0
-  },
-  {
-   "finished_at": "2026-12-31T11:45:00Z",
-   "started_at": "2026-12-31T10:55:00Z",
-   "items_new": 0,
-   "reported_cases_new": 0,
-   "reported_cases_updated": 0,
-   "eu_lost_items_new": 0
-  },
-  {
-   "finished_at": "2026-12-31T06:20:00+01:00",
-   "started_at": "2026-12-31T05:55:00+01:00",
-   "items_new": 0,
-   "reported_cases_new": 0,
-   "reported_cases_updated": 0,
-   "eu_lost_items_new": 0
-  },
-  {
-   "finished_at": "2026-12-30T17:35:00+01:00",
-   "started_at": "2026-12-30T16:55:00+01:00",
-   "items_new": 0,
-   "reported_cases_new": 0,
-   "reported_cases_updated": 0,
-   "eu_lost_items_new": 0
-  },
-  {
-   "finished_at": "2026-12-30T12:15:00+01:00",
-   "started_at": "2026-12-30T11:00:00+01:00",
-   "items_new": 0,
-   "reported_cases_new": 0,
-   "reported_cases_updated": 0,
-   "eu_lost_items_new": 0
-  },
-  {
-   "finished_at": "2026-12-30T07:10:00+01:00",
-   "started_at": "2026-12-30T05:55:00+01:00",
-   "items_new": 0,
-   "reported_cases_new": 1,
-   "reported_cases_updated": 1,
-   "eu_lost_items_new": 0
-  },
-  {
-   "finished_at": "2026-12-29T17:05:00+01:00",
-   "started_at": "2026-12-29T15:55:00+01:00",
-   "items_new": 1,
-   "reported_cases_new": 3,
-   "reported_cases_updated": 2,
-   "eu_lost_items_new": 0
-  },
-  {
-   "finished_at": "2026-12-29T12:15:00+01:00",
-   "started_at": "2026-12-29T11:55:00+01:00",
-   "items_new": 0,
-   "reported_cases_new": 0,
-   "reported_cases_updated": 0,
-   "eu_lost_items_new": 0
-  },
-  {
-   "finished_at": "2026-12-29T06:35:00+01:00",
-   "started_at": "2026-12-29T05:55:00+01:00",
-   "items_new": 0,
-   "reported_cases_new": 0,
-   "reported_cases_updated": 0,
-   "eu_lost_items_new": 0
-  },
-  {
-   "finished_at": "2026-12-28T17:15:00+01:00",
-   "started_at": "2026-12-28T16:55:00+01:00",
-   "items_new": 0,
-   "reported_cases_new": 0,
-   "reported_cases_updated": 0,
-   "eu_lost_items_new": 0
-  },
-  {
-   "finished_at": "2026-12-28T12:00:00+01:00",
-   "started_at": "2026-12-28T11:45:00+01:00",
-   "items_new": 0,
-   "reported_cases_new": 0,
-   "reported_cases_updated": 0,
-   "eu_lost_items_new": 0
-  },
-  {
-   "finished_at": "2026-12-28T07:10:00+01:00",
-   "started_at": "2026-12-28T05:55:00+01:00",
-   "items_new": 1,
-   "reported_cases_new": 0,
-   "reported_cases_updated": 0,
-   "eu_lost_items_new": 0
-  },
-  {
-   "finished_at": "2026-12-27T16:40:00+01:00",
-   "started_at": "2026-12-27T15:56:00+01:00",
-   "items_new": 0,
-   "reported_cases_new": 0,
-   "reported_cases_updated": 0,
-   "eu_lost_items_new": 0
-  },
-  {
-   "finished_at": "2026-12-27T13:05:00+01:00",
-   "started_at": "2026-12-27T11:55:00+01:00",
-   "items_new": 0,
-   "reported_cases_new": 0,
-   "reported_cases_updated": 2,
-   "eu_lost_items_new": 0
-  },
-  {
-   "finished_at": "2026-12-27T06:25:00+01:00",
-   "started_at": "2026-12-27T05:55:00+01:00",
-   "items_new": 0,
-   "reported_cases_new": 0,
-   "reported_cases_updated": 0,
-   "eu_lost_items_new": 0
-  },
-  {
-   "finished_at": "2026-12-26T16:35:00+01:00",
-   "started_at": "2026-12-26T15:55:00+01:00",
-   "items_new": 0,
-   "reported_cases_new": 0,
-   "reported_cases_updated": 0,
-   "eu_lost_items_new": 0
-  },
-  {
-   "finished_at": "2026-12-26T12:40:00+01:00",
-   "started_at": "2026-12-26T11:55:00+01:00",
-   "items_new": 0,
-   "reported_cases_new": 0,
-   "reported_cases_updated": 0,
-   "eu_lost_items_new": 0
-  },
-  {
-   "finished_at": "2026-12-26T06:40:00+01:00",
-   "started_at": "2026-12-26T05:55:00+01:00",
-   "items_new": 0,
-   "reported_cases_new": 0,
-   "reported_cases_updated": 0,
-   "eu_lost_items_new": 0
-  },
-  {
-   "finished_at": "2026-12-25T17:10:00+01:00",
-   "started_at": "2026-12-25T15:55:00+01:00",
-   "items_new": 0,
-   "reported_cases_new": 0,
-   "reported_cases_updated": 0,
-   "eu_lost_items_new": 0
-  },
-  {
-   "finished_at": "2026-12-25T13:10:00+01:00",
-   "started_at": "2026-12-25T11:55:00+01:00",
-   "items_new": 0,
-   "reported_cases_new": 0,
-   "reported_cases_updated": 0,
-   "eu_lost_items_new": 0
-  },
-  {
-   "finished_at": "2026-12-25T06:40:00+01:00",
-   "started_at": "2026-12-25T04:55:00+01:00",
+   "finished_at": "2026-11-26T06:15:00+01:00",
+   "started_at": "2026-11-26T05:55:00+01:00",
    "items_new": 0,
    "reported_cases_new": 2,
    "reported_cases_updated": 1,
    "eu_lost_items_new": 0
   },
   {
-   "finished_at": "2026-12-24T16:40:00+01:00",
-   "started_at": "2026-12-24T15:55:00+01:00",
-   "items_new": 0,
-   "reported_cases_new": 0,
-   "reported_cases_updated": 0,
-   "eu_lost_items_new": 0
-  },
-  {
-   "finished_at": "2026-12-24T12:00:00+01:00",
-   "started_at": "2026-12-24T11:55:00+01:00",
-   "items_new": 0,
-   "reported_cases_new": 0,
-   "reported_cases_updated": 0,
-   "eu_lost_items_new": 0
-  },
-  {
-   "finished_at": "2026-12-24T06:35:00+01:00",
-   "started_at": "2026-12-24T05:55:00+01:00",
-   "items_new": 0,
-   "reported_cases_new": 0,
-   "reported_cases_updated": 1,
-   "eu_lost_items_new": 0
-  },
-  {
-   "finished_at": "2026-12-23T17:10:00+01:00",
-   "started_at": "2026-12-23T16:55:00+01:00",
-   "items_new": 0,
-   "reported_cases_new": 1,
-   "reported_cases_updated": 1,
-   "eu_lost_items_new": 0
-  },
-  {
-   "finished_at": "2026-12-23T12:40:00+01:00",
-   "started_at": "2026-12-23T11:55:00+01:00",
+   "finished_at": "2026-11-25T17:35:00+01:00",
+   "started_at": "2026-11-25T16:59:00+01:00",
    "items_new": 0,
    "reported_cases_new": 1,
    "reported_cases_updated": 0,
    "eu_lost_items_new": 0
   },
   {
-   "finished_at": "2026-12-23T07:10:00+01:00",
-   "started_at": "2026-12-23T05:56:00+01:00",
+   "finished_at": "2026-11-25T12:40:00+01:00",
+   "started_at": "2026-11-25T11:59:00+01:00",
+   "items_new": 0,
+   "reported_cases_new": 0,
+   "reported_cases_updated": 0,
+   "eu_lost_items_new": 0
+  },
+  {
+   "finished_at": "2026-11-25T07:10:00+01:00",
+   "started_at": "2026-11-25T06:01:00+01:00",
    "items_new": 0,
    "reported_cases_new": 0,
    "reported_cases_updated": 1,
    "eu_lost_items_new": 0
   },
   {
-   "finished_at": "2026-12-22T17:35:00+01:00",
-   "started_at": "2026-12-22T16:55:00+01:00",
-   "items_new": 0,
-   "reported_cases_new": 1,
-   "reported_cases_updated": 2,
-   "eu_lost_items_new": 0
-  },
-  {
-   "finished_at": "2026-12-22T12:35:00+01:00",
-   "started_at": "2026-12-22T11:55:00+01:00",
+   "finished_at": "2026-11-24T17:30:00+01:00",
+   "started_at": "2026-11-24T16:56:00+01:00",
    "items_new": 0,
    "reported_cases_new": 0,
    "reported_cases_updated": 0,
    "eu_lost_items_new": 0
   },
   {
-   "finished_at": "2026-12-22T06:35:00+01:00",
-   "started_at": "2026-12-22T05:55:00+01:00",
+   "finished_at": "2026-11-24T12:05:00+01:00",
+   "started_at": "2026-11-24T11:40:00+01:00",
    "items_new": 0,
    "reported_cases_new": 0,
    "reported_cases_updated": 0,
    "eu_lost_items_new": 0
   },
   {
-   "finished_at": "2026-12-21T17:15:00+01:00",
-   "started_at": "2026-12-21T16:55:00+01:00",
-   "items_new": 0,
-   "reported_cases_new": 0,
-   "reported_cases_updated": 2,
-   "eu_lost_items_new": 0
-  },
-  {
-   "finished_at": "2026-12-21T12:15:00+01:00",
-   "started_at": "2026-12-21T11:55:00+01:00",
-   "items_new": 0,
-   "reported_cases_new": 0,
-   "reported_cases_updated": 0,
-   "eu_lost_items_new": 0
-  },
-  {
-   "finished_at": "2026-12-21T06:10:00+01:00",
-   "started_at": "2026-12-21T05:55:00+01:00",
-   "items_new": 0,
-   "reported_cases_new": 0,
-   "reported_cases_updated": 0,
-   "eu_lost_items_new": 0
-  },
-  {
-   "finished_at": "2026-12-20T17:15:00+01:00",
-   "started_at": "2026-12-20T16:55:00+01:00",
-   "items_new": 0,
-   "reported_cases_new": 0,
-   "reported_cases_updated": 1,
-   "eu_lost_items_new": 0
-  },
-  {
-   "finished_at": "2026-12-20T12:05:00+01:00",
-   "started_at": "2026-12-20T11:55:00+01:00",
-   "items_new": 0,
-   "reported_cases_new": 1,
-   "reported_cases_updated": 1,
-   "eu_lost_items_new": 0
-  },
-  {
-   "finished_at": "2026-12-20T06:40:00+01:00",
-   "started_at": "2026-12-20T05:55:00+01:00",
-   "items_new": 0,
-   "reported_cases_new": 0,
-   "reported_cases_updated": 0,
-   "eu_lost_items_new": 0
-  },
-  {
-   "finished_at": "2026-12-19T17:10:00+01:00",
-   "started_at": "2026-12-19T16:55:00+01:00",
-   "items_new": 0,
-   "reported_cases_new": 6,
-   "reported_cases_updated": 1,
-   "eu_lost_items_new": 0
-  },
-  {
-   "finished_at": "2026-12-19T11:10:00+01:00",
-   "started_at": "2026-12-19T10:55:00Z",
-   "items_new": 0,
-   "reported_cases_new": 9,
-   "reported_cases_updated": 2,
-   "eu_lost_items_new": 0
-  },
-  {
-   "finished_at": "2026-12-19T06:45:00+01:00",
-   "started_at": "2026-12-19T05:55:00+01:00",
-   "items_new": 0,
-   "reported_cases_new": 0,
-   "reported_cases_updated": 0,
-   "eu_lost_items_new": 0
-  },
-  {
-   "finished_at": "2026-12-18T16:40:00+01:00",
-   "started_at": "2026-12-18T15:55:00+01:00",
-   "items_new": 0,
-   "reported_cases_new": 0,
-   "reported_cases_updated": 0,
-   "eu_lost_items_new": 0
-  },
-  {
-   "finished_at": "2026-12-18T11:40:00Z",
-   "started_at": "2026-12-18T10:55:00Z",
-   "items_new": 0,
-   "reported_cases_new": 2,
-   "reported_cases_updated": 0,
-   "eu_lost_items_new": 0
-  },
-  {
-   "finished_at": "2026-12-18T06:45:00+01:00",
-   "started_at": "2026-12-18T05:55:00+01:00",
-   "items_new": 0,
-   "reported_cases_new": 1,
-   "reported_cases_updated": 4,
-   "eu_lost_items_new": 0
-  },
-  {
-   "finished_at": "2026-12-17T16:40:00+01:00",
-   "started_at": "2026-12-17T15:55:00+01:00",
-   "items_new": 0,
-   "reported_cases_new": 0,
-   "reported_cases_updated": 2,
-   "eu_lost_items_new": 0
-  },
-  {
-   "finished_at": "2026-12-17T12:30:00+01:00",
-   "started_at": "2026-12-17T11:55:00+01:00",
-   "items_new": 0,
-   "reported_cases_new": 0,
-   "reported_cases_updated": 0,
-   "eu_lost_items_new": 0
-  },
-  {
-   "finished_at": "2026-12-17T06:40:00+01:00",
-   "started_at": "2026-12-17T05:55:00+01:00",
-   "items_new": 1,
-   "reported_cases_new": 1,
-   "reported_cases_updated": 1,
-   "eu_lost_items_new": 0
-  },
-  {
-   "finished_at": "2026-12-16T16:35:00Z",
-   "started_at": "2026-12-16T15:55:00Z",
-   "items_new": 0,
-   "reported_cases_new": 0,
-   "reported_cases_updated": 1,
-   "eu_lost_items_new": 0
-  },
-  {
-   "finished_at": "2026-12-16T11:40:00Z",
-   "started_at": "2026-12-16T10:55:00Z",
-   "items_new": 0,
-   "reported_cases_new": 1,
-   "reported_cases_updated": 0,
-   "eu_lost_items_new": 0
-  },
-  {
-   "finished_at": "2026-12-16T05:40:00Z",
-   "started_at": "2026-12-16T04:55:00Z",
-   "items_new": 0,
-   "reported_cases_new": 0,
-   "reported_cases_updated": 0,
-   "eu_lost_items_new": 0
-  },
-  {
-   "finished_at": "2026-12-15T16:20:00+01:00",
-   "started_at": "2026-12-15T15:55:00+01:00",
-   "items_new": 0,
-   "reported_cases_new": 0,
-   "reported_cases_updated": 0,
-   "eu_lost_items_new": 0
-  },
-  {
-   "finished_at": "2026-12-15T12:10:00+01:00",
-   "started_at": "2026-12-15T11:55:00+01:00",
-   "items_new": 0,
-   "reported_cases_new": 0,
-   "reported_cases_updated": 0,
-   "eu_lost_items_new": 0
-  },
-  {
-   "finished_at": "2026-12-15T05:10:00Z",
-   "started_at": "2026-12-15T04:55:00Z",
-   "items_new": 0,
-   "reported_cases_new": 0,
-   "reported_cases_updated": 0,
-   "eu_lost_items_new": 0
-  },
-  {
-   "finished_at": "2026-12-14T16:40:00+01:00",
-   "started_at": "2026-12-14T15:55:00+01:00",
-   "items_new": 0,
-   "reported_cases_new": 2,
-   "reported_cases_updated": 0,
-   "eu_lost_items_new": 0
-  },
-  {
-   "finished_at": "2026-12-14T12:40:00+01:00",
-   "started_at": "2026-12-14T11:55:00+01:00",
-   "items_new": 0,
-   "reported_cases_new": 0,
-   "reported_cases_updated": 0,
-   "eu_lost_items_new": 0
-  },
-  {
-   "finished_at": "2026-12-14T06:50:00+01:00",
-   "started_at": "2026-12-14T05:55:00+01:00",
-   "items_new": 0,
-   "reported_cases_new": 1,
-   "reported_cases_updated": 0,
-   "eu_lost_items_new": 0
-  },
-  {
-   "finished_at": "2026-12-13T17:12:00+01:00",
-   "started_at": "2026-12-13T16:55:00+01:00",
-   "items_new": 0,
-   "reported_cases_new": 0,
-   "reported_cases_updated": 0,
-   "eu_lost_items_new": 0
-  },
-  {
-   "finished_at": "2026-12-13T11:58:00+01:00",
-   "started_at": "2026-12-13T05:50:00+01:00",
-   "items_new": 0,
-   "reported_cases_new": 1,
-   "reported_cases_updated": 0,
-   "eu_lost_items_new": 0
-  },
-  {
-   "finished_at": "2026-12-13T06:40:00+01:00",
-   "started_at": "2026-12-13T05:55:00+01:00",
-   "items_new": 0,
-   "reported_cases_new": 0,
-   "reported_cases_updated": 0,
-   "eu_lost_items_new": 0
-  },
-  {
-   "finished_at": "2026-12-12T16:59:00+01:00",
-   "started_at": "2026-12-12T16:55:00+01:00",
-   "items_new": 0,
-   "reported_cases_new": 0,
-   "reported_cases_updated": 0,
-   "eu_lost_items_new": 0
-  },
-  {
-   "finished_at": "2026-12-12T12:00:00+01:00",
-   "started_at": "2026-12-12T11:35:00+01:00",
-   "items_new": 0,
-   "reported_cases_new": 1,
-   "reported_cases_updated": 0,
-   "eu_lost_items_new": 0
-  },
-  {
-   "finished_at": "2026-12-12T06:40:00+01:00",
-   "started_at": "2026-12-12T05:58:00+01:00",
-   "items_new": 0,
-   "reported_cases_new": 0,
-   "reported_cases_updated": 0,
-   "eu_lost_items_new": 0
-  },
-  {
-   "finished_at": "2026-12-11T16:59:00+01:00",
-   "started_at": "2026-12-11T16:35:00+01:00",
-   "items_new": 0,
-   "reported_cases_new": 0,
-   "reported_cases_updated": 2,
-   "eu_lost_items_new": 0
-  },
-  {
-   "finished_at": "2026-12-11T12:40:00+01:00",
-   "started_at": "2026-12-11T11:56:00+01:00",
-   "items_new": 0,
-   "reported_cases_new": 0,
-   "reported_cases_updated": 0,
-   "eu_lost_items_new": 0
-  },
-  {
-   "finished_at": "2026-12-11T07:30:00+01:00",
-   "started_at": "2026-12-11T06:00:00+01:00",
-   "items_new": 0,
-   "reported_cases_new": 1,
-   "reported_cases_updated": 0,
-   "eu_lost_items_new": 0
-  },
-  {
-   "finished_at": "2026-12-10T17:10:00+01:00",
-   "started_at": "2026-12-10T16:55:00+01:00",
-   "items_new": 0,
-   "reported_cases_new": 0,
-   "reported_cases_updated": 0,
-   "eu_lost_items_new": 0
-  },
-  {
-   "finished_at": "2026-12-10T12:10:00+01:00",
-   "started_at": "2026-12-10T11:55:00+01:00",
-   "items_new": 0,
-   "reported_cases_new": 0,
-   "reported_cases_updated": 1,
-   "eu_lost_items_new": 0
-  },
-  {
-   "finished_at": "2026-12-10T07:10:00+01:00",
-   "started_at": "2026-12-10T05:59:00+01:00",
-   "items_new": 0,
-   "reported_cases_new": 0,
-   "reported_cases_updated": 1,
-   "eu_lost_items_new": 0
-  },
-  {
-   "finished_at": "2026-12-09T17:35:00+01:00",
-   "started_at": "2026-12-09T16:55:00+01:00",
-   "items_new": 0,
-   "reported_cases_new": 0,
-   "reported_cases_updated": 1,
-   "eu_lost_items_new": 0
-  },
-  {
-   "finished_at": "2026-12-09T11:59:00+01:00",
-   "started_at": "2026-12-09T11:30:00+01:00",
-   "items_new": 0,
-   "reported_cases_new": 2,
-   "reported_cases_updated": 0,
-   "eu_lost_items_new": 0
-  },
-  {
-   "finished_at": "2026-12-09T06:40:00+01:00",
-   "started_at": "2026-12-09T05:55:00+01:00",
-   "items_new": 0,
-   "reported_cases_new": 0,
-   "reported_cases_updated": 1,
-   "eu_lost_items_new": 0
-  },
-  {
-   "finished_at": "2026-12-08T17:35:00+01:00",
-   "started_at": "2026-12-08T16:56:00+01:00",
-   "items_new": 0,
-   "reported_cases_new": 0,
-   "reported_cases_updated": 1,
-   "eu_lost_items_new": 0
-  },
-  {
-   "finished_at": "2026-12-08T12:02:58+01:00",
-   "started_at": "2026-12-08T11:15:00+01:00",
-   "items_new": 0,
-   "reported_cases_new": 0,
-   "reported_cases_updated": 3,
-   "eu_lost_items_new": 0
-  },
-  {
-   "finished_at": "2026-12-08T06:10:00+01:00",
-   "started_at": "2026-12-08T05:55:00+01:00",
-   "items_new": 1,
-   "reported_cases_new": 1,
-   "reported_cases_updated": 2,
-   "eu_lost_items_new": 0
-  },
-  {
-   "finished_at": "2026-12-07T18:30:00+01:00",
-   "started_at": "2026-12-07T16:55:00+01:00",
+   "finished_at": "2026-11-24T06:10:00+01:00",
+   "started_at": "2026-11-24T05:55:00+01:00",
    "items_new": 1,
    "reported_cases_new": 0,
    "reported_cases_updated": 1,
    "eu_lost_items_new": 0
   },
   {
-   "finished_at": "2026-12-07T12:05:00+01:00",
-   "started_at": "2026-12-07T11:55:00+01:00",
-   "items_new": 0,
-   "reported_cases_new": 0,
-   "reported_cases_updated": 0,
-   "eu_lost_items_new": 0
-  },
-  {
-   "finished_at": "2026-12-07T06:00:07+01:00",
-   "started_at": "2026-12-07T05:55:00+01:00",
-   "items_new": 0,
-   "reported_cases_new": 0,
-   "reported_cases_updated": 0,
-   "eu_lost_items_new": 0
-  },
-  {
-   "finished_at": "2026-12-06T17:40:00+01:00",
-   "started_at": "2026-12-06T16:56:00+01:00",
-   "items_new": 0,
-   "reported_cases_new": 0,
-   "reported_cases_updated": 0,
-   "eu_lost_items_new": 0
-  },
-  {
-   "finished_at": "2026-12-06T12:35:00+01:00",
-   "started_at": "2026-12-06T11:56:00+01:00",
+   "finished_at": "2026-11-23T18:15:00+01:00",
+   "started_at": "2026-11-23T17:18:00+01:00",
    "items_new": 0,
    "reported_cases_new": 1,
    "reported_cases_updated": 1,
    "eu_lost_items_new": 0
   },
   {
-   "finished_at": "2026-12-06T06:40:00+01:00",
-   "started_at": "2026-12-06T05:55:00+01:00",
+   "finished_at": "2026-11-23T12:35:00+01:00",
+   "started_at": "2026-11-23T11:56:00+01:00",
    "items_new": 0,
    "reported_cases_new": 0,
-   "reported_cases_updated": 1,
+   "reported_cases_updated": 0,
    "eu_lost_items_new": 0
   },
   {
-   "finished_at": "2026-12-05T17:35:00+01:00",
-   "started_at": "2026-12-05T16:59:00+01:00",
+   "finished_at": "2026-11-23T06:10:00+01:00",
+   "started_at": "2026-11-23T05:30:00+01:00",
    "items_new": 0,
    "reported_cases_new": 1,
    "reported_cases_updated": 0,
    "eu_lost_items_new": 0
   },
   {
-   "finished_at": "2026-12-05T12:35:00+01:00",
-   "started_at": "2026-12-05T11:55:00+01:00",
-   "items_new": 0,
-   "reported_cases_new": 0,
-   "reported_cases_updated": 1,
-   "eu_lost_items_new": 0
-  },
-  {
-   "finished_at": "2026-12-05T07:10:00+01:00",
-   "started_at": "2026-12-05T05:55:00+01:00",
-   "items_new": 0,
-   "reported_cases_new": 1,
-   "reported_cases_updated": 2,
-   "eu_lost_items_new": 0
-  },
-  {
-   "finished_at": "2026-12-04T17:40:00+01:00",
-   "started_at": "2026-12-04T17:00:00+01:00",
-   "items_new": 0,
-   "reported_cases_new": 1,
-   "reported_cases_updated": 0,
-   "eu_lost_items_new": 0
-  },
-  {
-   "finished_at": "2026-12-04T12:10:00+01:00",
-   "started_at": "2026-12-04T11:58:00+01:00",
-   "items_new": 0,
-   "reported_cases_new": 0,
-   "reported_cases_updated": 0,
-   "eu_lost_items_new": 0
-  },
-  {
-   "finished_at": "2026-12-04T06:10:00+01:00",
-   "started_at": "2026-12-04T05:55:00+01:00",
-   "items_new": 0,
-   "reported_cases_new": 0,
-   "reported_cases_updated": 0,
-   "eu_lost_items_new": 0
-  },
-  {
-   "finished_at": "2026-12-03T17:15:00+01:00",
-   "started_at": "2026-12-03T16:30:00+01:00",
-   "items_new": 0,
-   "reported_cases_new": 0,
-   "reported_cases_updated": 0,
-   "eu_lost_items_new": 0
-  },
-  {
-   "finished_at": "2026-12-03T12:01:00+01:00",
-   "started_at": "2026-12-03T11:45:00+01:00",
-   "items_new": 0,
-   "reported_cases_new": 3,
-   "reported_cases_updated": 0,
-   "eu_lost_items_new": 0
-  },
-  {
-   "finished_at": "2026-12-03T06:45:00+01:00",
-   "started_at": "2026-12-03T06:01:00+01:00",
-   "items_new": 0,
-   "reported_cases_new": 1,
-   "reported_cases_updated": 0,
-   "eu_lost_items_new": 0
-  },
-  {
-   "finished_at": "2026-12-02T17:10:00+01:00",
-   "started_at": "2026-12-02T16:30:00+01:00",
-   "items_new": 0,
-   "reported_cases_new": 2,
-   "reported_cases_updated": 4,
-   "eu_lost_items_new": 0
-  },
-  {
-   "finished_at": "2026-12-02T12:40:00+01:00",
-   "started_at": "2026-12-02T11:56:00+01:00",
-   "items_new": 0,
-   "reported_cases_new": 0,
-   "reported_cases_updated": 0,
-   "eu_lost_items_new": 0
-  },
-  {
-   "finished_at": "2026-12-02T06:10:00+01:00",
-   "started_at": "2026-12-02T05:56:00+01:00",
-   "items_new": 0,
-   "reported_cases_new": 1,
-   "reported_cases_updated": 1,
-   "eu_lost_items_new": 0
-  },
-  {
-   "finished_at": "2026-12-01T12:30:00+01:00",
-   "started_at": "2026-12-01T11:40:00+01:00",
+   "finished_at": "2026-11-22T17:01:28+01:00",
+   "started_at": "2026-11-22T16:30:00+01:00",
    "items_new": 1,
    "reported_cases_new": 0,
    "reported_cases_updated": 0,
    "eu_lost_items_new": 0
   },
   {
-   "finished_at": "2026-12-01T12:05:00+01:00",
-   "started_at": "2026-12-01T11:55:00+01:00",
+   "finished_at": "2026-11-22T14:10:00+01:00",
+   "started_at": "2026-11-22T13:30:00+01:00",
    "items_new": 0,
-   "reported_cases_new": 2,
-   "reported_cases_updated": 0,
+   "reported_cases_new": 0,
+   "reported_cases_updated": 2,
    "eu_lost_items_new": 0
   },
   {
-   "finished_at": "2026-12-01T06:10:00+01:00",
-   "started_at": "2026-12-01T05:30:00+01:00",
+   "finished_at": "2026-11-22T06:45:00+01:00",
+   "started_at": "2026-11-22T06:00:00+01:00",
    "items_new": 0,
    "reported_cases_new": 0,
    "reported_cases_updated": 0,
    "eu_lost_items_new": 0
   },
   {
-   "finished_at": "2026-11-30T17:40:00+01:00",
-   "started_at": "2026-11-30T16:56:00+01:00",
+   "finished_at": "2026-11-21T17:40:00+01:00",
+   "started_at": "2026-11-21T16:55:00+01:00",
    "items_new": 0,
    "reported_cases_new": 0,
-   "reported_cases_updated": 1,
+   "reported_cases_updated": 2,
    "eu_lost_items_new": 0
   },
   {
-   "finished_at": "2026-11-30T12:40:00+01:00",
-   "started_at": "2026-11-30T11:56:00+01:00",
-   "items_new": 0,
-   "reported_cases_new": 0,
-   "reported_cases_updated": 1,
-   "eu_lost_items_new": 0
-  },
-  {
-   "finished_at": "2026-11-30T06:40:00+01:00",
-   "started_at": "2026-11-30T05:56:00+01:00",
+   "finished_at": "2026-11-21T12:25:00+01:00",
+   "started_at": "2026-11-21T11:56:00+01:00",
    "items_new": 0,
    "reported_cases_new": 1,
    "reported_cases_updated": 0,
    "eu_lost_items_new": 0
   },
   {
-   "finished_at": "2026-11-29T16:59:00+01:00",
-   "started_at": "2026-11-29T16:30:00+01:00",
+   "finished_at": "2026-11-21T06:45:00+01:00",
+   "started_at": "2026-11-21T05:59:00+01:00",
    "items_new": 0,
    "reported_cases_new": 0,
    "reported_cases_updated": 0,
+   "eu_lost_items_new": 0
+  },
+  {
+   "finished_at": "2026-11-20T17:40:00+01:00",
+   "started_at": "2026-11-20T16:56:00+01:00",
+   "items_new": 0,
+   "reported_cases_new": 0,
+   "reported_cases_updated": 0,
+   "eu_lost_items_new": 0
+  },
+  {
+   "finished_at": "2026-11-20T12:05:00+01:00",
+   "started_at": "2026-11-20T11:55:00+01:00",
+   "items_new": 0,
+   "reported_cases_new": 0,
+   "reported_cases_updated": 2,
+   "eu_lost_items_new": 0
+  },
+  {
+   "finished_at": "2026-11-20T06:35:00+01:00",
+   "started_at": "2026-11-20T05:58:00+01:00",
+   "items_new": 0,
+   "reported_cases_new": 0,
+   "reported_cases_updated": 0,
+   "eu_lost_items_new": 0
+  },
+  {
+   "finished_at": "2026-11-19T17:05:25+01:00",
+   "started_at": "2026-11-19T16:56:00+01:00",
+   "items_new": 0,
+   "reported_cases_new": 2,
+   "reported_cases_updated": 1,
+   "eu_lost_items_new": 0
+  },
+  {
+   "finished_at": "2026-11-19T12:10:00+01:00",
+   "started_at": "2026-11-19T11:00:00+01:00",
+   "items_new": 0,
+   "reported_cases_new": 1,
+   "reported_cases_updated": 2,
+   "eu_lost_items_new": 0
+  },
+  {
+   "finished_at": "2026-11-19T06:40:00+01:00",
+   "started_at": "2026-11-19T06:00:00+01:00",
+   "items_new": 0,
+   "reported_cases_new": 1,
+   "reported_cases_updated": 0,
+   "eu_lost_items_new": 0
+  },
+  {
+   "finished_at": "2026-11-18T17:35:00+01:00",
+   "started_at": "2026-11-18T16:59:00+01:00",
+   "items_new": 0,
+   "reported_cases_new": 0,
+   "reported_cases_updated": 1,
+   "eu_lost_items_new": 0
+  },
+  {
+   "finished_at": "2026-11-18T12:05:00+01:00",
+   "started_at": "2026-11-18T11:56:00+01:00",
+   "items_new": 0,
+   "reported_cases_new": 0,
+   "reported_cases_updated": 0,
+   "eu_lost_items_new": 0
+  },
+  {
+   "finished_at": "2026-11-18T06:35:00+01:00",
+   "started_at": "2026-11-18T05:58:00+01:00",
+   "items_new": 0,
+   "reported_cases_new": 0,
+   "reported_cases_updated": 0,
+   "eu_lost_items_new": 0
+  },
+  {
+   "finished_at": "2026-11-17T17:20:00+01:00",
+   "started_at": "2026-11-17T16:55:00+01:00",
+   "items_new": 0,
+   "reported_cases_new": 0,
+   "reported_cases_updated": 0,
+   "eu_lost_items_new": 0
+  },
+  {
+   "finished_at": "2026-11-17T12:20:00+01:00",
+   "started_at": "2026-11-17T11:58:00+01:00",
+   "items_new": 0,
+   "reported_cases_new": 0,
+   "reported_cases_updated": 1,
+   "eu_lost_items_new": 0
+  },
+  {
+   "finished_at": "2026-11-17T06:10:00+01:00",
+   "started_at": "2026-11-17T05:55:00+01:00",
+   "items_new": 0,
+   "reported_cases_new": 0,
+   "reported_cases_updated": 0,
+   "eu_lost_items_new": 0
+  },
+  {
+   "finished_at": "2026-11-16T17:25:00+01:00",
+   "started_at": "2026-11-16T16:56:00+01:00",
+   "items_new": 0,
+   "reported_cases_new": 0,
+   "reported_cases_updated": 0,
+   "eu_lost_items_new": 0
+  },
+  {
+   "finished_at": "2026-11-16T12:15:00+01:00",
+   "started_at": "2026-11-16T11:56:00+01:00",
+   "items_new": 0,
+   "reported_cases_new": 0,
+   "reported_cases_updated": 0,
+   "eu_lost_items_new": 0
+  },
+  {
+   "finished_at": "2026-11-16T06:10:00+01:00",
+   "started_at": "2026-11-16T05:55:00+01:00",
+   "items_new": 0,
+   "reported_cases_new": 0,
+   "reported_cases_updated": 0,
+   "eu_lost_items_new": 0
+  },
+  {
+   "finished_at": "2026-11-15T17:20:00+01:00",
+   "started_at": "2026-11-15T16:30:00+01:00",
+   "items_new": 0,
+   "reported_cases_new": 0,
+   "reported_cases_updated": 1,
+   "eu_lost_items_new": 0
+  },
+  {
+   "finished_at": "2026-11-15T12:40:00+01:00",
+   "started_at": "2026-11-15T11:58:00+01:00",
+   "items_new": 0,
+   "reported_cases_new": 0,
+   "reported_cases_updated": 0,
+   "eu_lost_items_new": 0
+  },
+  {
+   "finished_at": "2026-11-15T06:45:00+01:00",
+   "started_at": "2026-11-15T06:00:00+01:00",
+   "items_new": 0,
+   "reported_cases_new": 0,
+   "reported_cases_updated": 0,
+   "eu_lost_items_new": 0
+  },
+  {
+   "finished_at": "2026-11-14T17:40:00+01:00",
+   "started_at": "2026-11-14T16:56:00+01:00",
+   "items_new": 0,
+   "reported_cases_new": 0,
+   "reported_cases_updated": 0,
+   "eu_lost_items_new": 0
+  },
+  {
+   "finished_at": "2026-11-14T12:40:00+01:00",
+   "started_at": "2026-11-14T11:56:00+01:00",
+   "items_new": 0,
+   "reported_cases_new": 0,
+   "reported_cases_updated": 1,
+   "eu_lost_items_new": 0
+  },
+  {
+   "finished_at": "2026-11-14T06:40:00+01:00",
+   "started_at": "2026-11-14T05:55:00+01:00",
+   "items_new": 0,
+   "reported_cases_new": 0,
+   "reported_cases_updated": 0,
+   "eu_lost_items_new": 0
+  },
+  {
+   "finished_at": "2026-11-13T17:06:00+01:00",
+   "started_at": "2026-11-13T17:03:00+01:00",
+   "items_new": 0,
+   "reported_cases_new": 1,
+   "reported_cases_updated": 1,
+   "eu_lost_items_new": 0
+  },
+  {
+   "finished_at": "2026-11-13T12:45:00+01:00",
+   "started_at": "2026-11-13T12:01:00+01:00",
+   "items_new": 0,
+   "reported_cases_new": 1,
+   "reported_cases_updated": 1,
+   "eu_lost_items_new": 0
+  },
+  {
+   "finished_at": "2026-11-13T06:15:00+01:00",
+   "started_at": "2026-11-13T05:56:00+01:00",
+   "items_new": 0,
+   "reported_cases_new": 0,
+   "reported_cases_updated": 0,
+   "eu_lost_items_new": 0
+  },
+  {
+   "finished_at": "2026-11-12T17:30:00+01:00",
+   "started_at": "2026-11-12T16:55:00+01:00",
+   "items_new": 0,
+   "reported_cases_new": 1,
+   "reported_cases_updated": 0,
+   "eu_lost_items_new": 0
+  },
+  {
+   "finished_at": "2026-11-12T12:40:00+01:00",
+   "started_at": "2026-11-12T11:56:00+01:00",
+   "items_new": 0,
+   "reported_cases_new": 0,
+   "reported_cases_updated": 0,
+   "eu_lost_items_new": 0
+  },
+  {
+   "finished_at": "2026-11-12T06:45:00+01:00",
+   "started_at": "2026-11-12T06:00:00+01:00",
+   "items_new": 0,
+   "reported_cases_new": 0,
+   "reported_cases_updated": 0,
+   "eu_lost_items_new": 0
+  },
+  {
+   "finished_at": "2026-11-11T17:35:00+01:00",
+   "started_at": "2026-11-11T17:00:00+01:00",
+   "items_new": 0,
+   "reported_cases_new": 0,
+   "reported_cases_updated": 1,
+   "eu_lost_items_new": 0
+  },
+  {
+   "finished_at": "2026-11-11T12:40:00+01:00",
+   "started_at": "2026-11-11T12:00:00+01:00",
+   "items_new": 0,
+   "reported_cases_new": 0,
+   "reported_cases_updated": 0,
+   "eu_lost_items_new": 0
+  },
+  {
+   "finished_at": "2026-11-11T06:30:00+01:00",
+   "started_at": "2026-11-11T06:00:00+01:00",
+   "items_new": 0,
+   "reported_cases_new": 0,
+   "reported_cases_updated": 0,
+   "eu_lost_items_new": 0
+  },
+  {
+   "finished_at": "2026-11-10T17:40:00+01:00",
+   "started_at": "2026-11-10T16:00:00+01:00",
+   "items_new": 0,
+   "reported_cases_new": 0,
+   "reported_cases_updated": 2,
+   "eu_lost_items_new": 0
+  },
+  {
+   "finished_at": "2026-11-10T13:10:00+01:00",
+   "started_at": "2026-11-10T11:58:00+01:00",
+   "items_new": 0,
+   "reported_cases_new": 0,
+   "reported_cases_updated": 0,
+   "eu_lost_items_new": 0
+  },
+  {
+   "finished_at": "2026-11-10T06:04:00+01:00",
+   "started_at": "2026-11-10T05:56:00+01:00",
+   "items_new": 0,
+   "reported_cases_new": 1,
+   "reported_cases_updated": 1,
+   "eu_lost_items_new": 0
+  },
+  {
+   "finished_at": "2026-11-09T17:01:00+01:00",
+   "started_at": "2026-11-09T16:56:00+01:00",
+   "items_new": 1,
+   "reported_cases_new": 0,
+   "reported_cases_updated": 0,
+   "eu_lost_items_new": 0
+  },
+  {
+   "finished_at": "2026-11-09T12:40:00+01:00",
+   "started_at": "2026-11-09T11:58:00+01:00",
+   "items_new": 0,
+   "reported_cases_new": 0,
+   "reported_cases_updated": 0,
+   "eu_lost_items_new": 0
+  },
+  {
+   "finished_at": "2026-11-09T07:10:00+01:00",
+   "started_at": "2026-11-09T06:01:00+01:00",
+   "items_new": 0,
+   "reported_cases_new": 1,
+   "reported_cases_updated": 1,
+   "eu_lost_items_new": 0
+  },
+  {
+   "finished_at": "2026-11-08T18:05:00+01:00",
+   "started_at": "2026-11-08T17:56:28+01:00",
+   "items_new": 0,
+   "reported_cases_new": 0,
+   "reported_cases_updated": 0,
+   "eu_lost_items_new": 0
+  },
+  {
+   "finished_at": "2026-11-08T12:30:00+01:00",
+   "started_at": "2026-11-08T11:58:00+01:00",
+   "items_new": 0,
+   "reported_cases_new": 0,
+   "reported_cases_updated": 0,
+   "eu_lost_items_new": 0
+  },
+  {
+   "finished_at": null,
+   "started_at": "2026-11-08T06:00:00+01:00",
+   "items_new": 0,
+   "reported_cases_new": 1,
+   "reported_cases_updated": 2,
+   "eu_lost_items_new": 0
+  },
+  {
+   "finished_at": "2026-11-07T17:40:00+01:00",
+   "started_at": "2026-11-07T16:56:00+01:00",
+   "items_new": 0,
+   "reported_cases_new": 0,
+   "reported_cases_updated": 0,
+   "eu_lost_items_new": 0
+  },
+  {
+   "finished_at": "2026-11-07T12:40:00+01:00",
+   "started_at": "2026-11-07T11:55:00+01:00",
+   "items_new": 0,
+   "reported_cases_new": 1,
+   "reported_cases_updated": 0,
+   "eu_lost_items_new": 0
+  },
+  {
+   "finished_at": "2026-11-07T06:30:00+01:00",
+   "started_at": "2026-11-07T05:56:00+01:00",
+   "items_new": 1,
+   "reported_cases_new": 0,
+   "reported_cases_updated": 0,
+   "eu_lost_items_new": 0
+  },
+  {
+   "finished_at": "2026-11-06T17:05:00+01:00",
+   "started_at": "2026-11-06T16:56:00+01:00",
+   "items_new": 0,
+   "reported_cases_new": 0,
+   "reported_cases_updated": 0,
+   "eu_lost_items_new": 0
+  },
+  {
+   "finished_at": "2026-11-06T12:40:00+01:00",
+   "started_at": "2026-11-06T11:56:00+01:00",
+   "items_new": 0,
+   "reported_cases_new": 0,
+   "reported_cases_updated": 2,
+   "eu_lost_items_new": 0
+  },
+  {
+   "finished_at": "2026-11-06T06:20:00+01:00",
+   "started_at": "2026-11-06T05:55:00+01:00",
+   "items_new": 0,
+   "reported_cases_new": 0,
+   "reported_cases_updated": 2,
+   "eu_lost_items_new": 0
+  },
+  {
+   "finished_at": "2026-11-05T17:02:00+01:00",
+   "started_at": "2026-11-05T16:55:00+01:00",
+   "items_new": 0,
+   "reported_cases_new": 0,
+   "reported_cases_updated": 0,
+   "eu_lost_items_new": 0
+  },
+  {
+   "finished_at": "2026-11-05T12:02:00+01:00",
+   "started_at": "2026-11-05T11:55:00+01:00",
+   "items_new": 1,
+   "reported_cases_new": 0,
+   "reported_cases_updated": 1,
+   "eu_lost_items_new": 0
+  },
+  {
+   "finished_at": "2026-11-05T06:15:00+01:00",
+   "started_at": "2026-11-05T05:55:00+01:00",
+   "items_new": 0,
+   "reported_cases_new": 0,
+   "reported_cases_updated": 2,
+   "eu_lost_items_new": 0
+  },
+  {
+   "finished_at": "2026-11-04T17:02:30+01:00",
+   "started_at": "2026-11-04T16:59:00+01:00",
+   "items_new": 0,
+   "reported_cases_new": 1,
+   "reported_cases_updated": 0,
+   "eu_lost_items_new": 0
+  },
+  {
+   "finished_at": "2026-11-04T11:58:00+01:00",
+   "started_at": "2026-11-04T10:55:00+00:00",
+   "items_new": 0,
+   "reported_cases_new": 0,
+   "reported_cases_updated": 0,
+   "eu_lost_items_new": 0
+  },
+  {
+   "finished_at": "2026-11-04T06:35:00+01:00",
+   "started_at": "2026-11-04T05:56:00+01:00",
+   "items_new": 0,
+   "reported_cases_new": 0,
+   "reported_cases_updated": 2,
+   "eu_lost_items_new": 0
+  },
+  {
+   "finished_at": "2026-11-03T16:58:00+01:00",
+   "started_at": "2026-11-03T16:45:00+01:00",
+   "items_new": 0,
+   "reported_cases_new": 0,
+   "reported_cases_updated": 0,
+   "eu_lost_items_new": 0
+  },
+  {
+   "finished_at": "2026-11-03T14:10:00+01:00",
+   "started_at": "2026-11-03T13:15:00+01:00",
+   "items_new": 0,
+   "reported_cases_new": 0,
+   "reported_cases_updated": 1,
+   "eu_lost_items_new": 0
+  },
+  {
+   "finished_at": "2026-11-03T06:30:00+01:00",
+   "started_at": "2026-11-03T05:56:00+01:00",
+   "items_new": 0,
+   "reported_cases_new": 0,
+   "reported_cases_updated": 0,
+   "eu_lost_items_new": 0
+  },
+  {
+   "finished_at": "2026-11-02T17:55:00+01:00",
+   "started_at": "2026-11-02T17:24:00+01:00",
+   "items_new": 0,
+   "reported_cases_new": 0,
+   "reported_cases_updated": 0,
+   "eu_lost_items_new": 0
+  },
+  {
+   "finished_at": "2026-11-02T12:15:00+01:00",
+   "started_at": "2026-11-02T11:56:00+01:00",
+   "items_new": 0,
+   "reported_cases_new": 0,
+   "reported_cases_updated": 0,
+   "eu_lost_items_new": 0
+  },
+  {
+   "finished_at": "2026-11-02T06:10:00+01:00",
+   "started_at": "2026-11-02T05:56:00+01:00",
+   "items_new": 0,
+   "reported_cases_new": 0,
+   "reported_cases_updated": 2,
+   "eu_lost_items_new": 0
+  },
+  {
+   "finished_at": "2026-11-01T17:30:00+01:00",
+   "started_at": "2026-11-01T16:56:00+01:00",
+   "items_new": 0,
+   "reported_cases_new": 0,
+   "reported_cases_updated": 0,
+   "eu_lost_items_new": 0
+  },
+  {
+   "finished_at": "2026-11-01T12:10:00+01:00",
+   "started_at": "2026-11-01T11:56:00+01:00",
+   "items_new": 0,
+   "reported_cases_new": 0,
+   "reported_cases_updated": 0,
+   "eu_lost_items_new": 0
+  },
+  {
+   "finished_at": "2026-11-01T06:10:00+01:00",
+   "started_at": "2026-11-01T05:56:00+01:00",
+   "items_new": 0,
+   "reported_cases_new": 0,
+   "reported_cases_updated": 0,
+   "eu_lost_items_new": 0
+  },
+  {
+   "finished_at": "2026-10-31T17:35:00+01:00",
+   "started_at": "2026-10-31T16:56:00+01:00",
+   "items_new": 0,
+   "reported_cases_new": 1,
+   "reported_cases_updated": 2,
+   "eu_lost_items_new": 0
+  },
+  {
+   "finished_at": "2026-10-31T13:10:00+01:00",
+   "started_at": "2026-10-31T12:00:00+01:00",
+   "items_new": 0,
+   "reported_cases_new": 0,
+   "reported_cases_updated": 2,
+   "eu_lost_items_new": 0
+  },
+  {
+   "finished_at": "2026-10-31T12:10:00+01:00",
+   "started_at": "2026-10-31T11:56:00+01:00",
+   "items_new": 0,
+   "reported_cases_new": 0,
+   "reported_cases_updated": 0,
+   "eu_lost_items_new": 0
+  },
+  {
+   "finished_at": "2026-10-30T17:40:00+01:00",
+   "started_at": "2026-10-30T16:56:00+01:00",
+   "items_new": 0,
+   "reported_cases_new": 0,
+   "reported_cases_updated": 0,
+   "eu_lost_items_new": 0
+  },
+  {
+   "finished_at": "2026-10-30T12:20:00+01:00",
+   "started_at": "2026-10-30T12:00:00+01:00",
+   "items_new": 0,
+   "reported_cases_new": 1,
+   "reported_cases_updated": 1,
+   "eu_lost_items_new": 0
+  },
+  {
+   "finished_at": "2026-10-30T06:40:00+01:00",
+   "started_at": "2026-10-30T05:59:00+01:00",
+   "items_new": 0,
+   "reported_cases_new": 0,
+   "reported_cases_updated": 0,
+   "eu_lost_items_new": 0
+  },
+  {
+   "finished_at": "2026-10-29T17:45:00+01:00",
+   "started_at": "2026-10-29T17:12:00+01:00",
+   "items_new": 0,
+   "reported_cases_new": 0,
+   "reported_cases_updated": 2,
+   "eu_lost_items_new": 0
+  },
+  {
+   "finished_at": "2026-10-29T12:30:00+01:00",
+   "started_at": "2026-10-29T11:55:00+01:00",
+   "items_new": 0,
+   "reported_cases_new": 0,
+   "reported_cases_updated": 0,
+   "eu_lost_items_new": 0
+  },
+  {
+   "finished_at": "2026-10-29T06:01:00+01:00",
+   "started_at": "2026-10-29T05:56:00+01:00",
+   "items_new": 0,
+   "reported_cases_new": 0,
+   "reported_cases_updated": 0,
+   "eu_lost_items_new": 0
+  },
+  {
+   "finished_at": "2026-10-28T17:10:00+01:00",
+   "started_at": "2026-10-28T16:30:00+01:00",
+   "items_new": 0,
+   "reported_cases_new": 0,
+   "reported_cases_updated": 1,
+   "eu_lost_items_new": 0
+  },
+  {
+   "finished_at": "2026-10-28T12:30:00+01:00",
+   "started_at": "2026-10-28T11:58:00+01:00",
+   "items_new": 0,
+   "reported_cases_new": 0,
+   "reported_cases_updated": 0,
+   "eu_lost_items_new": 0
+  },
+  {
+   "finished_at": "2026-10-28T06:40:00+01:00",
+   "started_at": "2026-10-28T06:02:00+01:00",
+   "items_new": 0,
+   "reported_cases_new": 1,
+   "reported_cases_updated": 0,
+   "eu_lost_items_new": 0
+  },
+  {
+   "finished_at": "2026-10-27T17:05:00+01:00",
+   "started_at": "2026-10-27T16:30:00+01:00",
+   "items_new": 0,
+   "reported_cases_new": 0,
+   "reported_cases_updated": 0,
+   "eu_lost_items_new": 0
+  },
+  {
+   "finished_at": "2026-10-27T12:30:00+01:00",
+   "started_at": "2026-10-27T11:57:00+01:00",
+   "items_new": 0,
+   "reported_cases_new": 0,
+   "reported_cases_updated": 0,
+   "eu_lost_items_new": 0
+  },
+  {
+   "finished_at": "2026-10-27T06:35:00+02:00",
+   "started_at": "2026-10-27T06:00:00+02:00",
+   "items_new": 0,
+   "reported_cases_new": 0,
+   "reported_cases_updated": 0,
+   "eu_lost_items_new": 0
+  },
+  {
+   "finished_at": "2026-10-26T17:05:00+01:00",
+   "started_at": "2026-10-26T16:56:00+01:00",
+   "items_new": 0,
+   "reported_cases_new": 0,
+   "reported_cases_updated": 0,
+   "eu_lost_items_new": 0
+  },
+  {
+   "finished_at": "2026-10-26T12:03:00+01:00",
+   "started_at": "2026-10-26T11:57:00+01:00",
+   "items_new": 0,
+   "reported_cases_new": 0,
+   "reported_cases_updated": 0,
+   "eu_lost_items_new": 0
+  },
+  {
+   "finished_at": "2026-10-26T06:05:00+01:00",
+   "started_at": "2026-10-26T06:00:00+01:00",
+   "items_new": 0,
+   "reported_cases_new": 0,
+   "reported_cases_updated": 0,
+   "eu_lost_items_new": 0
+  },
+  {
+   "finished_at": "2026-10-25T17:30:00+02:00",
+   "started_at": "2026-10-25T16:56:00+02:00",
+   "items_new": 0,
+   "reported_cases_new": 0,
+   "reported_cases_updated": 0,
+   "eu_lost_items_new": 0
+  },
+  {
+   "finished_at": "2026-10-25T12:35:00+02:00",
+   "started_at": "2026-10-25T11:55:00+02:00",
+   "items_new": 0,
+   "reported_cases_new": 0,
+   "reported_cases_updated": 0,
+   "eu_lost_items_new": 0
+  },
+  {
+   "finished_at": "2026-10-25T06:30:00+02:00",
+   "started_at": "2026-10-25T05:55:00+02:00",
+   "items_new": 0,
+   "reported_cases_new": 0,
+   "reported_cases_updated": 0,
+   "eu_lost_items_new": 0
+  },
+  {
+   "finished_at": "2026-10-24T17:05:00+02:00",
+   "started_at": "2026-10-24T16:30:00+02:00",
+   "items_new": 0,
+   "reported_cases_new": 0,
+   "reported_cases_updated": 0,
+   "eu_lost_items_new": 0
+  },
+  {
+   "finished_at": "2026-10-24T12:35:00+02:00",
+   "started_at": "2026-10-24T11:56:00+02:00",
+   "items_new": 0,
+   "reported_cases_new": 0,
+   "reported_cases_updated": 0,
+   "eu_lost_items_new": 0
+  },
+  {
+   "finished_at": "2026-10-24T10:10:00+02:00",
+   "started_at": "2026-10-24T09:15:00+02:00",
+   "items_new": 0,
+   "reported_cases_new": 0,
+   "reported_cases_updated": 1,
    "eu_lost_items_new": 0
   }
  ],
  "run_summary": {
-  "run_id": "2027-01-01T16:00:40+00:00",
-  "new": 1,
+  "run_id": "2027-01-02T04:58:58+00:00",
+  "new": 0,
   "modified": 0,
   "confirmed_only": 0,
-  "touched": 1,
+  "touched": 0,
   "pending_review": 4,
   "by_section": {
    "items": {
@@ -7143,33 +7143,16 @@
     "confirmed_only": 0
    },
    "reported_cases": {
-    "new": 1,
+    "new": 0,
     "modified": 0,
     "confirmed_only": 0
    }
   },
-  "new_ids": [
-   "r:reported-dolomit-vhid-orban-gyozo-2026-06"
-  ],
+  "new_ids": [],
   "modified_ids": [],
   "confirmed_ids": []
  },
  "run_summary_history": [
-  {
-   "run_id": "2026-11-12T16:01:42+00:00",
-   "by_section": {
-    "items": {
-     "new": 0,
-     "modified": 0,
-     "confirmed_only": 0
-    },
-    "reported_cases": {
-     "new": 1,
-     "modified": 0,
-     "confirmed_only": 0
-    }
-   }
-  },
   {
    "run_id": "2026-11-13T05:03:41+00:00",
    "by_section": {
@@ -8650,6 +8633,21 @@
     },
     "reported_cases": {
      "new": 1,
+     "modified": 0,
+     "confirmed_only": 0
+    }
+   }
+  },
+  {
+   "run_id": "2027-01-02T04:58:58+00:00",
+   "by_section": {
+    "items": {
+     "new": 0,
+     "modified": 0,
+     "confirmed_only": 0
+    },
+    "reported_cases": {
+     "new": 0,
      "modified": 0,
      "confirmed_only": 0
     }
